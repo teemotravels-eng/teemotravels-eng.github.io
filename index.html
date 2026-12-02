@@ -1,0 +1,594 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Joshua M. Barrett | Senior Content Editor &amp; AI Editorial Quality</title>
+  <meta name="description" content="Explore Joshua M. Barrett’s work in editorial leadership, AI-assisted editing, and SEO. See how he ran a 30-writer desk, edited technical content, and evaluates customer-facing AI responses.">
+  <meta name="theme-color" content="#112f42">
+  <style>
+    @font-face{font-family:DM;src:url('assets/dm-sans.woff2') format('woff2');font-weight:100 1000;font-display:swap}
+    :root{--navy:#112f42;--ocean:#214762;--sun:#ffdb83;--cream:#f5f2e8;--ink:#132e3e;--quiet:#485c64;--line:#bdc8c6;--gutter:clamp(24px,5vw,90px)}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;color:var(--ink);font:400 17px/1.5 DM,'Segoe UI',sans-serif;-webkit-font-smoothing:antialiased;background:#fff}
+    h1,h2,h3,p,figure{margin:0}
+    a{color:inherit;text-decoration:none}
+    a:focus-visible,summary:focus-visible{outline:2px solid currentColor;outline-offset:5px}
+    svg{width:16px;height:16px;flex:none}
+    .wrap{width:min(100%,1620px);padding-inline:var(--gutter);margin-inline:auto}
+    
+    
+    header{height:84px;display:flex;align-items:center;justify-content:space-between;gap:20px;border-bottom:1px solid #ffffff66}
+    .brand{display:inline-flex;align-items:center;gap:13px;font-size:19px;font-weight:700;letter-spacing:-.035em}
+    .monogram{display:grid;place-items:center;width:42px;height:42px;border:1px solid #f7f4e6b3;border-radius:50%;color:var(--sun);font:700 italic 24px/1 Georgia,serif;letter-spacing:-.1em;padding-right:3px}
+    nav,.actions,.arrowlink,.button{display:flex;align-items:center}
+    nav{gap:30px;font-size:15px;font-weight:580}
+    .button{gap:11px;width:fit-content;border-radius:99px;border:1px solid currentColor;padding:9px 19px;font-weight:640}
+    nav a:hover,.actions .under:hover{color:var(--sun)}
+    .cover{padding:72px 0 64px}
+    h1{font-size:clamp(56px,5.9vw,90px);letter-spacing:-.073em;line-height:1.03;font-weight:690}
+    .specialty{color:var(--sun);font-weight:570;letter-spacing:-.045em;font-size:clamp(32px,3vw,47px);line-height:1.12;margin-top:15px}
+    .deck{font-size:20px;max-width:535px;margin:24px 0 0;letter-spacing:-.017em;line-height:1.49;color:#fffdf6}
+    .actions{gap:24px;font-size:15px;margin-top:28px}
+    .actions .primary{background:var(--sun);color:#172d39;border-color:var(--sun)}
+    .actions .primary:hover{background:#ffe5a3}
+    .under,.arrowlink{gap:9px;display:inline-flex;align-items:center;font-weight:650}
+    .stats{background:var(--navy);color:white}
+    .statgrid{display:grid;grid-template-columns:1fr 1fr 1fr;padding-block:24px}
+    .stat{padding-inline:36px;display:grid;grid-template-columns:auto 1fr;gap:17px;align-items:center;border-left:1px solid #7391a6}
+    .stat:first-child{padding-left:0;border:0}
+    .stat:last-child{padding-right:0}
+    .stat strong{color:var(--sun);font-size:39px;font-weight:610;letter-spacing:-.065em;line-height:1;white-space:nowrap}
+    .stat span{font-size:15px;line-height:1.33;color:#eef3f0}
+    .section{padding-block:55px}
+    h2{font-size:clamp(36px,3.2vw,53px);line-height:1.07;letter-spacing:-.063em;font-weight:660}
+    .section-head{display:flex;align-items:end;justify-content:space-between;flex-wrap:wrap;gap:12px 26px;margin-bottom:25px}
+    .section-head>p{color:var(--quiet);font-size:16px;max-width:500px;line-height:1.4}
+    .jobs{border-top:2px solid #1f4257}
+    .job{display:grid;grid-template-columns:minmax(160px,.86fr) minmax(0,1.73fr) minmax(165px,.73fr);gap:34px;padding:22px 0;align-items:center;border-bottom:1px solid var(--line)}
+    .job h3{font-size:25px;font-weight:665;line-height:1.1;letter-spacing:-.045em}
+    .job .function{font-size:14px;font-weight:620;color:#35647b;margin-top:6px}
+    .job .desc{color:#384f58;font-size:16px;max-width:64ch}
+    .scope{border-left:2px solid #d7ba6b;padding:3px 0 3px 17px;line-height:1.31}
+    .scope strong{display:block;font-weight:645;font-size:18px;letter-spacing:-.027em}
+    .scope span{display:block;color:var(--quiet);font-size:14px;margin-top:2px}
+    .samples{background:var(--cream);border-block:1px solid #d7d9cc}
+    .samples .section-head{margin-bottom:26px}
+    .samplestrip{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:27px}
+    .sample{display:grid;grid-template-columns:clamp(90px,8.2vw,137px) 1fr;gap:15px;align-items:center;border-top:1px solid #879c9c;padding:16px 0 12px}
+    .sample img{display:block;width:100%;height:110px;object-fit:cover}
+    .format{font-size:11px;letter-spacing:.1em;text-transform:uppercase;font-weight:740;color:#3e6273}
+    .sample h3{font-size:23px;line-height:1.15;font-weight:640;letter-spacing:-.047em;margin:6px 0}
+    .sample .samplelink{font-weight:650;font-size:14px;color:#265a76;display:inline-flex;gap:5px;align-items:center}
+    .sample .samplelink svg{width:13px}
+    .sample:hover .samplelink,.email:hover,.footerlinks a:hover{color:#607f92}
+    summary{list-style:none;cursor:pointer}
+    summary::-webkit-details-marker{display:none}
+    .response{margin-top:19px;background:#e2e9e6;border:1px solid #bacac8;border-radius:3px}
+    .response summary{padding:16px 22px;display:grid;grid-template-columns:.85fr 1.4fr auto;gap:20px;align-items:center}
+    .response summary .format{font-size:12px;letter-spacing:.065em}
+    .response summary strong{font-size:20px;line-height:1.25;letter-spacing:-.035em;font-weight:620}
+    .response .replies{font-size:14px;font-weight:660;display:flex;align-items:center;gap:8px;color:#2d596d}
+    .response p{padding:0 22px 20px;max-width:90ch;font-size:16px}
+    .methods{background:var(--ocean);color:#f9fbf6}
+    .two-col{display:grid;grid-template-columns:1fr 2fr;gap:70px}
+    .methods .note{color:#e0eaeb;font-size:16px;margin-top:16px;max-width:31ch}
+    .methodlist{border-top:1px solid #7891a1}
+    .methodlist details{border-bottom:1px solid #7891a1}
+    .methodlist summary{display:grid;grid-template-columns:minmax(160px,.8fr) minmax(0,1.45fr) 17px;gap:12px;align-items:center;padding:14px 0}
+    .methodlist .label{font-size:17px;font-weight:660;letter-spacing:-.03em}
+    .methodlist .tools{font-size:15px;color:#f3d88d}
+    .methodlist details p{font-size:16px;color:#e1e9ed;max-width:70ch;margin:0 24px 17px 0}
+    .plus{height:15px;width:15px;position:relative;color:var(--sun)}
+    .plus:before,.plus:after{content:'';position:absolute;top:7px;left:2px;right:2px;background:currentColor;height:1px}
+    .plus:after{transform:rotate(90deg)}
+    details[open] .plus:after{display:none}
+    .commercial .two-col{align-items:start}
+    .commercial .career-intro{font-size:22px;line-height:1.4;letter-spacing:-.032em;max-width:63ch;margin-bottom:21px}
+    .careergrid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:19px;border-top:1px solid var(--line);padding-top:17px}
+    .careergrid strong{font-size:28px;font-weight:660;letter-spacing:-.045em;display:block;color:#264e66;line-height:1.13}
+    .careergrid span{display:block;font-size:14px;line-height:1.4;max-width:21ch;margin-top:6px;color:var(--quiet)}
+    .about{background:#e9eee9;border-block:1px solid #ccd5cf}
+    .about-grid{display:grid;grid-template-columns:1.46fr 1fr;gap:65px;align-items:center;padding-block:37px}
+    .about-grid h2{margin-bottom:15px}
+    .about-grid img{display:block;justify-self:end;width:100%;max-width:295px;height:215px;object-fit:cover;object-position:50% 54%}
+    .about-grid p{font-size:21px;letter-spacing:-.026em;line-height:1.45;max-width:54ch}
+    footer{background:var(--navy);color:#fafbf8}
+    .contact{display:flex;gap:25px;align-items:center;justify-content:space-between;flex-wrap:wrap;padding-block:38px}
+    .contact h2{font-size:33px}
+    .email{color:var(--sun);font-size:21px;letter-spacing:-.025em;display:inline-flex;gap:10px;align-items:center;margin-top:8px}
+    .footerlinks{display:flex;align-items:center;gap:26px;font-size:15px}
+    @media(max-width:1050px){.job{gap:22px;grid-template-columns:.85fr 1.45fr .73fr}.stat{gap:10px;padding-inline:18px}.stat strong{font-size:33px}.samplestrip{gap:16px}.sample{grid-template-columns:88px 1fr;gap:10px}.sample img{height:96px}.sample h3{font-size:20px}.two-col{gap:40px}.methodlist summary{grid-template-columns:1fr 1.25fr 15px}.response summary{gap:13px}}
+    @media(max-width:760px){header{height:72px}.brand{font-size:17px}.monogram{height:34px;width:34px;font-size:21px}nav{gap:15px;font-size:13px}nav a:nth-child(2),nav a:nth-child(3){display:none}.cover{padding-block:53px}.deck{font-size:18px;max-width:470px}.statgrid{padding-block:18px}.stat{display:block}.stat strong{font-size:28px}.stat span{margin-top:5px;display:block;font-size:13px}.section{padding-block:39px}.section-head{display:block}.section-head>p{margin-top:10px}.job{grid-template-columns:.85fr 1.55fr;gap:9px 18px}.job .scope{grid-column:2;display:flex;gap:6px;align-items:baseline;border:0;padding:0}.scope strong{font-size:15px}.scope span{margin:0}.samplestrip{grid-template-columns:1fr;gap:0}.sample{grid-template-columns:94px 1fr;padding:12px 0;gap:17px}.sample img{height:73px}.sample h3{margin:2px 0}.response summary{grid-template-columns:1fr auto;gap:6px 13px}.response summary strong{grid-column:1}.response .replies{grid-column:2;grid-row:1/3}.two-col{grid-template-columns:1fr;gap:24px}.methods .note{max-width:62ch}.about-grid{gap:25px;grid-template-columns:1.5fr 1fr}.about-grid img{height:175px}.about-grid p{font-size:18px}.footerlinks{gap:17px}}
+    @media(max-width:490px){nav a:not(.button){display:none}nav .button{padding:6px 13px}.brand{gap:7px}.cover{padding-block:39px 43px}h1{font-size:clamp(46px,11.5vw,57px)}.specialty{font-size:29px}.deck{font-size:16px}.actions{gap:16px;font-size:13px}.actions .button{padding:8px 14px}.stat{padding-inline:10px}.stat strong{font-size:24px}.stat span{font-size:12px}.job{grid-template-columns:1fr}.job .scope{grid-column:1}.job h3{font-size:23px}.job .function{margin-top:3px}.job .desc{font-size:15px}.response summary{display:flex;flex-wrap:wrap}.response summary strong{width:100%;font-size:19px}.methodlist summary{grid-template-columns:1fr 15px;gap:3px 8px}.methodlist .tools{grid-row:2}.methodlist .plus{grid-column:2;grid-row:1/3}.careergrid{grid-template-columns:1fr;gap:12px}.careergrid div{display:grid;grid-template-columns:92px 1fr;gap:5px;align-items:center}.careergrid span{max-width:none;margin:0}.about-grid{grid-template-columns:1fr;gap:17px}.about-grid img{justify-self:start;width:213px;height:176px}.response .replies{width:100%}}
+  :root { --ocean:#304660; --section-rule:#b6c6ce; }
+html { scroll-padding-top: 18px; }
+.skip-link { position:absolute; z-index:20; left:20px; top:10px; padding:10px 15px; background:white; color:var(--navy); transform:translateY(-170%); }
+.skip-link:focus { transform:none; }
+.phone-menu { display:none; }
+.masthead { display:block; height:auto; border:0; background:var(--cream); color:var(--ink); }
+.masthead::after { content:''; display:block; height:4px; background:var(--ocean); }
+.mast-row { min-height:72px; display:flex; justify-content:space-between; align-items:center; gap:24px; }
+.masthead .brand { font-weight:745; }
+.masthead .monogram { width:38px; height:38px; padding:0; border:0; border-radius:50%; background:var(--navy); color:var(--sun); font:700 15px/1 DM,'Segoe UI',sans-serif; letter-spacing:-.045em; }
+.masthead .desktop-nav a:hover { color:var(--ocean); text-decoration:underline; text-underline-offset:4px; }
+.masthead .contact-nav { color:var(--navy); border:1px solid currentColor; border-radius:99px; padding:8px 16px; font-weight:650; }
+.profile-opening { overflow:hidden; background:var(--ocean); color:var(--cream); }
+.profile-grid { display:grid; grid-template-columns:56% 44%; }
+.profile-copy { align-self:center; padding:clamp(42px,4.25vw,72px) 36px clamp(42px,4.25vw,72px) 0; }
+.profile-copy h1 { font-size:clamp(64px,6.3vw,104px); font-weight:650; letter-spacing:-.063em; line-height:.99; }
+.profile-focus { margin-top:22px; color:var(--sun); font-size:clamp(18px,1.55vw,25px); font-weight:650; letter-spacing:-.025em; line-height:1.32; }
+.profile-deck { font-size:clamp(16px,1.24vw,20px); line-height:1.48; margin-top:9px; color:#e1e9ed; max-width:53ch; }
+.profile-copy .actions { margin-top:25px; }
+.profile-copy .button { padding:10px 19px; }
+.profile-proof { position:relative; isolation:isolate; align-self:stretch; display:flex; flex-direction:column; justify-content:center; padding:clamp(28px,3vw,48px) 0 clamp(28px,3vw,48px) clamp(25px,3.2vw,55px); color:var(--ink); background:#d5e2e6; }
+.profile-proof::after { content:''; position:absolute; left:100%; inset-block:0; width:100vw; background:inherit; }
+.profile-proof h2 { font-size:clamp(24px,2vw,31px); line-height:1.12; font-weight:660; letter-spacing:-.045em; color:var(--navy); }
+.profile-proof ul { margin:14px 0 0; padding:0 0 0 1.12em; max-width:52ch; }
+.profile-proof li { font-size:clamp(16px,1.16vw,18px); color:#294452; line-height:1.45; padding:9px 0 9px .2em; }
+.profile-proof li::marker { color:#426b7e; font-size:.85em; }
+.profile-proof li + li { border-top:1px solid #b3c8ce; }
+.profile-proof li:last-child { padding-bottom:0; }
+.profile-proof strong, .profile-proof a { font-weight:690; color:var(--navy); }
+.profile-proof a { text-decoration:underline; text-decoration-color:#86a1ab; text-underline-offset:3px; }
+.profile-proof a:hover { text-decoration-color:currentColor; }
+.stats { border-top:4px solid var(--ocean); }
+#work, #samples, #tools, #freelance, #commercial, #about, footer { border-top:1px solid var(--section-rule); border-bottom:0; }
+.career-intro .objection-emphasis {
+  font-weight: 700;
+  text-decoration: underline;
+  text-decoration-thickness: .09em;
+  text-underline-offset: .15em;
+}
+.actions .under, .footerlinks .under { text-underline-offset:4px; text-decoration:underline; }
+.job { align-items:start; }
+.job .desc { color:#283f4c; }
+.project-detail { margin-top:7px; }
+.project-detail summary { display:inline-flex; gap:11px; align-items:center; min-height:34px; color:#225a72; font-weight:670; font-size:15px; }
+.project-detail summary:hover, .campaign-link a:hover, .profile-link:hover { text-decoration:underline; text-underline-offset:3px; }
+.project-detail p { max-width:65ch; margin:4px 0 8px; color:#354c58; font-size:16px; }
+.project-detail .plus, .evaluation .plus { color:#285a70; }
+.scope { margin-top:2px; }
+.sample { align-items:start; }
+.samplestrip { row-gap:28px; }
+@media (min-width:761px) and (max-width:1050px) {
+  .samplestrip { grid-template-columns:repeat(2,minmax(0,1fr)); }
+}
+.sample img { border-radius:3px; }
+.sample-deck { color:#405562; font-size:16px; line-height:1.42; margin:9px 0; }
+.sample .samplelink { text-underline-offset:3px; }
+.sample:hover .samplelink { color:#17475d; text-decoration:underline; }
+.format { font-size:12px; }
+.evaluation summary { grid-template-columns:auto 1fr 16px; }
+.response[open] summary { border-bottom:1px solid #b5c7c5; }
+.evaluation-body { padding:22px; }
+.evaluation-body p, .evaluation-body h3 { padding:0; }
+.evaluation-body .question { font-size:18px; max-width:74ch; }
+.question strong { color:#27566c; margin-right:8px; }
+.reply-pair { display:grid; grid-template-columns:1fr 1fr; gap:clamp(18px,4vw,55px); margin:18px 0; }
+.reply-pair > div { border-left:2px solid #9fb3b3; padding:1px 15px; }
+.reply-pair h3 { font-size:15px; margin-bottom:5px; }
+.evaluation-body .verdict { max-width:89ch; }
+.campaign-link { display:flex; flex-wrap:wrap; align-items:baseline; gap:4px 15px; margin-top:20px; font-size:15px; color:var(--quiet); }
+.campaign-link a, .profile-link { font-weight:680; color:#23586f; text-underline-offset:4px; text-decoration:underline; }
+.methods .note { line-height:1.5; }
+.methods details p a { text-decoration:underline; text-underline-offset:3px; }
+.freelance { background:#f0f4f3; border-bottom:1px solid #d3dddc; }
+.record-grid { display:grid; grid-template-columns:1.22fr 1fr 1fr; gap:18px; margin:0; }
+.record-grid > div { display:flex; flex-direction:column-reverse; justify-content:end; align-items:start; }
+.record-grid dt { font-size:14px; color:var(--quiet); }
+.record-grid dd { margin:0 0 5px; color:#173c52; font-weight:650; font-size:clamp(24px,2.65vw,44px); line-height:1.12; letter-spacing:-.055em; }
+.profile-link { display:inline-block; margin-top:17px; font-size:15px; }
+.client-engagements { margin-top:21px; border-top:1px solid var(--line); }
+.client-engagements article { padding:16px 0; border-bottom:1px solid var(--line); }
+.client-engagements h3 { font-size:18px; font-weight:680; letter-spacing:-.025em; margin-bottom:5px; }
+.client-engagements p { font-size:16px; line-height:1.5; max-width:74ch; }
+.client-feedback { margin:20px 0 0; border-left:3px solid #c5a347; padding:4px 0 4px 16px; max-width:66ch; }
+.client-feedback p { font-size:18px; line-height:1.45; }
+.review-stars { display:inline-block; flex:none; white-space:nowrap; color:#c5a347; font:700 17px/1.2 'Segoe UI Symbol','Arial',sans-serif; letter-spacing:2px; }
+.client-feedback cite { display:flex; flex-wrap:wrap; align-items:center; gap:4px 10px; font-size:14px; color:var(--quiet); font-style:normal; margin-top:7px; }
+.review-options { display:grid; grid-template-columns:1fr 1fr; gap:20px; margin-top:24px; }
+.review-options .client-feedback { margin:0; }
+.review-options .client-feedback p { font-size:16px; }
+@media(max-width:600px) { .review-options { grid-template-columns:1fr; } }
+.billing { margin-top:8px; color:#405461; font-size:14px; }
+.career-detail { background:#f0f4f3; }
+.career-detail summary { grid-template-columns:1fr auto; gap:4px 16px; }
+.career-detail summary .format { grid-column:1; }
+.career-detail summary strong { grid-column:1; }
+.career-detail summary .replies { grid-column:2; grid-row:1/3; }
+.career-detail p { padding:14px 22px 0; }
+.career-detail p:last-child { padding-bottom:19px; }
+.about > .wrap { padding-block:clamp(28px,3.15vw,46px); }
+.about-grid { padding-block:0; }
+.about-grid img { border-radius:3px; }
+.personal-projects-heading { display:flex; align-items:center; gap:15px; margin:24px 0 0; color:var(--navy); font-size:clamp(21px,1.65vw,25px); line-height:1.2; letter-spacing:-.035em; }
+.personal-projects-heading::after { content:''; height:1px; flex:1; background:var(--line); }
+.personal-project-list { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); margin:16px 0 0; padding:0; list-style:none; }
+.personal-project-list li { padding-inline:clamp(18px,2vw,34px); }
+.personal-project-list li:first-child { padding-left:0; }
+.personal-project-list li:last-child { padding-right:0; }
+.personal-project-list li + li { border-left:1px solid var(--line); }
+.personal-project-icon { display:inline-grid; place-items:center; width:36px; height:36px; margin-bottom:9px; color:var(--navy); background:#f3e6bb; border-radius:50%; }
+.personal-project-icon svg { width:23px; height:23px; fill:none; stroke:currentColor; stroke-width:1.55; stroke-linecap:round; stroke-linejoin:round; }
+.personal-project-list h4 { margin:0; color:var(--navy); font-size:19px; line-height:1.25; letter-spacing:-.025em; }
+.personal-project-list p { margin-top:6px; max-width:44ch; font-size:16px; line-height:1.5; color:#354c58; }
+@media (max-width:760px) {
+  .personal-project-list { grid-template-columns:1fr; margin-top:17px; }
+  .personal-project-list li { display:grid; grid-template-columns:36px 1fr; gap:14px; padding:15px 0; }
+  .personal-project-list li:first-child { padding-top:0; }
+  .personal-project-list li:last-child { padding-bottom:0; }
+  .personal-project-list li + li { border-left:0; border-top:1px solid var(--line); }
+  .personal-project-list p { max-width:60ch; }
+  .personal-project-icon { margin:0; }
+}
+.footer-deck { color:#d9e3e5; margin:11px 0 6px; max-width:62ch; font-size:16px; }
+footer .email:hover, footer .footerlinks a:hover { color:#ffe4a1; }
+.footerlinks { display:grid; grid-template-columns:repeat(2,max-content); gap:12px 24px; }
+@media (max-width:440px) {
+  .footerlinks { grid-template-columns:1fr; gap:12px; }
+}
+@media (max-width:760px) {
+  .desktop-nav { display:none; }
+  .phone-menu { position:relative; display:block; z-index:3; }
+  .phone-menu summary { min-height:42px; display:flex; align-items:center; gap:10px; border:1px solid #c7d1cf; border-radius:40px; padding:5px 16px; font-size:15px; font-weight:650; }
+  .mast-row { min-height:62px; }
+  .phone-menu summary .plus { color:#174b70; }
+  .phone-menu nav { color:white; }
+  .profile-opening { display:grid; grid-template-areas:"intro" "years" "brief"; }
+  .profile-grid { display:contents; }
+  .profile-opening .stats { grid-area:years; }
+  .profile-copy { grid-area:intro; padding:36px var(--gutter) 38px; }
+  .profile-copy h1 { font-size:clamp(48px,11.5vw,78px); max-width:11ch; }
+  .profile-copy h1 br { display:none; }
+  .profile-focus { margin-top:18px; }
+  .profile-deck { max-width:51ch; }
+  .profile-proof { grid-area:brief; padding:26px var(--gutter) 29px; }
+  .profile-proof::after { display:none; }
+  .profile-proof ul { max-width:65ch; }
+  .phone-menu nav { position:absolute; top:calc(100% + 7px); right:0; background:#122f41; box-shadow:0 6px 18px #0b24344a; border:1px solid #819ba5; border-radius:8px; display:grid; gap:0; min-width:172px; padding:5px; }
+  .phone-menu nav a { display:block; border-radius:4px; padding:10px 12px; font-size:15px; }
+  .phone-menu nav a:hover { background:#20475c; }
+  .job { align-items:start; }
+  .evaluation summary { grid-template-columns:1fr 16px; }
+  .evaluation summary strong { grid-column:1; }
+  .evaluation summary .plus { grid-column:2; grid-row:1/3; }
+}
+@media (max-width:490px) {
+  .evaluation summary, .career-detail summary { display:grid; }
+  .evaluation-body { padding:16px; }
+  .reply-pair { grid-template-columns:1fr; }
+  .job .scope { margin-block:1px 0; display:block; border-left:2px solid #d7ba6b; padding-left:12px; }
+  .scope span { font-size:13px; }
+  .sample-deck { font-size:15px; }
+  .record-grid { gap:12px; grid-template-columns:1.1fr 1fr .9fr; }
+  .record-grid dt { font-size:13px; line-height:1.25; }
+  .record-grid dd { font-size:clamp(20px,5.1vw,25px); }
+  .career-detail summary .replies { grid-column:1; grid-row:3; }
+  .evaluation summary { padding:13px 16px; }
+  .actions { flex-wrap:wrap; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  @keyframes rise-in { from { transform:translateY(7px); opacity:0; } to { transform:none; opacity:1; } }
+  .profile-focus, .profile-deck, .profile-copy .actions { animation:rise-in .5s both; }
+  .profile-deck { animation-delay:.06s; }
+  .profile-copy .actions { animation-delay:.13s; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior:auto; } }
+.profile-proof { background:transparent; }
+.profile-proof::after { display:none; }
+.profile-proof::before { content:''; position:absolute; z-index:-1; top:16px; bottom:16px; left:-12px; right:calc(-1 * var(--gutter)); background:#f4f2e9; border-radius:48px 0 0 48px; }
+@media(max-width:760px) {
+  .profile-proof { background:transparent; padding-left:calc(var(--gutter) + 28px); padding-block:35px; }
+  .profile-proof::before { left:0; right:0; }
+}
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#page-title">Skip to portfolio</a>
+  <svg style="display:none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="arr" viewBox="0 0 16 16"><path d="M2 8h11M8 3l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="up" viewBox="0 0 16 16"><path d="m3.4 12.6 8.9-8.9m-7.8 0h7.8v7.8" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  </svg>
+  <header class="masthead" id="top">
+  <div class="wrap mast-row">
+    <a class="brand" href="#top"><span class="monogram" aria-hidden="true">JB</span>Joshua M. Barrett</a>
+    <nav class="desktop-nav" aria-label="Portfolio navigation"><a href="#work">Client work</a><a href="#samples">Samples</a><a href="#tools">Applied AI</a><a href="#about">About me</a><a class="contact-nav" href="#contact">Get in touch</a></nav>
+    <details class="phone-menu"><summary>Menu <span class="plus" aria-hidden="true"></span></summary><nav aria-label="Mobile portfolio navigation"><a href="#work">Client work</a><a href="#samples">Samples</a><a href="#tools">AI &amp; editorial tools</a><a href="#commercial">Sales background</a><a href="#about">About me</a><a href="#contact">Get in touch</a></nav></details>
+  </div>
+</header>
+<main>
+  <section class="profile-opening" aria-labelledby="page-title">
+    <div class="wrap profile-grid">
+      <div class="profile-copy">
+        <h1 id="page-title">Senior Content <br>Editor</h1>
+        <p class="profile-focus">SEO content · Editorial operations · AI quality</p>
+        <p class="profile-deck">I’m Josh Barrett, a freelance editor with nine years in digital publishing. I plan articles around what readers search for, work with writers on revisions, and fact-check AI-assisted drafts before they go live. Before I edited for a living, I spent 13 years in sales and finance explaining things in plain English. I still write that way.</p>
+        <div class="actions"><a class="button primary" href="#work">Explore client work</a><a class="under" data-contact="onePageResumeUrl" data-resume-source="Joshua-Barrett-Resume-One-Page.pdf" download="Joshua-Barrett-Resume-One-Page.pdf" href="Joshua-Barrett-Resume-One-Page.pdf">One-page résumé (PDF)</a></div>
+      </div>
+      <aside class="profile-proof" aria-labelledby="career-brief">
+        <h2 id="career-brief">My career in brief</h2>
+        <ul>
+          <li>After 13 years in sales and finance, I built a <strong>freelance editing career</strong> while traveling the world with my dog, Teemo.</li>
+          <li>At Vehicle History, I <a href="#vehicle-history">led a team of 30 writers</a> and still wrote 3–5 automotive articles a week myself.</li>
+          <li>I’ve edited <a href="#tools">thousands of AI drafts</a>, checking facts, tightening structure, and refining prompts to produce accurate, natural copy that fits each client’s audience.</li>
+          <li>At AutoChimps, my <strong>competitive SEO research and article planning</strong> produced 50 guides that drew about 150,000 monthly readers at the time.</li>
+          <li>I broke my neck in Turkey, got stabbed in Colombia, and spent two nights on a bathroom floor in Peru.</li>
+        </ul>
+      </aside>
+    </div>
+    <div class="stats"><div class="wrap statgrid">
+      <div class="stat"><strong>9 years</strong><span>Writing, editing &amp;<br>content management</span></div>
+      <div class="stat"><strong>2 years</strong><span>AI-assisted editorial<br>quality assurance</span></div>
+      <div class="stat"><strong>13 years</strong><span>Automotive – Banking – Lead sales and generation</span></div>
+    </div></div>
+  </section>
+    <section class="section" id="work" aria-labelledby="work-title">
+  <div class="wrap">
+    <div class="section-head"><h2 id="work-title">Selected client work</h2></div>
+    <div class="jobs">
+      <article class="job" id="vehicle-history">
+        <div><h3>Vehicle History</h3><p class="function">Editorial leadership &amp; publishing</p></div>
+        <div class="job-copy">
+          <p class="desc">Ran the editorial desk for 30 writers, from assignment through publication, while writing 3–5 automotive articles a week myself.</p>
+          <details class="project-detail">
+            <summary>How I ran the desk <span class="plus" aria-hidden="true"></span></summary>
+            <p>My briefs gave each writer a question to answer and a clear scope. I reviewed submissions against our article guidelines, flagged claims that needed support, and gave writers specific revisions before publication. Maintaining those guidelines and handling writer payments were also part of running the desk.</p>
+          </details>
+        </div>
+        <div class="scope"><strong>~1M monthly readers</strong><span>Publication-wide at its peak</span></div>
+      </article>
+      <article class="job">
+        <div><h3>Web Market Pros</h3><p class="function">SEO content &amp; AI-assisted editing</p></div>
+        <div class="job-copy">
+          <p class="desc">Developed topics across multiple industries using search intent and competitor research, then refined prompts and edited AI-assisted articles for on-page and off-page SEO.</p>
+          <details class="project-detail">
+            <summary>From search query to final edit <span class="plus" aria-hidden="true"></span></summary>
+            <p>I read competing pages to see what they covered and what a reader would still have to look up. I used those unanswered questions to write the brief and refine the prompt. On the edit, I checked claims against sources, cut repeated ideas, and rewrote passages that sounded interchangeable across clients. The work included on-page optimization and articles for off-page SEO.</p>
+          </details>
+        </div>
+        <div class="scope"><strong>On-page &amp; off-page SEO</strong><span>Long-term agency engagement</span></div>
+      </article>
+      <article class="job">
+        <div><h3>Agency Performance Partners</h3><p class="function">AI-assisted editing &amp; SEO content</p></div>
+        <div class="job-copy">
+          <p class="desc">Edited AI-assisted blogs, SEO content, email templates, and presentations for an insurance-industry coaching and training business.</p>
+          <details class="project-detail">
+            <summary>Content for insurance professionals <span class="plus" aria-hidden="true"></span></summary>
+            <p>The work brought together educational content and marketing copy for an audience of insurance professionals. Editing across blog articles, emails, and training presentations meant adjusting the structure and level of detail for each format while keeping the message clear.</p>
+          </details>
+        </div>
+        <div class="scope"><strong>AI &amp; multi-format editing</strong><span>SEO, email &amp; training content</span></div>
+      </article>
+      <article class="job">
+        <div><h3>AutoChimps</h3><p class="function">Competitive research &amp; automotive writing</p></div>
+        <div class="job-copy">
+          <p class="desc">Planned and wrote 50 automotive guides around questions drivers still had after reading the top search results.</p>
+          <details class="project-detail">
+            <summary>What went into a guide <span class="plus" aria-hidden="true"></span></summary>
+            <p>A driver looking up a symptom usually has another question right behind it. What might the repair cost? Comparing high-ranking articles first helped me spot where they stopped short. I built my outlines around those unanswered questions, connecting the explanation of a vehicle system to the troubleshooting and cost questions that brought the reader there.</p>
+          </details>
+        </div>
+        <div class="scope"><strong>~150K monthly readers</strong><span>Across those 50 guides at the time</span></div>
+      </article>
+      <article class="job">
+        <div><h3>JEGS</h3><p class="function">Technical automotive ghostwriting</p></div>
+        <div class="job-copy">
+          <p class="desc">Ghostwrote technical articles for performance-parts buyers researching Ford, Chevrolet, and Dodge crate engines and the parts needed to finish a build.</p>
+          <details class="project-detail">
+            <summary>Writing for the person buying the parts <span class="plus" aria-hidden="true"></span></summary>
+            <p>A horsepower figure tells a buyer very little about what will fit the car they already own. I checked engine specifications and fitment, then explained which differences mattered when choosing parts. The articles ran under the client’s name.</p>
+          </details>
+        </div>
+        <div class="scope"><strong>Crate engines &amp; fitment</strong><span>Recurring, per-article assignments</span></div>
+      </article>
+    </div>
+  </div>
+</section>
+    <section class="section samples" id="samples" aria-labelledby="samples-title"><div class="wrap"><div class="section-head"><h2 id="samples-title">Independent samples</h2></div><div class="samplestrip"><a class="sample" data-sample="editing" href="samples/from-ai-draft-to-publication-ready-copy.html"><img src="assets/editing-proof.jpg" alt="" width="137" height="110" loading="lazy"><div><p class="format">Annotated AI edit</p><h3>Is that $25 pet fee per night?</h3><p class="sample-deck">Two rooms, one dog, four nights. A source check changes which room costs less.</p><span class="samplelink">See the edits</span></div></a>
+<a class="sample" data-sample="seo" href="samples/seo-content-brief.html"><img src="assets/seo-bowl-comparison.jpg" alt="" width="137" height="110" loading="lazy"><div><p class="format">SEO editing · Before and after</p><h3>Which travel dog bowl would you pack?</h3><p class="sample-deck">A vague buying guide becomes a side-by-side comparison. See the original copy, the rewrite, and the search behind it.</p><span class="samplelink">Compare the drafts</span></div></a>
+<a class="sample" data-sample="warranty" href="samples/warranty-response-evaluation.html"><img src="assets/warranty-conversation.webp" alt="" width="137" height="110" loading="lazy"><div><p class="format">AI response evaluation</p><h3>Will my warranty cover this repair?</h3><p class="sample-deck">The shop wants a yes on $735. Check two replies against the estimate and the service contract.</p><span class="samplelink">Read the evaluation</span></div></a>
+<a class="sample" data-sample="technical" href="samples/choosing-a-crate-engine.html"><img src="samples/crate-engine-flywheel.jpg" alt="" width="137" height="110" loading="lazy"><div><p class="format">Research &amp; technical writing</p><h3>Choosing a crate engine beyond horsepower</h3><p class="sample-deck">Two Chevy 350s are 28 horsepower apart. Find out which parts you can reuse and what belongs on each quote.</p><span class="samplelink">Read the guide</span></div></a>
+<a class="sample" data-sample="coaching" href="samples/sales-ai-coaching.html"><img src="assets/sales-conversation.webp" alt="" width="137" height="110" loading="lazy"><div><p class="format">Conversational AI coaching</p><h3>“I’m just looking.” Give the AI a better next move.</h3><p class="sample-deck">Three people, two pickups, one missing photo. Coach a sales assistant through the question the shopper actually asked.</p><span class="samplelink">Read the exchange</span></div></a>
+<a class="sample" data-sample="campaign" href="samples/one-travel-bowl-four-pieces-of-copy.html"><img src="assets/fold-flat-bowl.jpg" alt="" width="137" height="110" loading="lazy"><div><p class="format">Product &amp; social copy</p><h3>One travel bowl, four pieces of copy</h3><p class="sample-deck">A fold, a clip, and somewhere to put the wet bowl. One product brief becomes a listing, two captions, and a Story.</p><span class="samplelink">See the campaign</span></div></a></div></div></section>
+    <section class="methods section" id="tools" aria-labelledby="methods-title">
+  <div class="wrap two-col">
+    <div>
+      <h2 id="methods-title">Tools &amp;<br>working methods</h2>
+      <p class="note">Editing for an industrial equipment buyer takes a different vocabulary than editing for a first-time insurance customer. The brief starts with who’s reading and the decision they have to make.</p>
+    </div>
+    <div class="methodlist">
+      <details open>
+        <summary><span class="label">AI-assisted editing</span><span class="tools">ChatGPT · Claude · Prompt refinement</span><span class="plus" aria-hidden="true"></span></summary>
+        <p>My first pass checks the brief, the reasoning, and the sources. Does the source support the whole claim? Did the draft answer the reader’s question, or just repeat it in better English? The second pass is for voice and structure. Often two paragraphs are making the same point.</p>
+        <p>With ChatGPT and Claude, I refine prompts around the audience, source requirements and details earlier drafts missed. When several drafts make the same mistake, the prompt gets an edit as well.</p>
+      </details>
+      <details>
+        <summary><span class="label">Response evaluation</span><span class="tools">Accuracy · Customer intent · Next steps</span><span class="plus" aria-hidden="true"></span></summary>
+        <p>My independent warranty sample puts two plausible answers side by side. I flag the promise each reply makes, identify what the customer still needs to confirm, and explain which answer I’d use and why. It shows how I’d apply editorial QA and sales-floor judgment to a customer-service AI.</p>
+        <p><a class="under" data-sample="warranty" href="samples/warranty-response-evaluation.html">Read my evaluation</a></p>
+      </details>
+      <details>
+        <summary><span class="label">SEO research &amp; optimization</span><span class="tools">Ahrefs · Semrush · Google Search Console · Google Analytics</span><span class="plus" aria-hidden="true"></span></summary>
+        <p>Before writing a brief, I research search intent and read the leading results. That tells me which questions the article needs to answer, how much technical detail to include, and where competing coverage leaves the reader looking elsewhere.</p>
+        <p>On-page work includes titles, headings, metadata, and links. For agency clients, I also developed and edited articles for off-page SEO across multiple industries. Ahrefs and Semrush support the research, and Search Console and Google Analytics help me prioritize existing articles for updates.</p>
+      </details>
+      <details>
+        <summary><span class="label">Editing &amp; publishing</span><span class="tools">WordPress · Yoast SEO · Rank Math · Shopify</span><span class="plus" aria-hidden="true"></span></summary>
+        <p>In WordPress, I take copy through revisions, check the headings and links, then preview the article as a reader will see it. I’m familiar with both Yoast SEO and Rank Math for titles and meta descriptions. For Shopify product copy, I look for the detail a buyer would ask about in person. This portfolio is an example of how I use Codex in my own projects.</p>
+      </details>
+      <details>
+        <summary><span class="label">Project delivery &amp; collaboration</span><span class="tools">Asana · Trello · ClickUp · Monday.com · Notion</span><span class="plus" aria-hidden="true"></span></summary>
+        <p>I’ve worked with Asana, Trello, ClickUp, Monday.com, and Notion and can work within a client’s existing project system. On an editorial desk, the priorities are clear briefs, assigned responsibilities, revision tracking, and feedback that writers can act on.</p>
+        <p>Freelancing also means agreeing on the scope and delivering across hourly and fixed-price projects. Alongside editorial work, I build my own AI-assisted software projects using Codex. GitHub lets me track changes to the code, review revisions, and return to an earlier version when needed.</p>
+      </details>
+      <details>
+        <summary><span class="label">Spreadsheets &amp; presentations</span><span class="tools">Microsoft Excel · PowerPoint</span><span class="plus" aria-hidden="true"></span></summary>
+        <p>For a batch of articles, a simple Excel sheet can show who has the brief, what’s due, and which pieces need another edit. With a PowerPoint training deck, I read each slide from the presenter’s side. Can they explain the point at a glance, or are they stuck reading a paragraph aloud?</p>
+      </details>
+      <details>
+        <summary><span class="label">CRM &amp; client follow-up</span><span class="tools">Salesforce · Pipeline management · Sandler discovery</span><span class="plus" aria-hidden="true"></span></summary>
+        <p>At 360Connect, I used Salesforce to manage opportunities and follow-up in B2B lead sales. Sandler discovery helped me qualify buyers and understand what they needed. That experience also informs how I review sales and customer-service AI responses for relevance, unanswered questions, and a useful next step.</p>
+      </details>
+    </div>
+  </div>
+</section>
+    <section class="section freelance" id="freelance" aria-labelledby="record-title">
+  <div class="wrap two-col">
+    <div><h2 id="record-title">Freelance<br>track record</h2></div>
+    <div>
+      <dl class="record-grid">
+        <div><dt>Earned on Upwork</dt><dd aria-label="Approximately 200 thousand dollars">~$200K</dd></div>
+        <div><dt>Job Success Score · 60 contracts</dt><dd>100%</dd></div>
+        <div><dt>Upwork status</dt><dd>Top Rated</dd></div>
+      </dl>
+      <div class="client-engagements">
+        <article><h3>Selected client engagements</h3><p>One publishing client commissioned <strong>$100K+ in repeat work</strong>. For another client, I earned <strong>$65K creating and editing AI-assisted SEO content</strong>. Other engagements included <strong>$15K+ in automotive writing</strong> and <strong>$12K+ editing AI-assisted blogs, SEO content, email templates, and presentations</strong>.</p></article>
+      </div>
+      <blockquote class="client-feedback"><p>“Josh was very enjoyable to work with, always quick to respond and great communicator!”</p><cite><span>Content editing client</span><span class="review-stars" role="img" aria-label="5 out of 5 stars">★★★★★</span></cite></blockquote>
+      <div class="review-options" aria-label="More client reviews">
+        <blockquote class="client-feedback"><p>“Great freelancer, communicates well and understands assignments. Works well without supervision.”</p><cite><span>Editing and Review</span><span class="review-stars" role="img" aria-label="5 out of 5 stars">★★★★★</span></cite></blockquote>
+        <blockquote class="client-feedback"><p>“He always delivers amazing content that RANKS and he understands user intent well and crafts his copy around it.”</p><cite><span>Staff Writer for Automotive/Car Website</span><span class="review-stars" role="img" aria-label="5 out of 5 stars">★★★★★</span></cite></blockquote>
+        <blockquote class="client-feedback"><p>“His knowledge of the industry and his ability to cover multiple topics was impressive and super valuable to our new content initiatives.”</p><cite><span>Automotive Researcher &amp; Writer</span><span class="review-stars" role="img" aria-label="5 out of 5 stars">★★★★★</span></cite></blockquote>
+        <blockquote class="client-feedback"><p>“Went above and beyond to research and provide a script that was both accurate and humorous, as asked.”</p><cite><span>Writer for Automotive Channel</span><span class="review-stars" role="img" aria-label="5 out of 5 stars">★★★★★</span></cite></blockquote>
+      </div>
+      <a class="profile-link" data-contact="upworkUrl" href="https://www.upwork.com/freelancers/~0176455030fb68cde5">Read client reviews and explore my work history on Upwork</a>
+      <p class="billing"><strong>I bill hourly, by the article, and by the project. Logged hours cover hourly work only.</strong></p>
+    </div>
+  </div>
+</section>
+<section class="commercial section" id="commercial" aria-labelledby="commercial-title">
+  <div class="wrap two-col">
+    <h2 id="commercial-title">Commercial<br>background</h2>
+    <div>
+      <p class="career-intro">“I’m just looking” is a familiar response on a sales floor. My approach was to get there first with “What are you <strong class="objection-emphasis">just looking</strong> for?” The wording gives customers permission to browse and invites them to tell me what brought them in. Thirteen years in sales taught me to think that carefully about an opening line. I bring the same judgment to editing and AI review, anticipating where people might hesitate and making the next step feel natural.</p>
+      <div class="careergrid">
+        <div><strong>1st–2nd</strong><span>Consistent sales rank among 35–40 automotive salespeople</span></div>
+        <div><strong>5–7</strong><span>In-person salespeople I managed while running store operations</span></div>
+        <div><strong>~$150K</strong><span>Average personal annual earnings across my commercial career</span></div>
+      </div>
+      <details class="response career-detail">
+        <summary><span class="format">Career history</span><strong>Automotive, banking &amp; B2B lead sales</strong><span class="replies">View roles</span></summary>
+        <p><b>Cal Worthington Ford · 11 years.</b> I sold vehicles, negotiated trade-ins and financing, and explained warranties and add-ons to buyers. In management, I coached scripts, gave reps feedback on objections and helped close deals. Our strict sales process improved close ratios and profit margins. My responsibilities also included day-to-day operations and closing the store.</p>
+        <p><b>First National Bank Alaska · 1 year.</b> As a business banker, I developed commercial accounts, assessed each client’s financial needs and recommended banking products that fit the business.</p>
+        <p><b>360Connect · 1 year.</b> In B2B lead sales, I prospected by phone, used Sandler discovery to qualify buyers and managed opportunities in Salesforce from first contact through follow-up and close.</p>
+      </details>
+    </div>
+  </div>
+</section>
+    <section class="about" id="about" aria-labelledby="about-title">
+  <div class="wrap">
+    <div class="about-grid">
+      <div>
+        <h2 id="about-title">More about me</h2>
+        <p>My name is Josh, and I’ve traveled the world with my dog Teemo for more than 10 years. We’ve visited 15 countries so far and have no plans on stopping anytime soon.</p>
+      </div>
+      <img src="assets/joshua-travel-photo.jpg" alt="Josh sitting outdoors with Teemo curled up beside him.">
+    </div>
+    <h3 class="personal-projects-heading" id="personal-projects">Personal projects</h3>
+    <ul class="personal-project-list" role="list">
+      <li>
+        <span class="personal-project-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" focusable="false">
+            <ellipse cx="4.9" cy="10.4" rx="1.6" ry="2.3" transform="rotate(-24 4.9 10.4)"/>
+            <ellipse cx="9.4" cy="6.4" rx="1.65" ry="2.5" transform="rotate(-10 9.4 6.4)"/>
+            <ellipse cx="14.8" cy="6.4" rx="1.65" ry="2.5" transform="rotate(10 14.8 6.4)"/>
+            <ellipse cx="19.3" cy="10.4" rx="1.6" ry="2.3" transform="rotate(24 19.3 10.4)"/>
+            <path d="M6.2 17.4c0-1.8 1.3-2.6 2.4-4 1-1.3 1.7-2.5 3.5-2.5s2.5 1.2 3.5 2.5c1.1 1.4 2.4 2.2 2.4 4 0 1.6-1.1 2.5-2.6 2.5-1.1 0-2.2-.7-3.3-.7s-2.2.7-3.3.7c-1.5 0-2.6-.9-2.6-2.5Z"/>
+          </svg>
+        </span>
+        <div>
+          <h4>Teemo Travels</h4>
+          <p>Teemo gets to be the guide in a series of interactive stories and games based on our travels. In one adventure, players follow him from the airport into Cusco, Peru.</p>
+        </div>
+      </li>
+      <li>
+        <span class="personal-project-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" focusable="false">
+            <rect x="2.5" y="8.5" width="6" height="7" rx="1.5"/>
+            <rect x="15.5" y="2.5" width="6" height="6" rx="1.5"/>
+            <rect x="15.5" y="15.5" width="6" height="6" rx="1.5"/>
+            <path d="M8.5 12H12m0 0V7a1.5 1.5 0 0 1 1.5-1.5h2m-3.5 6.5v5a1.5 1.5 0 0 0 1.5 1.5h2"/>
+          </svg>
+        </span>
+        <div>
+          <h4>EasyMode Systems</h4>
+          <p>When a team copies the same details from a quote into a job tracker, that’s a good place to start. We design custom software around the work people already do by hand.</p>
+        </div>
+      </li>
+      <li>
+        <span class="personal-project-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" focusable="false">
+            <circle cx="8.8" cy="14.1" r="5.4"/><circle cx="16" cy="14.1" r="5.4"/>
+            <path d="m13.2 4.1 1.1-1.5h3.4l1.1 1.5L16 7.5z"/>
+          </svg>
+        </span>
+        <div>
+          <h4>SwiftWed</h4>
+          <p>I’m building a wedding vendor finder around a simple idea. Couples describe their plans and budget once, then find vendors who fit without having to explain the wedding all over again.</p>
+        </div>
+      </li>
+    </ul>
+  </div>
+</section>
+  </main>
+  <footer id="contact"><div class="wrap contact"><div><h2>Résumé &amp; contact</h2><p class="footer-deck">I’m open to remote roles in senior editing and editorial operations, as well as work evaluating and training AI for sales and customer service.</p><a class="email" data-contact="email" href="mailto:josh.m.barrett@outlook.com">josh.m.barrett@outlook.com <svg aria-hidden="true"><use href="#up"/></svg></a></div><div class="footerlinks">
+  <a class="under" data-contact="onePageResumeUrl" data-resume-source="Joshua-Barrett-Resume-One-Page.pdf" download="Joshua-Barrett-Resume-One-Page.pdf" href="Joshua-Barrett-Resume-One-Page.pdf">One-page résumé (PDF)</a>
+  <a class="under" data-contact="resumeUrl" data-resume-source="Joshua-Barrett-Resume.pdf" download="Joshua-Barrett-Resume.pdf" href="Joshua-Barrett-Resume.pdf">Two-page résumé (PDF)</a>
+  <a class="under" href="resume-editable.txt" download="resume-editable.txt">Résumé (plain text)</a>
+  <a class="under" data-contact="linkedinUrl" href="https://www.linkedin.com/in/joshua-b-48616b87/">LinkedIn <svg aria-hidden="true"><use href="#up"/></svg></a>
+</div></div></footer>
+<script>
+    const mobileMenu = document.querySelector('.phone-menu');
+    mobileMenu.addEventListener('click', event => {
+      if (event.target.closest('a')) mobileMenu.open = false;
+    });
+    mobileMenu.addEventListener('keydown', event => {
+      if (event.key === 'Escape' && mobileMenu.open) {
+        mobileMenu.open = false;
+        mobileMenu.querySelector('summary').focus();
+      }
+    });
+  </script>
+<script type="application/json" id="portfolio-config">{
+  "email": "josh.m.barrett@outlook.com",
+  "linkedinUrl": "https://www.linkedin.com/in/joshua-b-48616b87/",
+  "upworkUrl": "https://www.upwork.com/freelancers/~0176455030fb68cde5",
+  "resumeUrl": "Joshua-Barrett-Resume.pdf",
+  "onePageResumeUrl": "Joshua-Barrett-Resume-One-Page.pdf",
+  "writingSamples": []
+}</script><script>(function applyConfig() {
+  const config = JSON.parse(document.getElementById('portfolio-config').textContent);
+  const safeUrl = raw => typeof raw === 'string' && /^(https?:\/\/|#|(?!(?:\/|[a-z][a-z\d+.-]*:|\\|\.\.\/))[^\s"'<>]+$)/i.test(raw);
+  for (const link of document.querySelectorAll('[data-contact]')) {
+    const key = link.dataset.contact;
+    const setting = config[key];
+    if (key === 'email') {
+      if (/^[^\s@<>]+@[^\s@<>]+\.[^\s@<>]+$/.test(setting || '')) {
+        link.href = 'mailto:' + setting;
+        const label = Array.from(link.childNodes).find(node => node.nodeType === 3 && node.textContent.trim());
+        if (label) label.textContent = setting + ' ';
+      }
+    } else if (setting && safeUrl(setting)) {
+      if (setting === link.dataset.resumeSource) continue;
+      link.href = setting;
+      if (link.hasAttribute('data-resume-source')) {
+        if (/^https?:/i.test(setting)) link.removeAttribute('download');
+        else link.setAttribute('download', '');
+      }
+    } else if (!setting && (key === 'linkedinUrl' || key === 'upworkUrl')) {
+      link.hidden = true;
+    }
+  }
+  for (const update of config.writingSamples || []) {
+    const card = Array.from(document.querySelectorAll('[data-sample]')).find(link => link.dataset.sample === update.id);
+    if (!card) continue;
+    if (safeUrl(update.url)) card.href = update.url;
+    for (const [selector, text] of [['h3', update.title], ['.format', update.kind]]) {
+      if (text && card.querySelector(selector)) card.querySelector(selector).textContent = text;
+    }
+    if (update.image && safeUrl(update.image) && card.querySelector('img')) card.querySelector('img').src = update.image;
+  }
+})();</script><script>const legacySamples={"#editing-sample":"samples/from-ai-draft-to-publication-ready-copy.html","#technical-sample":"samples/choosing-a-crate-engine.html","#campaign-sample":"samples/one-travel-bowl-four-pieces-of-copy.html","#warranty-sample":"samples/warranty-response-evaluation.html","#seo-sample":"samples/seo-content-brief.html","#coaching-sample":"samples/sales-ai-coaching.html"};function followSample(){const target=legacySamples[location.hash];if(target)location.replace(target)}window.addEventListener("hashchange",followSample);followSample()</script></body>
+</html>
