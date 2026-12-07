@@ -27,6 +27,7 @@ function travelAlerts(a,b){const alerts=[];const f=form.elements;
 function render(a,b,push){
  const applicable=b.review==='reviewed-summary'&&(b.scope==='eu-framework'||b.scope==='global-overview'||isUS(a));
  const alerts=travelAlerts(a,b);
+ if(b.scope==='global-overview')alerts.unshift('This is a country overview, not a completed check of every departure route. Confirm the conditions for a dog departing '+a.name+' before using it as a complete travel checklist.');
  if(b.scope==='eu-framework'&&['united-kingdom','scotland','wales'].includes(a.id))alerts.push('An EU pet passport issued to an owner resident in Great Britain is not valid for travel from Great Britain into the EU. Check the current health-certificate route or an applicable re-entry exception.');
  if(b.review!=='reviewed-summary')alerts.unshift('This destination is listed, but its requirements are still being researched. No entry decision, deadline, or exemption has been verified for your route.');
  let facts=b.facts,steps=b.steps,first=b.first;
@@ -55,7 +56,7 @@ function render(a,b,push){
  html+=section('Flights, carriers, and connections','<p>'+esc(data.notices.airline)+'</p><p>Check each leg with the airline that actually operates it. An approval on an earlier trip is not a reservation or carrier approval for this one.</p>',false);
  html+=section('What could change this checklist','<p>'+esc(b.watch)+'</p><p>Tell the authority if this is a puppy, a restricted breed or mix, more than five pets, a sale or adoption, an unaccompanied shipment, or a dog with recent travel in another country. Those details can change the process.</p>',false);
  if(b.personal)html+='<aside class="tt-tips"><p class="eyebrow">Josh’s experience · separate from the rules</p><p>'+esc(b.personal)+'</p><a href="'+esc(root.dataset.dogArticle)+'">Read our dog-travel story</a></aside>';
- html+=section('Official sources and documents',sourceList(b)+'<p class="tt-help">These links are the government documents behind the summary. The dates and conditions inside the current documents take priority if they change.</p>',false);
+ html+=section('Official sources and documents',sourceList(b)+'<p class="tt-help">These are the official sources behind the summary. Airline policies are identified separately and do not replace entry requirements. The current source documents take priority if their conditions change.</p>',false);
  html+='<div class="tt-actions">'+(b.review==='reviewed-summary'?'<a class="btn" href="'+esc(root.dataset.countryBase+b.id+'/')+'">Full '+esc(b.name)+' guide <span aria-hidden="true">↗</span></a>':'<a class="btn" href="'+esc(b.sources[0].url)+'" target="_blank" rel="noopener">Check the official guidance <span aria-hidden="true">↗</span></a>')+'<button class="btn secondary" type="button" data-print>Print checklist</button><button class="btn secondary" type="button" data-share>Copy trip link</button></div><p class="tt-status" role="status" id="dog-status"></p><p class="tt-disclaimer">'+esc(data.notices.independent)+'</p>';
  result.innerHTML=html;result.hidden=false;empty.hidden=true;
  result.querySelector('[data-print]').addEventListener('click',()=>window.print());
