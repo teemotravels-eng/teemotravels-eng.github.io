@@ -6,6 +6,7 @@ const norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().re
 const index=new Map();countries.forEach(c=>[c.name,c.id,...c.aliases].forEach(a=>index.set(norm(a),c)));[['USA','United States'],['US','United States'],['UK','United Kingdom'],['UAE','United Arab Emirates'],['Turkey','Türkiye']].forEach(([a,b])=>{const c=index.get(norm(b));if(c)index.set(norm(a),c);});
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const find=v=>index.get(norm(v));const isUS=c=>c.id==='united-states';
+const isGB=c=>['united-kingdom','scotland','wales'].includes(c.id);
 const passportOrigins=new Set([...data.euMembers,'Andorra','Switzerland','Faroe Islands','Gibraltar','Greenland','Iceland','Liechtenstein','Monaco','Norway','Northern Ireland']);
 const fmt=iso=>new Date(iso+'T12:00:00Z').toLocaleDateString('en-US',{year:'numeric',month:'short',day:'numeric',timeZone:'UTC'});
 function section(title,html,open){return '<details class="tt-section"'+(open?' open':'')+'><summary>'+title+'</summary><div>'+html+'</div></details>';}
@@ -25,7 +26,10 @@ function travelAlerts(a,b){const alerts=[];const f=form.elements;
  return alerts;
 }
 function render(a,b,push){
- const applicable=b.review==='reviewed-summary'&&(b.scope==='eu-framework'||b.scope==='global-overview'||isUS(a));
+ const originRestricted=b.scope==='us-origin'||b.scope==='gb-origin';
+ const originMatches=b.scope==='us-origin'?isUS(a):b.scope==='gb-origin'?isGB(a):true;
+ const originLabel=b.scope==='gb-origin'?'Great Britain':'U.S.';
+ const applicable=b.review==='reviewed-summary'&&originMatches;
  const alerts=travelAlerts(a,b);
  if(b.scope==='global-overview')alerts.unshift('This is a country overview, not a completed check of every departure route. Confirm the conditions for a dog departing '+a.name+' before using it as a complete travel checklist.');
  if(b.scope==='eu-framework'&&['united-kingdom','scotland','wales','channel-islands','isle-of-man'].includes(a.id))alerts.push('An EU pet passport issued to an owner resident in Great Britain, the Channel Islands, or the Isle of Man is not valid for travel from those places into the EU. Check the current health-certificate route or an applicable re-entry exception.');
@@ -42,13 +46,13 @@ function render(a,b,push){
   first=passportRoute?'Check the dog’s eligible passport or continuing travel certificate, current rabies protection, and any destination-specific tapeworm treatment.':listed?'Check the microchip and rabies records, then arrange the current entry certificate or confirm an eligible passport/re-entry exception.':'Check the rabies blood-test sequence and waiting period before choosing the final certificate date.';
   if(passportRoute)steps=[['Check the travel document','Match the dog’s chip to an eligible passport or accepted continuing certificate. Ask the authority about any missing or invalid document.'],['Check continuous rabies protection','Review the primary-course wait and every subsequent booster date with the veterinarian.'],['Arrange any destination-specific dog treatment','Finland, Ireland, Malta, and Northern Ireland have tapeworm conditions. Check the exact route and any exemption before relying on it.'],['Carry the dog’s complete records','Check transit outside this framework, national breed rules, and the operating airline separately.']];
  }
- let html='<p class="tt-route">'+esc(a.name)+' <span aria-hidden="true">→</span> '+esc(b.name)+'</p><h2 tabindex="-1">Your dog’s trip to '+esc(b.name)+'</h2><p class="tt-meta"><span class="tt-badge'+(!applicable?' pending':'')+'">'+(applicable?(b.scope==='eu-framework'?'EU framework summary':b.scope==='global-overview'?'Government-source overview':'U.S.-departure summary'):'Route needs confirmation')+'</span>'+(b.checked?'<span>Sources checked '+fmt(b.checked)+'</span>':'<span>Requirements not yet verified</span>')+'</p>';
- html+='<p>'+esc(b.scope==='us-origin'&&!isUS(a)?'We have not verified '+b.name+'’s dog-entry requirements for a dog departing '+a.name+'. The linked authority needs to confirm the applicable conditions before this trip can have a reliable checklist.':b.summary)+'</p>';
+ let html='<p class="tt-route">'+esc(a.name)+' <span aria-hidden="true">→</span> '+esc(b.name)+'</p><h2 tabindex="-1">Your dog’s trip to '+esc(b.name)+'</h2><p class="tt-meta"><span class="tt-badge'+(!applicable?' pending':'')+'">'+(applicable?(b.scope==='eu-framework'?'EU framework summary':b.scope==='global-overview'?'Government-source overview':originLabel+'-departure summary'):'Route needs confirmation')+'</span>'+(b.checked?'<span>Sources checked '+fmt(b.checked)+'</span>':'<span>Requirements not yet verified</span>')+'</p>';
+ html+='<p>'+esc(originRestricted&&!originMatches?'We have not verified '+b.name+'’s dog-entry requirements for a dog departing '+a.name+'. The linked authority needs to confirm the applicable conditions before this trip can have a reliable checklist.':b.summary)+'</p>';
  if(alerts.length)html+='<div class="tt-notice">'+alerts.map(t=>'<p>'+esc(t)+'</p>').join('')+'</div>';
  html+='<div class="tt-start"><p class="eyebrow">Start with this</p><p>'+esc(applicable?first:'Obtain the destination authority’s written conditions for a dog traveling from '+a.name+'. Share them with your veterinarian before booking the trip.')+'</p></div>';
  const factCards='<div class="tt-facts">'+facts.map(f=>'<div class="tt-fact"><span>'+esc(f[0])+'</span><strong>'+esc(f[1])+'</strong><small>'+esc(f[2])+'</small></div>').join('')+'</div>';
  const orderedSteps='<ol>'+steps.map(s=>'<li><strong>'+esc(s[0])+'</strong><p>'+esc(s[1])+'</p></li>').join('')+'</ol>';
- if(b.scope==='us-origin'&&!isUS(a))html+=section('U.S.-departure background — not verified for this route','<p>'+esc(b.summary)+'</p>'+factCards+'<h3>Steps on the U.S.-departure route</h3>'+orderedSteps,false);
+ if(originRestricted&&!originMatches)html+=section(originLabel+'-departure background — not verified for this route','<p>'+esc(b.summary)+'</p>'+factCards+'<h3>Steps on the '+esc(originLabel)+'-departure route</h3>'+orderedSteps,false);
  else {html+=factCards;html+=section('What to do, in order',orderedSteps,true);}
  let departure=a.exit?'<p>'+esc(a.exit.summary)+'</p><ol>'+a.exit.steps.map(s=>'<li><strong>'+esc(s[0])+'</strong><p>'+esc(s[1])+'</p></li>').join('')+'</ol><p>'+esc(a.exit.note)+'</p>'+sourceList(a.exit)+'<p class="tt-help">Export sources checked '+esc(fmt(a.exit.checked))+'.</p>':'<p>'+esc('Check '+a.name+'’s export process with its animal-health authority. The destination’s entry rules do not tell you how to obtain the departure-country export endorsement. Plan the return journey separately.')+'</p>';
  if(isUS(b)&&!isUS(a))departure+='<p><a href="https://www.cdc.gov/importation/dogs/index.html" target="_blank" rel="noopener">Check the CDC rules for entering or returning to the United States</a>.</p>';
