@@ -28,7 +28,7 @@ function render(a,b,push){
  const applicable=b.review==='reviewed-summary'&&(b.scope==='eu-framework'||b.scope==='global-overview'||isUS(a));
  const alerts=travelAlerts(a,b);
  if(b.scope==='global-overview')alerts.unshift('This is a country overview, not a completed check of every departure route. Confirm the conditions for a dog departing '+a.name+' before using it as a complete travel checklist.');
- if(b.scope==='eu-framework'&&['united-kingdom','scotland','wales'].includes(a.id))alerts.push('An EU pet passport issued to an owner resident in Great Britain is not valid for travel from Great Britain into the EU. Check the current health-certificate route or an applicable re-entry exception.');
+ if(b.scope==='eu-framework'&&['united-kingdom','scotland','wales','channel-islands','isle-of-man'].includes(a.id))alerts.push('An EU pet passport issued to an owner resident in Great Britain, the Channel Islands, or the Isle of Man is not valid for travel from those places into the EU. Check the current health-certificate route or an applicable re-entry exception.');
  if(b.review!=='reviewed-summary')alerts.unshift('This destination is listed, but its requirements are still being researched. No entry decision, deadline, or exemption has been verified for your route.');
  let facts=b.facts,steps=b.steps,first=b.first;
  if(b.scope==='eu-framework'){
