@@ -124,26 +124,29 @@
 .pub-mast .bln-menu nav a{display:block!important;padding:13px 15px!important;margin:0!important;color:#102e40!important;background:transparent;text-decoration:none!important;border:0!important;border-radius:4px;font:600 14px/1.45 BLSans,'DM Sans',Arial,sans-serif!important;white-space:normal}
 .pub-mast .bln-menu nav a:hover,.pub-mast .bln-menu nav a:focus-visible{background:#e9eeea!important;text-decoration:underline!important;text-underline-offset:3px}
 </style><style id="bln-carousel-style">
-.bl-journal .bl-hero-slider{isolation:isolate;touch-action:pan-y}
-.bl-journal .bl-intro p+p{margin-top:16px}
-.bl-journal .bl-slide{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;transition:opacity .75s ease;pointer-events:none;z-index:1}
-.bl-journal .bl-slide.is-active{opacity:1;z-index:2}
-.bl-journal .bl-slide img{width:100%;height:100%;object-fit:cover}
-.bl-journal .bl-hero-slider .bl-slide figcaption{top:14px;left:14px;right:auto!important;bottom:auto!important;height:auto!important;width:max-content!important;max-width:calc(100% - 28px);padding:6px 10px;background:#102e40df;border:1px solid #ffffff45;font:500 12px/1.4 var(--sans);letter-spacing:0;text-align:left}
-.bl-journal .bl-slider-controls{position:absolute;z-index:4;left:14px;bottom:14px;width:calc(100% - 28px);max-width:345px;display:flex;align-items:center;justify-content:space-between;gap:4px;padding:5px 6px;background:#102e40e8;border:1px solid #ffffff55;border-radius:4px;color:white;backdrop-filter:blur(8px);box-sizing:border-box}
-.bl-journal .bl-slider-controls[hidden]{display:none}
-.bl-journal .bl-slider-controls button{display:inline-flex;align-items:center;justify-content:center;flex:none;min-width:30px;height:32px;padding:0 5px;border:0;border-radius:3px;background:transparent;color:white;font:500 13px/1 var(--sans);cursor:pointer;box-sizing:border-box}
-.bl-journal .bl-slider-controls button:hover{background:#ffffff20}
-.bl-journal .bl-slider-controls button:focus-visible{outline:2px solid #e8c681;outline-offset:2px}
-.bl-journal .bl-slider-controls .bl-arrow{font:400 29px/1 Arial,sans-serif}
-.bl-journal .bl-slider-dots{display:flex;align-items:center;gap:0}
-.bl-journal .bl-slider-dots button{min-width:24px;padding:0 4px}
-.bl-journal .bl-slider-dots span{display:block;width:6px;height:6px;border-radius:8px;background:#ffffff65;transition:width .25s ease,background .25s ease}
-.bl-journal .bl-slider-dots button[aria-pressed="true"] span{width:17px;background:white}
-.bl-journal .bl-slider-count{font:500 11px/1 var(--sans);white-space:nowrap;letter-spacing:.06em;padding:0 4px}
-.bl-journal .bl-slider-controls .bl-pause{gap:6px;padding:0 8px;min-width:67px;border-left:1px solid #ffffff30;border-radius:0}
-@media(max-width:430px){.bl-journal .bl-slider-count{display:none}.bl-journal .bl-hero-slider .bl-slide figcaption{font-size:10px;padding:4px 7px;top:9px;left:9px}.bl-journal .bl-slider-controls{left:9px;bottom:9px;width:calc(100% - 18px);max-width:320px}}
-@media(prefers-reduced-motion:reduce){.bl-journal .bl-slide,.bl-journal .bl-slider-dots span{transition:none}}
+.bl-journal .bl-feature-carousel{position:relative;isolation:isolate;overflow:hidden;width:100%;height:min(72vh,680px);min-height:460px;background:#102e40;color:white;touch-action:pan-y}
+.bl-journal .bl-feature-slide{position:absolute;inset:0;margin:0;opacity:0;z-index:1;pointer-events:none;transition:opacity .75s ease}
+.bl-journal .bl-feature-slide.is-active{opacity:1;z-index:2;pointer-events:auto}
+.bl-journal .bl-feature-slide>img{position:absolute;inset:0;width:100%;height:100%;max-width:none;object-fit:cover}
+.bl-journal .bl-feature-slide::after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,#092331d9 0%,#09233183 47%,#09233112 100%),linear-gradient(0deg,#0923319e,transparent 75%);pointer-events:none}
+.bl-journal .bl-feature-copy{position:relative;z-index:1;display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-end;height:100%;width:min(1240px,calc(100% - clamp(96px,12vw,190px)));margin:auto;padding:68px 0;box-sizing:border-box}
+.bl-journal .bl-feature-category{font:650 12px/1.5 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:#f4eee0;margin:0 0 14px}
+.bl-journal .bl-feature-copy h2{font:720 clamp(36px,3.8vw,64px)/1.035 var(--sans);letter-spacing:-.045em;max-width:23ch;text-wrap:balance;color:#fff;margin:0 0 27px}
+.bl-journal .bl-feature-link{display:inline-flex;align-items:center;gap:20px;padding:12px 0 8px;border-bottom:1px solid #ffffffb0;color:white;font:650 14px/1.4 var(--sans);text-decoration:none}
+.bl-journal .bl-feature-link:hover{border-bottom-width:2px;padding-bottom:7px}
+.bl-journal .bl-feature-link:focus-visible{outline:3px solid #e8c681;outline-offset:7px}
+.bl-journal .bl-feature-place{position:absolute;z-index:3;top:20px;right:24px;color:white;background:#102e4070;border:1px solid #ffffff35;padding:5px 9px;font:500 11px/1.4 var(--sans)}
+.bl-journal .bl-feature-arrow{position:absolute;z-index:4;top:50%;transform:translateY(-50%);display:flex;align-items:center;justify-content:center;width:44px;height:54px;padding:0;border:1px solid #ffffff65;border-radius:2px;background:#102e4040;color:#fff;cursor:pointer;backdrop-filter:blur(5px)}
+.bl-journal .bl-feature-arrow svg{width:15px;height:23px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.bl-journal .bl-feature-arrow:hover{background:#102e40a6;border-color:#fff}
+.bl-journal .bl-feature-arrow:focus-visible{outline:3px solid #e8c681;outline-offset:4px}
+.bl-journal .bl-feature-prev{left:20px}.bl-journal .bl-feature-next{right:20px}
+.bl-journal .bl-feature-arrow[hidden]{display:none}
+.bl-journal .bl-intro{width:min(960px,calc(100% - clamp(40px,9vw,120px)));margin:clamp(42px,5vw,74px) auto;text-align:center}
+.bl-journal .bl-intro h1{font:720 clamp(30px,3vw,44px)/1.1 var(--sans);letter-spacing:-.04em;color:var(--ink);margin:0 0 20px;text-wrap:balance}
+.bl-journal .bl-intro p{max-width:770px;margin:auto;font:400 clamp(19px,1.65vw,24px)/1.55 var(--display);color:var(--ink)}
+@media(max-width:700px){.bl-journal .bl-feature-carousel{height:min(72svh,600px);min-height:470px}.bl-journal .bl-feature-copy{width:calc(100% - 72px);padding:58px 0 45px}.bl-journal .bl-feature-copy h2{font-size:clamp(31px,6.8vw,43px);line-height:1.07;max-width:21ch;margin-bottom:22px}.bl-journal .bl-feature-category{font-size:10px;margin-bottom:13px}.bl-journal .bl-feature-arrow{width:32px;height:46px;top:38%}.bl-journal .bl-feature-prev{left:7px}.bl-journal .bl-feature-next{right:7px}.bl-journal .bl-feature-place{top:12px;right:14px;font-size:10px}.bl-journal .bl-feature-slide::after{background:linear-gradient(0deg,#092331ed 0%,#09233195 53%,#09233116 100%)}}
+@media(prefers-reduced-motion:reduce){.bl-journal .bl-feature-slide{transition:none}}
 </style></head><body>
 <!-- WP:BEGIN -->
 <div class="bl-journal alignfull" id="bl-top">
@@ -154,17 +157,8 @@
     </div>
   </header>
   <main>
-    <section class="week-cover dog-cover" aria-labelledby="bl-title">
-      <div class="week-cover-inner">
-        <div class="week-cover-copy">
-          <p class="pub-breadcrumb">Travel journal</p>
-          <h1 id="bl-title">Slow Travel <em>One Month at a Time</em></h1>
-          <p class="byline">By <strong>Josh Barrett</strong></p>
-        </div>
-        <section class="cover-photo bl-hero-slider" aria-label="Travel photographs" aria-roledescription="carousel"><figure class="bl-slide is-active" role="group" aria-roledescription="slide" aria-label="1 of 4" aria-hidden="false"><img src="../assets/first-week/photo-02.jpg" width="2048" height="1536" alt="A rainbow over rooftops and mountains in Cuenca, Ecuador." decoding="async" fetchpriority="high" style="object-position:50% 50%"><figcaption>Cuenca, Ecuador</figcaption></figure><figure class="bl-slide" role="group" aria-roledescription="slide" aria-label="2 of 4" aria-hidden="true"><img src="../assets/airbnb/olon-pacific-evening-9fdb7519.webp" width="1440" height="1405" alt="Evening light on the Pacific through trees near our hillside apartment in Olón, Ecuador." decoding="async" fetchpriority="low" style="object-position:50% 44%"><figcaption>The Pacific from our hillside stay in Olón, Ecuador</figcaption></figure><figure class="bl-slide" role="group" aria-roledescription="slide" aria-label="3 of 4" aria-hidden="true"><img src="../assets/home/batumi-may-6-park.jpg" width="1536" height="2048" alt="Teemo exploring the grass beside the lake in Batumi’s May 6 Park." decoding="async" fetchpriority="low" style="object-position:50% 61%"><figcaption>Teemo at May 6 Park, Batumi, Georgia</figcaption></figure><figure class="bl-slide" role="group" aria-roledescription="slide" aria-label="4 of 4" aria-hidden="true"><img src="../assets/first-week/photo-05.jpg" width="1536" height="2048" alt="A street and plaza in Cusco, Peru, with mountains beyond the buildings." decoding="async" fetchpriority="low" style="object-position:50% 45%"><figcaption>Cusco, Peru</figcaption></figure><div class="bl-slider-controls" hidden><button class="bl-prev bl-arrow" type="button" aria-label="Previous photo">‹</button><div class="bl-slider-dots" aria-label="Choose a photograph"><button type="button" aria-label="Show photo 1: Cuenca, Ecuador" aria-pressed="true"><span aria-hidden="true"></span></button><button type="button" aria-label="Show photo 2: The Pacific from our hillside stay in Olón, Ecuador" aria-pressed="false"><span aria-hidden="true"></span></button><button type="button" aria-label="Show photo 3: Teemo at May 6 Park, Batumi, Georgia" aria-pressed="false"><span aria-hidden="true"></span></button><button type="button" aria-label="Show photo 4: Cusco, Peru" aria-pressed="false"><span aria-hidden="true"></span></button></div><span class="bl-slider-count" aria-hidden="true">01 / 04</span><button class="bl-pause" type="button" aria-label="Pause slideshow" aria-pressed="false"><span class="bl-pause-icon" aria-hidden="true">Ⅱ</span><span class="bl-pause-text">Pause</span></button><button class="bl-next bl-arrow" type="button" aria-label="Next photo">›</button></div></section>
-      </div>
-    </section>
-    <div class="bl-intro"><p>I’m Josh. These days, I travel with my fiancée, Abi, and my dog, Teemo. </p><p>After 15 countries and 128 Airbnb stays, I’ve learned to check how steep the walk home is before I buy a sack of potatoes.</p></div>
+    <section class="bl-feature-carousel bl-hero-slider" aria-label="Featured travel guides" aria-roledescription="carousel"><article class="bl-feature-slide is-active" role="group" aria-roledescription="slide" aria-label="1 of 3" aria-hidden="false"><img src="../assets/first-week/photo-02.jpg" width="2048" height="1536" alt="A rainbow over rooftops and mountains in Cuenca, Ecuador." decoding="async" fetchpriority="high" style="object-position:50% 53%"><div class="bl-feature-copy"><p class="bl-feature-category">Slow travel</p><h2>A Slow Travel Guide to Your First Week Somewhere New</h2><a class="bl-feature-link" href="../samples/first-week-in-a-new-city.html" aria-label="Read A Slow Travel Guide to Your First Week Somewhere New">Read the guide <span aria-hidden="true">↗</span></a></div><span class="bl-feature-place">Cuenca, Ecuador</span></article><article class="bl-feature-slide" role="group" aria-roledescription="slide" aria-label="2 of 3" aria-hidden="true"><img src="../assets/airbnb/olon-pacific-evening-9fdb7519.webp" width="1440" height="1405" alt="Evening light on the Pacific through trees near our hillside apartment in Olón, Ecuador." decoding="async" fetchpriority="low" style="object-position:50% 44%"><div class="bl-feature-copy"><p class="bl-feature-category">Monthly stays</p><h2>Booking an Airbnb for a Month? What I Check After 128 Trips</h2><a class="bl-feature-link" href="../samples/airbnb-monthly-stays.html" aria-label="Read Booking an Airbnb for a Month? What I Check After 128 Trips" tabindex="-1">Read the guide <span aria-hidden="true">↗</span></a></div><span class="bl-feature-place">Olón, Ecuador</span></article><article class="bl-feature-slide" role="group" aria-roledescription="slide" aria-label="3 of 3" aria-hidden="true"><img src="../assets/dog-travel/photo-02.jpg" width="1600" height="1200" alt="Teemo on Batumi’s pebbled beach at sunset on the Black Sea." decoding="async" fetchpriority="low" style="object-position:54% 57%"><div class="bl-feature-copy"><p class="bl-feature-category">Traveling with a dog</p><h2>I’ve Traveled to 15 Countries With My Dog. Here’s Where I’d Go Back</h2><a class="bl-feature-link" href="../samples/dog-friendly-vacations-abroad.html" aria-label="Read I’ve Traveled to 15 Countries With My Dog. Here’s Where I’d Go Back" tabindex="-1">Read the guide <span aria-hidden="true">↗</span></a></div><span class="bl-feature-place">Batumi, Georgia</span></article><button class="bl-feature-arrow bl-feature-prev" type="button" aria-label="Previous article" hidden><svg viewBox="0 0 16 24" aria-hidden="true"><path d="M12 3 3 12l9 9"/></svg></button><button class="bl-feature-arrow bl-feature-next" type="button" aria-label="Next article" hidden><svg viewBox="0 0 16 24" aria-hidden="true"><path d="m4 3 9 9-9 9"/></svg></button></section>
+<div class="bl-intro"><h1>Slow travel and monthly stays</h1><p>Hi, I’m Josh. I travel with my fiancée, Abi, and my dog, Teemo. After 15 countries and 128 Airbnb stays, I write practical guides to choosing a monthly rental, settling in somewhere new, and traveling with a dog.</p></div>
     <section id="bl-stories" class="bl-index" aria-labelledby="bl-index-title">
       <h2 id="bl-index-title">The travel guides</h2>
       <div class="bl-stories-grid">
@@ -196,19 +190,17 @@
 </div>
 <!-- WP:END -->
 <script id="bln-navigation-script">(function(){var menu=document.querySelector('.pub-mast .bln-menu');if(!menu)return;menu.addEventListener('keydown',function(e){if(e.key!=='Escape')return;menu.open=false;menu.querySelector('summary').focus()});document.addEventListener('click',function(e){if(!menu.open)return;if(menu.contains(e.target))return;menu.open=false})})();</script><script id="bln-carousel-script">(function(){
-var root=document.querySelector('.bl-hero-slider');if(!root)return;
-var slides=Array.from(root.querySelectorAll('.bl-slide'));if(2>slides.length)return;
-var controls=root.querySelector('.bl-slider-controls'),dots=Array.from(root.querySelectorAll('.bl-slider-dots button')),pause=root.querySelector('.bl-pause'),count=root.querySelector('.bl-slider-count');
-var motion=matchMedia('(prefers-reduced-motion: reduce)'),paused=motion.matches,hovered=false,focused=false,inView=true,active=0,timer;
-controls.hidden=false;
-function schedule(){clearTimeout(timer);if(paused)return;if(hovered)return;if(focused)return;if(!inView)return;if(document.hidden)return;timer=setTimeout(function(){show(active+1)},6500)}
-function show(n){active=(n+slides.length)%slides.length;slides.forEach(function(s,i){s.classList.toggle('is-active',i===active);s.setAttribute('aria-hidden',String(i!==active))});dots.forEach(function(b,i){b.setAttribute('aria-pressed',String(i===active))});count.textContent=String(active+1).padStart(2,'0')+' / '+String(slides.length).padStart(2,'0');schedule()}
-function updatePause(){pause.setAttribute('aria-label',paused?'Resume slideshow':'Pause slideshow');pause.setAttribute('aria-pressed',String(paused));pause.querySelector('.bl-pause-icon').textContent=paused?'▶':'Ⅱ';pause.querySelector('.bl-pause-text').textContent=paused?'Play':'Pause';schedule()}
-root.querySelector('.bl-prev').addEventListener('click',function(){show(active-1)});root.querySelector('.bl-next').addEventListener('click',function(){show(active+1)});
-dots.forEach(function(b,i){b.addEventListener('click',function(){show(i)})});pause.addEventListener('click',function(){paused=!paused;updatePause()});
+var root=document.querySelector('.bl-feature-carousel');if(!root)return;var slides=Array.from(root.querySelectorAll('.bl-feature-slide'));if(2>slides.length)return;
+var active=0,timer,hovered=false,focused=false,inView=true,start=null,swiped=false,motion=matchMedia('(prefers-reduced-motion: reduce)');
+root.querySelectorAll('.bl-feature-arrow').forEach(function(b){b.hidden=false});
+function schedule(){clearTimeout(timer);if(motion.matches)return;if(hovered)return;if(focused)return;if(!inView)return;if(document.hidden)return;timer=setTimeout(function(){show(active+1)},6500)}
+function show(n){active=(n+slides.length)%slides.length;slides.forEach(function(s,i){s.classList.toggle('is-active',i===active);s.setAttribute('aria-hidden',String(i!==active));s.querySelector('a').tabIndex=i===active?0:-1});schedule()}
+root.querySelector('.bl-feature-prev').addEventListener('click',function(){show(active-1)});root.querySelector('.bl-feature-next').addEventListener('click',function(){show(active+1)});
 root.addEventListener('pointerenter',function(e){if(e.pointerType!=='mouse')return;hovered=true;schedule()});root.addEventListener('pointerleave',function(){hovered=false;schedule()});
 root.addEventListener('focusin',function(){focused=true;schedule()});root.addEventListener('focusout',function(e){if(root.contains(e.relatedTarget))return;focused=false;schedule()});
+root.addEventListener('pointerdown',function(e){if(e.pointerType==='mouse')return;start={x:e.clientX,y:e.clientY}});
+root.addEventListener('pointerup',function(e){if(!start)return;var dx=e.clientX-start.x,dy=e.clientY-start.y;start=null;if(45>Math.abs(dx))return;if(Math.abs(dy)*1.4>Math.abs(dx))return;swiped=true;show(active+(dx>0?-1:1));setTimeout(function(){swiped=false},400)});
+root.addEventListener('pointercancel',function(){start=null});root.addEventListener('click',function(e){if(!swiped)return;e.preventDefault();e.stopPropagation()},true);
 root.addEventListener('keydown',function(e){if(e.key==='ArrowLeft'){e.preventDefault();show(active-1)}if(e.key==='ArrowRight'){e.preventDefault();show(active+1)}});
-document.addEventListener('visibilitychange',schedule);if('IntersectionObserver' in window){new IntersectionObserver(function(entries){inView=entries[0].isIntersecting;schedule()},{threshold:.15}).observe(root)}
-if(motion.addEventListener)motion.addEventListener('change',function(e){paused=e.matches;updatePause()});show(0);updatePause();
+document.addEventListener('visibilitychange',schedule);if('IntersectionObserver' in window)new IntersectionObserver(function(e){inView=e[0].isIntersecting;schedule()},{threshold:.15}).observe(root);if(motion.addEventListener)motion.addEventListener('change',schedule);show(0);
 })();</script></body></html>
