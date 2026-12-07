@@ -1,8 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url><loc>https://teemotravels-eng.github.io/</loc></url>
-  <url><loc>https://teemotravels-eng.github.io/basically-locals/</loc></url>
-  <url><loc>https://teemotravels-eng.github.io/samples/airbnb-monthly-stays.html</loc></url>
-  <url><loc>https://teemotravels-eng.github.io/samples/first-week-in-a-new-city.html</loc></url>
-  <url><loc>https://teemotravels-eng.github.io/samples/dog-friendly-vacations-abroad.html</loc></url>
+  <url>
+    <loc>https://teemotravels-eng.github.io/basically-locals/</loc>
+    <image:image><image:loc>https://teemotravels-eng.github.io/assets/first-week/photo-06.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://teemotravels-eng.github.io/samples/airbnb-monthly-stays.html</loc>
+    <image:image><image:loc>https://teemotravels-eng.github.io/assets/airbnb/olon-pacific-evening-9fdb7519.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://teemotravels-eng.github.io/samples/first-week-in-a-new-city.html</loc>
+    <image:image><image:loc>https://teemotravels-eng.github.io/assets/first-week/photo-02.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://teemotravels-eng.github.io/samples/dog-friendly-vacations-abroad.html</loc>
+    <image:image><image:loc>https://teemotravels-eng.github.io/assets/dog-travel/photo-02.jpg</image:loc></image:image>
+  </url>
 </urlset>
