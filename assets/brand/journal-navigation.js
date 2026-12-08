@@ -200,8 +200,7 @@ function enableJournalLinkTargets(){
     if(!anchor.hasAttribute('href')) return;
     const url=new URL(anchor.href,location.href);
     if(!['http:','https:'].includes(url.protocol)) return;
-    const jump=url.hash && url.origin===location.origin && url.pathname===location.pathname && url.search===location.search;
-    if(jump){if(anchor.target==='_blank')anchor.removeAttribute('target');return}
+    if(url.origin===location.origin){if(anchor.target==='_blank')anchor.removeAttribute('target');return}
     anchor.target='_blank';
     anchor.relList.add('noopener');
   }
