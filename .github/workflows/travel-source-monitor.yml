@@ -24,13 +24,15 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - name: Refresh written travel advisories
+        run: python scripts/refresh-written-advisories.py
       - name: Check availability and source changes
         run: python scripts/monitor-travel-sources.py
       - name: Save monitoring results
         run: |
           git config user.name 'Basically Locals source monitor'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add assets/travel-tools/source-health.json assets/travel-tools/source-baselines.json
+          git add assets/travel-tools/source-health.json assets/travel-tools/source-baselines.json assets/travel-tools/written-advisories.json
           git diff --cached --quiet || git commit -m 'Update travel source monitoring results'
           git push
       - name: Refresh public monitoring files

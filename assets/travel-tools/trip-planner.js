@@ -26,7 +26,7 @@ function autocomplete(input,getItems,onPick){
 }
 function timeline(a,b,travel,context={}){
  const rows=[{id:'confirm',title:'Confirm the conditions for this route',when:'Start now',detail:'Use the linked authority’s current instructions, including origin, recent travel, breed, age and transit. A sourced overview is not entry approval.'}];
- const supported=b.review==='reviewed-summary'&&(b.scope==='us-origin'?a.id==='united-states':b.scope==='gb-origin'?['united-kingdom','scotland','wales'].includes(a.id):b.scope==='eu-framework');
+ const supported=b.review==='reviewed-summary'&&(b.scope==='us-origin'?a.id==='united-states':b.scope==='gb-origin'?['united-kingdom','scotland','wales'].includes(a.id):b.scope==='eu-framework'||b.scope==='all-origins');
  if(!supported||context.uncertain){rows.push({id:'dates',title:'Get the missing conditions in writing',when:'Before scheduling the final certificate',detail:'We cannot calculate a reliable veterinary schedule from this route’s current evidence. Ask for the permit, certificate, vaccination, test, treatment and inspection timing.'});}
  else if(b.id==='thailand'&&a.id==='united-states'){
   rows.push({id:'permit',title:'Apply for the Thai import permit',when:'Before the final certificate',detail:'Confirm the application lead time and arrival station with the Thai authority. No processing-time guarantee is calculated.'});
