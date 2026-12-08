@@ -12,5 +12,9 @@
   "wordpressStatusConfirmed": true,
   "directoryLinksPrepared": 5,
   "staticRequirementsRemoved": 211,
-  "draftContentRetained": true
+  "draftContentRetained": true,
+  "directoryPublished": true,
+  "sitemapCountryCount": 5,
+  "liveChecks": "passed",
+  "githubCommit": "4bca98c"
 }

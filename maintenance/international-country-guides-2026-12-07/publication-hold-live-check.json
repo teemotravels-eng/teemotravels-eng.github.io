@@ -1,0 +1,145 @@
+{
+  "checkedAt": "2026-12-08T03:03:18.145924+00:00",
+  "checks": {
+    "wp-directory-only-five": true,
+    "gh-directory-only-five": true,
+    "wp-sitemap-only-five": true,
+    "wp-sitemap-no-duplicates": true,
+    "gh-sitemap-only-five": true,
+    "gh-sitemap-no-duplicates": true,
+    "public-argentina": true,
+    "public-ecuador": true,
+    "public-canada": true,
+    "public-japan": true,
+    "public-chile": true,
+    "held-bolivia-not-public": true,
+    "held-france-not-public": true,
+    "held-united-states-not-public": true,
+    "held-afghanistan-not-public": true,
+    "held-thailand-not-public": true,
+    "held-zimbabwe-not-public": true,
+    "gh-held-bolivia-not-public": true,
+    "gh-held-france-not-public": true,
+    "public-dataset-only-five": true,
+    "old-payload-removed": true,
+    "sitemap-index-current-pages": true
+  },
+  "status": "passed",
+  "http": {
+    "wp-directory": {
+      "url": "https://basicallylocalsnow.com/dog-travel/",
+      "http": 200
+    },
+    "wp-sitemap": {
+      "url": "https://basicallylocalsnow.com/page-sitemap.xml",
+      "http": 200,
+      "sitemapUrls": [
+        "https://basicallylocalsnow.com/",
+        "https://basicallylocalsnow.com/monthly-stay-search/",
+        "https://basicallylocalsnow.com/travel-advisory-map/",
+        "https://basicallylocalsnow.com/dog-travel/argentina/",
+        "https://basicallylocalsnow.com/dog-travel/canada/",
+        "https://basicallylocalsnow.com/dog-travel/chile/",
+        "https://basicallylocalsnow.com/dog-travel/ecuador/",
+        "https://basicallylocalsnow.com/dog-travel/japan/",
+        "https://basicallylocalsnow.com/dog-travel/"
+      ]
+    },
+    "wp-sitemap-index": {
+      "url": "https://basicallylocalsnow.com/sitemap_index.xml",
+      "http": 200,
+      "sitemapUrls": [
+        "https://basicallylocalsnow.com/post-sitemap.xml",
+        "https://basicallylocalsnow.com/page-sitemap.xml",
+        "https://basicallylocalsnow.com/category-sitemap.xml",
+        "https://basicallylocalsnow.com/author-sitemap.xml"
+      ]
+    },
+    "gh-directory": {
+      "url": "https://teemotravels-eng.github.io/dog-travel/",
+      "http": 200
+    },
+    "gh-sitemap": {
+      "url": "https://teemotravels-eng.github.io/sitemap.xml",
+      "http": 200,
+      "sitemapUrls": [
+        "https://teemotravels-eng.github.io/",
+        "https://teemotravels-eng.github.io/basically-locals/",
+        "https://teemotravels-eng.github.io/samples/airbnb-monthly-stays.html",
+        "https://teemotravels-eng.github.io/samples/first-week-in-a-new-city.html",
+        "https://teemotravels-eng.github.io/samples/dog-friendly-vacations-abroad.html"
+      ]
+    },
+    "public-data": {
+      "url": "https://teemotravels-eng.github.io/assets/travel-tools/dog-destinations.json",
+      "http": 200
+    },
+    "retired-payload": {
+      "url": "https://basicallylocalsnow.com/wp-content/plugins/bln-country-editor/country-edition.json",
+      "http": 404
+    },
+    "public-argentina": {
+      "url": "https://basicallylocalsnow.com/dog-travel/argentina/",
+      "http": 200
+    },
+    "public-canada": {
+      "url": "https://basicallylocalsnow.com/dog-travel/canada/",
+      "http": 200
+    },
+    "public-chile": {
+      "url": "https://basicallylocalsnow.com/dog-travel/chile/",
+      "http": 200
+    },
+    "public-ecuador": {
+      "url": "https://basicallylocalsnow.com/dog-travel/ecuador/",
+      "http": 200
+    },
+    "public-japan": {
+      "url": "https://basicallylocalsnow.com/dog-travel/japan/",
+      "http": 200
+    },
+    "held-bolivia": {
+      "url": "https://basicallylocalsnow.com/dog-travel/bolivia/",
+      "http": 404
+    },
+    "held-france": {
+      "url": "https://basicallylocalsnow.com/dog-travel/france/",
+      "http": 404
+    },
+    "held-united-states": {
+      "url": "https://basicallylocalsnow.com/dog-travel/united-states/",
+      "http": 404
+    },
+    "held-afghanistan": {
+      "url": "https://basicallylocalsnow.com/dog-travel/afghanistan/",
+      "http": 404
+    },
+    "held-thailand": {
+      "url": "https://basicallylocalsnow.com/dog-travel/thailand/",
+      "http": 404
+    },
+    "held-zimbabwe": {
+      "url": "https://basicallylocalsnow.com/dog-travel/zimbabwe/",
+      "http": 404
+    },
+    "gh-held-bolivia": {
+      "url": "https://teemotravels-eng.github.io/dog-travel/bolivia/",
+      "http": 404
+    },
+    "gh-held-france": {
+      "url": "https://teemotravels-eng.github.io/dog-travel/france/",
+      "http": 404
+    }
+  },
+  "wordpressAdminConfirmed": {
+    "public": 5,
+    "draft": 211,
+    "remaining": 0
+  },
+  "researchPaused": true,
+  "notes": [
+    "Checks count page URL entries, not valid repeated image metadata.",
+    "The GitHub sitemap excludes country copies because they canonicalize to WordPress; it contains no held country URLs.",
+    "WordPress admin confirmed all 211 held country pages are drafts; representative anonymous URL checks confirmed 404 responses."
+  ]
+}

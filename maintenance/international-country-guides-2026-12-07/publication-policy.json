@@ -1,0 +1,6 @@
+{
+  "publicCountryGuides": ["argentina", "canada", "chile", "ecuador", "japan"],
+  "holdAllOtherCountries": true,
+  "researchPaused": true,
+  "instruction": "Keep these five published. Preserve the other 211 as WordPress drafts and private authoring files; omit them from public directories, datasets and sitemaps. Resume held countries only when the user resumes that work."
+}

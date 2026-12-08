@@ -1,0 +1,31 @@
+{
+  "surface": "Chrome viewport emulation, not physical devices",
+  "viewports": [
+    {
+      "width": 360,
+      "scrollWidth": 345
+    },
+    {
+      "width": 390,
+      "scrollWidth": 375
+    },
+    {
+      "width": 1280,
+      "scrollWidth": 1265
+    }
+  ],
+  "directoryGuides": [
+    "Argentina",
+    "Canada",
+    "Chile",
+    "Ecuador",
+    "Japan"
+  ],
+  "search": {
+    "Bolivia": 0,
+    "Japan": 1,
+    "empty": 5
+  },
+  "viewportReset": true,
+  "status": "passed"
+}
