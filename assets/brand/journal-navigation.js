@@ -68,9 +68,10 @@ function arrangeEditorialPages() {
     const lead = find('img', stories); lead.loading = 'eager'; lead.fetchPriority = 'high';
   }
 
-  const article = find('.pub-article .cover')?.closest('article') || find('.pub-article main');
+  const article = find('.pub-article .byline')?.closest('article') || find('.pub-article main');
   if (article) {
-    const cover = find('.cover',article), copy = find('.cover-copy',cover);
+    const cover = find('.cover, .week-cover',article), copy = find('.byline',cover).parentElement;
+    copy.className='cover-copy';
     const intro = find('.intro-copy',article), head = make('header','edition-opening');
     const picture = make('div','edition-opening-art');
     function photograph(selector) {
@@ -82,7 +83,7 @@ function arrangeEditorialPages() {
     }
     if (find('#compare-countries',article)) {
       head.classList.add('edition-dog');
-      photograph('.cover-scene img, .cover img');
+      photograph('.cover-scene img, .cover img, .week-cover img');
       const favorite = [...intro.querySelectorAll('p')].find(p=>p.textContent.includes('Sacred Valley'));
       if(favorite)copy.append(favorite);
       const table=find('#compare-countries').closest('section');
@@ -101,7 +102,7 @@ function arrangeEditorialPages() {
       if(receiptDetails){receiptDetails.id='checkout-examples';const a=make('a','','View the checkout screens ↓');a.href='#checkout-examples';a.onclick=()=>{receiptDetails.open=true};receiptList.append(a);tool('Try your dates in the monthly-stay search →','/monthly-stay-search/',receiptDetails)}
     } else {
       head.classList.add('edition-week');
-      photograph('.cover-scene img');
+      photograph('.cover-scene img, .week-cover img');
       const scene=[...article.querySelectorAll('p')].find(p=>p.textContent.includes('nearly every other door') && p.textContent.includes('Charlie'));
       if(scene){copy.append(scene);const topics=find('.journal-topics',copy);if(topics)copy.append(topics)}
     }
