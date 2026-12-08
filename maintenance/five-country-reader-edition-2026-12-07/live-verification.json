@@ -1,0 +1,68 @@
+{
+  "checkedAt": "2026-12-08T03:42:05.931483+00:00",
+  "pages": [
+    {
+      "slug": "argentina",
+      "http": 200,
+      "editionFound": true,
+      "contentMatches": true,
+      "canonical": "https://basicallylocalsnow.com/dog-travel/argentina/",
+      "h1": 1
+    },
+    {
+      "slug": "chile",
+      "http": 200,
+      "editionFound": true,
+      "contentMatches": true,
+      "canonical": "https://basicallylocalsnow.com/dog-travel/chile/",
+      "h1": 1
+    },
+    {
+      "slug": "ecuador",
+      "http": 200,
+      "editionFound": true,
+      "contentMatches": true,
+      "canonical": "https://basicallylocalsnow.com/dog-travel/ecuador/",
+      "h1": 1
+    },
+    {
+      "slug": "canada",
+      "http": 200,
+      "editionFound": true,
+      "contentMatches": true,
+      "canonical": "https://basicallylocalsnow.com/dog-travel/canada/",
+      "h1": 1
+    },
+    {
+      "slug": "japan",
+      "http": 200,
+      "editionFound": true,
+      "contentMatches": true,
+      "canonical": "https://basicallylocalsnow.com/dog-travel/japan/",
+      "h1": 1
+    }
+  ],
+  "sitemapCountries": [
+    "argentina",
+    "canada",
+    "chile",
+    "ecuador",
+    "japan"
+  ],
+  "sitemapCorrect": true,
+  "directoryCountries": [
+    "argentina",
+    "canada",
+    "chile",
+    "ecuador",
+    "japan"
+  ],
+  "directoryCorrect": true,
+  "heldSamples": {
+    "bolivia": 404,
+    "france": 404,
+    "thailand": 404
+  },
+  "wordpressAdminCount": "5 public; 211 drafts; 0 remaining",
+  "checksPassed": true
+}

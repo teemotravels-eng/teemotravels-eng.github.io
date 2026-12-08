@@ -1,0 +1,30 @@
+{
+  "browser": "Chrome viewport emulation; not physical devices",
+  "phoneWidth": 360,
+  "additionalVisualPhoneWidth": 390,
+  "desktopWidth": 1280,
+  "countries": [
+    "argentina",
+    "canada",
+    "chile",
+    "ecuador",
+    "japan"
+  ],
+  "phone": {
+    "allFiveNoHorizontalOverflow": true,
+    "singleColumnCards": true,
+    "originAccordionsOpenAndClose": true,
+    "noRouteForms": true,
+    "allJumpTargetsExist": true
+  },
+  "desktop": {
+    "allFiveNoHorizontalOverflow": true,
+    "twoColumnCards": true
+  },
+  "navigation": {
+    "japanSourcesJumpVerified": true,
+    "directoryShowsExactlyFive": true
+  },
+  "viewportReset": true,
+  "wordpressAdminStatus": "5 public; 211 drafts; 0 remaining"
+}
