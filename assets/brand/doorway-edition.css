@@ -151,3 +151,9 @@ body .bl-journal #bl-stories{padding-bottom:4px}
 .bl-journal .bln-place-photos .bln-photo-thailand img{object-position:50% 61%}
 .bl-journal .bln-place-photos .bln-photo-vietnam img{object-position:50% 54%}
 .bl-journal .bln-place-photos figcaption a{color:inherit;text-underline-offset:3px}
+body .bl-journal #bl-stories.edition-front{margin-bottom:0;padding-bottom:0}
+body .bl-journal .bl-intro{width:min(740px,calc(100% - 40px));padding-block:clamp(24px,3.5vw,54px);margin:0 auto;text-align:center}
+body .bl-journal .bl-intro .bl-greeting{font-family:Georgia,serif;font-size:clamp(21px,2.3vw,33px);line-height:1.24;letter-spacing:-.025em;text-wrap:balance}
+body .bl-journal .bl-intro .bl-bio-detail{max-width:61ch;margin:10px auto 0;font:400 clamp(15px,1.1vw,17px)/1.55 var(--sans,system-ui);text-wrap:pretty}
+body .bl-journal .bl-intro + .bln-place-photos{margin-top:0}
+@media(max-width:760px){body .bl-journal .edition-front .bl-stories-grid article:last-child{padding-bottom:0}}
