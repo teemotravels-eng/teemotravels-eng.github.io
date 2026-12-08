@@ -54,3 +54,72 @@ function prepareJournal() {
   if(document.readyState==='complete')rental();else window.addEventListener('load',rental,{once:true});
 }
 if(document.readyState==='complete')prepareJournal();else window.addEventListener('load',prepareJournal,{once:true});
+
+// Editorial layouts reuse the published text, photographs and destination links.
+function arrangeEditorialPages() {
+  const find = (selector, root = document) => root.querySelector(selector);
+  const make = (tag, cls, text) => Object.assign(document.createElement(tag), {className: cls, textContent: text || ''});
+  const stories = find('.bl-index');
+  if (stories && find('.bl-feature-carousel')) {
+    const carousel = find('.bl-feature-carousel');
+    carousel.replaceWith(stories);
+    stories.classList.add('edition-front');
+    const title = find('h2', stories); title.textContent = 'The travel journal';
+    const lead = find('img', stories); lead.loading = 'eager'; lead.fetchPriority = 'high';
+  }
+
+  const article = find('.pub-article .cover')?.closest('article') || find('.pub-article main');
+  if (article) {
+    const cover = find('.cover',article), copy = find('.cover-copy',cover);
+    const intro = find('.intro-copy',article), head = make('header','edition-opening');
+    const picture = make('div','edition-opening-art');
+    function photograph(selector) {
+      const original = find(selector,article);
+      if (original) {const img = original.cloneNode();img.loading='eager';img.fetchPriority='high';picture.append(img)}
+    }
+    function tool(text,href,target){
+      const a=make('a','edition-tool',text);a.href=href;target?.after(a);
+    }
+    if (find('#compare-countries',article)) {
+      head.classList.add('edition-dog');
+      photograph('.cover-scene img, .cover img');
+      const favorite = [...intro.querySelectorAll('p')].find(p=>p.textContent.includes('Sacred Valley'));
+      if(favorite)copy.append(favorite);
+      const table=find('#compare-countries').closest('section');
+      if(table){table.classList.add('edition-comparison');head.after(table);picture.append(table)}
+      tool('Check dog entry requirements by country →','/dog-travel/',find('#booking-checks'));
+    } else if (find('.receipts',article)) {
+      head.classList.add('edition-stay');
+      const receiptList=make('div','edition-ledger');
+      const caption=make('h2','','How the checkout total changed');receiptList.append(caption);
+      for(const figure of article.querySelectorAll('.receipts figure')){
+        const row=make('p','');const fields=figure.querySelector('figcaption').textContent.split('·');
+        row.append(make('span','',fields[0].trim()),make('strong','',fields.slice(1).join('·').trim()));receiptList.append(row)
+      }
+      picture.append(receiptList);
+      const receiptDetails=find('.receipts')?.closest('details');
+      if(receiptDetails){receiptDetails.id='checkout-examples';const a=make('a','','View the checkout screens ↓');a.href='#checkout-examples';a.onclick=()=>{receiptDetails.open=true};receiptList.append(a);tool('Try your dates in the monthly-stay search →','/monthly-stay-search/',receiptDetails)}
+    } else {
+      head.classList.add('edition-week');
+      photograph('.cover-scene img');
+      const scene=[...article.querySelectorAll('p')].find(p=>p.textContent.includes('nearly every other door') && p.textContent.includes('Charlie'));
+      if(scene){copy.append(scene);const topics=find('.journal-topics',copy);if(topics)copy.append(topics)}
+    }
+    cover.before(head);head.append(copy,picture);cover.remove();
+  }
+
+  const country=find('.tt-country-main');
+  if(country){
+    const slug=location.pathname.split('/').filter(Boolean).pop();
+    country.classList.add('edition-country','edition-'+slug);
+    const quick=find('.tt-quick',country);
+    if(slug==='japan'){const paths=make('div','edition-procedures');const procedures=['procedure-other','procedure-designated'].map(id=>document.getElementById(id));if(procedures.every(Boolean)){quick.after(paths);paths.append(...procedures)}}
+    if(slug==='ecuador'){const title=find('#island-rules');const panel=title?.closest('details,article');if(panel && !panel.contains(quick)){quick.after(panel);panel.classList.add('edition-islands')}}
+    if(slug==='argentina'){const topics=[...country.querySelectorAll('.tt-topic')].filter(t=>/certificate do I need|passport/i.test(t.querySelector('h3')?.textContent||''));if(topics.length){const paths=make('div','edition-procedures');quick.after(paths);paths.append(...topics)}}
+  }
+  const search=find('main.tt-wrap .bln-rental');
+  if(search){const main=search.closest('main');main.classList.add('edition-rental');const info=find('.tt-top',main);const group=make('div','edition-booking');info.before(group);group.append(info,search)}
+  const map=find('[data-advisory-map]');
+  if(map){map.classList.add('edition-map');const status=find('[data-advisory-status]',map),layout=find('.advisory-layout',map);if(status && layout)layout.after(status)}
+}
+if(document.readyState==='complete')arrangeEditorialPages();else window.addEventListener('load',arrangeEditorialPages,{once:true});
