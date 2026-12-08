@@ -195,3 +195,27 @@ function activateTravelContext() {
 if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',activateTravelContext,{once:true});
 else activateTravelContext();
 
+function enableJournalLinkTargets(){
+  function update(anchor){
+    if(!anchor.hasAttribute('href')) return;
+    const url=new URL(anchor.href,location.href);
+    if(!['http:','https:'].includes(url.protocol)) return;
+    const jump=url.hash && url.origin===location.origin && url.pathname===location.pathname && url.search===location.search;
+    if(jump){if(anchor.target==='_blank')anchor.removeAttribute('target');return}
+    anchor.target='_blank';
+    anchor.relList.add('noopener');
+  }
+  function scan(root){
+    if(root instanceof HTMLAnchorElement)update(root);
+    root.querySelectorAll?.('a[href]').forEach(a=>{if(a instanceof HTMLAnchorElement)update(a)});
+  }
+  scan(document);
+  new MutationObserver(records=>{
+    for(const record of records){
+      if(record.type==='attributes'){if(record.target instanceof HTMLAnchorElement)update(record.target)}
+      else record.addedNodes.forEach(scan);
+    }
+  }).observe(document.body,{childList:true,subtree:true,attributes:true,attributeFilter:['href']});
+}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',enableJournalLinkTargets,{once:true});
+else enableJournalLinkTargets();
