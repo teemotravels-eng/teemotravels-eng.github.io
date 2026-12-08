@@ -14,3 +14,7 @@
 .bln-stay-controls button{border:1px solid #b7c5bc;border-radius:100%;background:#fffdf8;color:#182e3c;width:44px;height:44px;font-size:20px;cursor:pointer;padding:0}
 .bln-stay-controls button:disabled{opacity:.4}
 @media(max-width:430px){.bln-stay-card header{align-items:flex-start;flex-direction:column}.bln-stay-card strong{margin-top:12px}}
+
+.bln-stay-card{display:block;text-decoration:none;transition:transform .18s ease,box-shadow .18s ease}
+.bln-stay-card:hover,.bln-stay-card:focus-visible{transform:translateY(-3px);box-shadow:0 10px 28px #182e3c22}
+.bln-stay-card:focus-visible{outline:3px solid #d88942;outline-offset:3px}
