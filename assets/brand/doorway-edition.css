@@ -78,3 +78,18 @@ body:has(.tt-mast), .bl-journal, .pub-article {background-color:var(--bl-paper);
 .bl-journal .edition-front article:not(:first-child) a{grid-template-columns:minmax(108px,32%) minmax(0,1fr)}
 @media(max-width:760px){.bl-journal .edition-front #bl-index-title{font-size:22px;margin-bottom:12px;padding-bottom:12px}.edition-front article:first-child :is(.bl-read,p,.bl-story-meta){display:none}.bl-journal .edition-front article:first-child h3{font-size:32px;margin:8px 0 12px}.bl-journal .edition-front article:not(:first-child) a{grid-template-columns:84px 1fr;padding:0 0 10px}.edition-front article:not(:first-child) figcaption{display:none}.bl-journal .edition-front article:not(:first-child) figure img{max-height:82px}.bl-journal .edition-front .bl-stories-grid{gap:12px}.bl-journal .edition-front article:first-child figure img{aspect-ratio:2.25}}
 }
+/* Keep related reading at the scale of a recommendation, including wide screens. */
+body #related-guides.bln-related-guides{box-sizing:border-box;width:min(1040px,calc(100% - 40px));max-width:1040px;margin:36px auto;padding:22px 0}
+body #related-guides .bln-related-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+body #related-guides .bln-related-card{display:grid;grid-template-columns:clamp(95px,10vw,145px) 1fr;gap:4px 14px;align-content:center;text-align:left;padding:12px;background:#fffdf8;border-radius:16px}
+body #related-guides .bln-related-card img{grid-column:1;grid-row:1 / span 3;width:100%;height:106px;object-fit:cover;border-radius:10px;align-self:center}
+body #related-guides .bln-related-card :is(h3,span){margin:0}
+footer nav.bln-profile-icons{display:flex!important;flex-flow:row wrap!important;align-items:center;justify-content:center;gap:6px;visibility:visible}
+footer nav.bln-profile-icons a{display:inline-grid!important;place-items:center;width:44px;height:44px;padding:0;border:1px solid #ffffff66;border-radius:50%;background:#1d3543;color:white!important}
+footer nav.bln-profile-icons a:hover,footer nav.bln-profile-icons a:focus-visible{background:#365866;outline:2px solid currentColor}
+footer nav.bln-profile-icons svg{display:block;width:22px;height:22px;stroke:currentColor;stroke-width:1.8;fill:none}
+.tt-directory [data-destination][hidden]{display:none!important}
+.tt-directory .tt-directory-grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr))}
+.tt-directory .tt-directory-grid a{padding:14px 16px;box-shadow:none}
+@media(min-width:761px){.edition-opening a.journal-jump[href="#compare-countries"]{display:none}}
+@media(max-width:760px){body #related-guides .bln-related-grid{grid-template-columns:1fr;gap:10px}body #related-guides{margin-block:20px}body #related-guides .bln-related-card img{height:85px}.bl-journal .edition-front article:not(:first-child) .bl-story-meta{display:none}.bl-journal .edition-front article:not(:first-child) a{align-items:center}.pub-footer-inner,.tt-footer-inner{flex-wrap:wrap}.tt-directory .tt-directory-grid{gap:8px}}

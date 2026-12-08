@@ -124,3 +124,46 @@ function arrangeEditorialPages() {
   if(map){map.classList.add('edition-map');const status=find('[data-advisory-status]',map),layout=find('.advisory-layout',map);if(status && layout)layout.after(status)}
 }
 if(document.readyState==='complete')arrangeEditorialPages();else window.addEventListener('load',arrangeEditorialPages,{once:true});
+function activateTravelContext() {
+  const key = 'bln-trip-v2';
+  const read = () => {try {return JSON.parse(sessionStorage.getItem(key)) || {}} catch {return {}}};
+  const country = location.pathname.match(/\/dog-travel\/(argentina|canada|chile|ecuador|japan)\/?(?:index\.html)?$/i)?.[1];
+  if (country) {
+    const name = country[0].toUpperCase() + country.slice(1);
+    const state = read();
+    if (state.to !== name) {
+      state.to = name;
+      if (state.rental) state.rental.destination = name;
+      try {sessionStorage.setItem(key, JSON.stringify(state))} catch {}
+    }
+    for (const link of document.querySelectorAll('a[href]')) {
+      const url = new URL(link.href, location.href);
+      if (/^\/(travel-advisory-map|monthly-stay-search)\/$/.test(url.pathname)) {
+        url.searchParams.set('country',name);
+        if (typeof state.dog === 'boolean') url.searchParams.set('dog',state.dog?'1':'0');
+        link.href = url.href;
+      }
+    }
+  }
+  const directory = document.querySelector('[data-country-directory]');
+  if (directory) {
+    const search = directory.querySelector('input[type=search]');
+    const empty = directory.querySelector('[data-directory-empty]');
+    if (search && empty) {
+      function suggest() {
+        empty.textContent = 'There isn’t a published entry guide for that destination yet.';
+        if (/^per[uú]$/i.test(search.value.trim())) {
+          const a = document.createElement('a');
+          a.href = location.hostname.endsWith('github.io') ? '/samples/dog-friendly-vacations-abroad.html#peru' : '/dog-friendly-vacations-abroad/#peru';
+          a.textContent = 'Read about our trips to Peru with Teemo →';
+          empty.append(' ',a);
+        }
+      }
+      search.addEventListener('input',suggest);
+      if (!search.value && read().to) {search.value=read().to;search.dispatchEvent(new Event('input'))}
+      suggest();
+    }
+  }
+}
+if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',activateTravelContext,{once:true});
+else activateTravelContext();
