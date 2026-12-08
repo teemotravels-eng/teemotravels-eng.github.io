@@ -133,3 +133,17 @@ body .edition-booking .tt-top .tt-deck{margin:6px 0 12px}
 body .edition-booking #monthly-stay-search,body .edition-booking [data-airbnb-search]{display:block;margin:0;padding:0;border:0;box-shadow:none;background:transparent}
 body .edition-booking [data-stay-context]:empty{display:none}
 @media(max-width:720px){.bl-journal .bln-tool-links{grid-template-columns:1fr;gap:6px}.bl-journal #travel-tools .bln-tool-links a{padding-block:8px}.edition-booking .tt-top h1{margin-block:4px 8px}}
+body .bl-journal .bl-intro{display:block;max-width:770px;padding-block:0;margin:24px auto;text-align:left}
+body .bl-journal .bl-intro p{margin:0}
+body .edition-booking .bln-checkout-field{min-width:0;align-self:start}
+body .edition-booking .bln-checkout-field label{display:grid;gap:8px;min-width:0}
+body .edition-booking .bln-checkout-field [data-stay-note]{margin:6px 0 0;line-height:1.4}
+@media(min-width:721px){
+body .edition-booking .bln-rental-fields{grid-template-columns:repeat(2,minmax(0,2fr)) repeat(2,minmax(64px,1fr));align-items:start}
+body .edition-booking .bln-rental-fields>label:first-child{grid-column:1/-1;max-width:none}
+}
+@media(max-width:720px){
+body .edition-booking .bln-checkout-field{grid-column:1/-1}
+body .bl-journal .bl-intro{margin:12px auto 20px}
+body .bl-journal #bl-stories{padding-bottom:4px}
+}

@@ -119,6 +119,20 @@ function arrangeEditorialPages() {
     if(slug==='argentina'){const topics=[...country.querySelectorAll('.tt-topic')].filter(t=>/certificate do I need|passport/i.test(t.querySelector('h3')?.textContent||''));if(topics.length){const paths=make('div','edition-procedures');quick.after(paths);paths.append(...topics)}}
   }
   const search=find('main.tt-wrap .bln-rental');
+  if(search){
+    const checkout=search.querySelector('[name=checkout]');
+    const label=checkout?.closest('label');
+    const note=search.querySelector('[data-stay-note]');
+    if(label && note){
+      const field=document.createElement('div');
+      field.className='bln-checkout-field';
+      label.before(field);
+      field.append(label,note);
+      note.id='monthly-checkout-note';
+      checkout.setAttribute('aria-describedby',note.id);
+      if(!checkout.value)note.textContent='Checkout defaults to 28 nights after check-in.';
+    }
+  }
   if(search){const main=search.closest('main');main.classList.add('edition-rental');const info=find('.tt-top',main);const group=make('div','edition-booking');info.before(group);group.append(info,search)}
   const map=find('[data-advisory-map]');
   if(map){map.classList.add('edition-map');const status=find('[data-advisory-status]',map),layout=find('.advisory-layout',map);if(status && layout)layout.after(status)}
