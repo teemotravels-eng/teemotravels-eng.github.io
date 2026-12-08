@@ -167,6 +167,11 @@ body .bl-journal .bln-place-photos:has(+ #travel-tools){margin-bottom:0}
 body .bl-journal #travel-tools.bln-planning{margin-block:clamp(28px,4vw,56px)}
 body .bl-journal #travel-tools + .bln-place-photos{margin-top:0}
 @media(max-width:960px){.bl-journal .bln-mini-tools{grid-template-columns:1fr}.bl-journal .bln-mini-tool{padding:10px 12px}}
+@media(max-width:760px){
+  .bl-journal .bln-mini-tool[action="/monthly-stay-search/"]{grid-template-columns:minmax(0,1fr);align-items:stretch}
+  .bl-journal .bln-mini-tool[action="/monthly-stay-search/"] :is(label,input,button){width:100%;max-width:100%;min-width:0;box-sizing:border-box}
+  .bl-journal .bln-mini-tool[action="/monthly-stay-search/"] input[type="date"]{display:block;height:44px;min-height:44px}
+}
 
 @media(max-width:760px){
   body .bl-journal main{display:flex;flex-direction:column}
