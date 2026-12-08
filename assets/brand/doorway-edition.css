@@ -120,3 +120,16 @@ body .bln-rental .bln-rental-fields input[type=date]{font-size:16px}
 .bl-journal .edition-front article:not(:first-child) h3{grid-column:2;align-self:end}
 .bl-journal .edition-front article:not(:first-child) figure img{height:66px;width:84px;object-fit:cover}
 }
+.bl-journal #travel-tools.bln-planning{padding:clamp(18px,3vw,36px)}
+.bl-journal #bln-tools-heading{margin:0 0 14px}
+.bl-journal .bln-tool-links{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.bl-journal .bln-tool-links a{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 16px;min-height:48px;box-sizing:border-box;border:1px solid #bccabe;border-radius:12px;background:#fffdf8;color:#173a35;font-weight:650;text-decoration:none}
+.bl-journal .bln-tool-links a::after{content:"→";color:#406955}
+.bl-journal .bln-tool-links a:is(:hover,:focus-visible){background:#eaf1e8;outline:2px solid #406955}
+body .edition-rental .edition-booking{display:block;max-width:820px;margin:16px auto 28px}
+body .edition-booking .tt-top{margin:0;padding:0}
+body .edition-booking .tt-top::after{display:none}
+body .edition-booking .tt-top .tt-deck{margin:6px 0 12px}
+body .edition-booking #monthly-stay-search,body .edition-booking [data-airbnb-search]{display:block;margin:0;padding:0;border:0;box-shadow:none;background:transparent}
+body .edition-booking [data-stay-context]:empty{display:none}
+@media(max-width:720px){.bl-journal .bln-tool-links{grid-template-columns:1fr;gap:6px}.bl-journal #travel-tools .bln-tool-links a{padding-block:8px}.edition-booking .tt-top h1{margin-block:4px 8px}}
