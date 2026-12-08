@@ -6,7 +6,7 @@ function prepareJournal() {
   if(home){
     const stories=one('.bl-index',home), tools=one('.bln-planning',home);
     if(stories && tools){
-      tools.before(stories);
+      if (!stories.classList.contains('edition-front')) tools.before(stories);
       const nav=el('nav',null,'journal-desktop'); nav.setAttribute('aria-label','Explore the journal');
       nav.append(link('Travel guides','#'+stories.id),link('Planning tools','#'+tools.id));
       one('.bln-menu',home)?.before(nav);
