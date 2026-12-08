@@ -125,6 +125,11 @@ function arrangeEditorialPages() {
 }
 if(document.readyState==='complete')arrangeEditorialPages();else window.addEventListener('load',arrangeEditorialPages,{once:true});
 function activateTravelContext() {
+  for(const menu of document.querySelectorAll('.tt-menu nav')) {
+    if(menu.querySelector('a[href$="#travel-tools"]')) {
+      for(const a of menu.querySelectorAll('a')) if(['/dog-travel/','/travel-advisory-map/','/monthly-stay-search/'].includes(new URL(a.href).pathname)) a.remove();
+    }
+  }
   const key = 'bln-trip-v2';
   const read = () => {try {return JSON.parse(sessionStorage.getItem(key)) || {}} catch {return {}}};
   const country = location.pathname.match(/\/dog-travel\/(argentina|canada|chile|ecuador|japan)\/?(?:index\.html)?$/i)?.[1];
@@ -135,6 +140,14 @@ function activateTravelContext() {
       state.to = name;
       if (state.rental) state.rental.destination = name;
       try {sessionStorage.setItem(key, JSON.stringify(state))} catch {}
+    }
+    const quick = document.querySelector('.tt-quick');
+    if (quick && !document.querySelector('main a[href*="/travel-advisory-map/"]')) {
+      const advisory = document.createElement('a');
+      advisory.className = 'edition-tool';
+      advisory.href = '/travel-advisory-map/';
+      advisory.textContent = 'Check the travel advisory for ' + name + ' →';
+      quick.append(advisory);
     }
     for (const link of document.querySelectorAll('a[href]')) {
       const url = new URL(link.href, location.href);
@@ -167,3 +180,4 @@ function activateTravelContext() {
 }
 if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',activateTravelContext,{once:true});
 else activateTravelContext();
+
