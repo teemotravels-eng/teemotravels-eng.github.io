@@ -33,3 +33,13 @@ body:has(.tt-mast), .bl-journal, .pub-article {background-color:var(--bl-paper);
 @media(max-width:680px){.bl-journal .bl-intro {grid-template-columns:1fr;gap:12px}.bl-journal .bln-planning {padding:18px}.pub-article .cover.with-scene {width:calc(100% - 16px)}}
 @media(prefers-reduced-motion:reduce){.bl-journal .bl-feature-slide {transition:none}}
 }
+@media screen {
+.journal-desktop{display:flex;align-items:center;gap:1.8rem;margin-left:auto;margin-right:1.8rem;font-weight:650}.journal-desktop a{text-decoration:none}.journal-desktop a:hover{text-decoration:underline}
+.bl-journal .bl-feature-slide{border-radius:clamp(36px,5vw,80px) clamp(36px,5vw,80px) 20px 20px}.bl-journal .bl-feature-arrow{border-radius:50%;width:44px;height:44px}
+.pub-article .journal-jump,.pub-article .journal-topics{position:relative;display:inline-block;margin-top:12px;padding:10px 16px;border-radius:18px;background:#fffaf0;color:#153c35;font:600 15px/1.5 system-ui}.journal-topics a{display:block;padding:6px;color:inherit}.journal-topics summary,.journal-pan summary{cursor:pointer}
+.tt-country-intro .tt-quick{margin:16px 0 20px;text-align:left}.tt-country-intro .tt-quick li{margin:.45em 0}
+.tt-top:has(.tt-directory-grid){max-width:none}.tt-directory-grid{margin-block:16px}
+.advisory-detail:has(>p:only-child){padding:12px 18px}.advisory-detail>p:only-child{margin:0}.journal-pan{align-self:center}.journal-pan summary{padding:8px}.journal-pan button{margin:2px}
+.bln-rental [data-pet-count]:not([hidden]){display:grid;max-width:12rem;gap:5px;margin:8px 0}
+@media(max-width:720px){.journal-desktop{display:none}.bl-journal .bl-feature-copy{height:auto;min-height:138px;padding:14px 18px}.bl-journal .bl-feature-link{margin-top:8px}.tt-top,.tt-country-intro{padding-top:18px}.tt-directory .tt-directory-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.tt-directory .tt-directory-grid>a{padding:12px}.advisory-detail{min-height:0}.advisory-toolbar{gap:8px}.tt-top:has(+[data-advisory-map]){padding-block:12px}.tt-top:has(+[data-advisory-map])::after{display:none}}
+}
