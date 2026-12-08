@@ -108,3 +108,15 @@ body .bln-rental .bln-rental-fields input[type=date]{font-size:16px}
 .bl-journal .bln-place-photos img{height:auto;aspect-ratio:1.55}
 .bl-journal .bln-place-photos figure:nth-child(2) img{aspect-ratio:2.3}
 }
+.bl-journal .edition-front article:nth-child(2) figure img{object-fit:cover}
+.bl-journal .edition-front .bln-stay-total{grid-column:2;align-self:start;font:600 14px/1.35 system-ui;color:#3e6051;letter-spacing:0}
+.bl-journal .bln-planning .bln-stay-launch{display:inline-flex;align-items:center;justify-content:center;box-sizing:border-box;min-height:46px;padding:10px 22px;margin-top:18px;border-radius:24px;background:#173a35;color:white;text-decoration:none;font-weight:600}
+.bl-journal .bln-stay-launch:is(:hover,:focus-visible){background:#30584c;text-decoration:underline}
+@media(max-width:760px){
+.bl-journal .edition-front .bl-stories-grid{grid-template-rows:auto;gap:0}
+.bl-journal .edition-front .bl-stories-grid article+article{margin:0;border-top:1px solid #bdc9be;padding:10px 0}
+.bl-journal .edition-front .bl-stories-grid article:not(:first-child)>a{height:auto;min-height:0;border:0;padding:0;align-content:center;row-gap:4px}
+.bl-journal .edition-front article:not(:first-child) figure{grid-column:1;grid-row:1 / span 2}
+.bl-journal .edition-front article:not(:first-child) h3{grid-column:2;align-self:end}
+.bl-journal .edition-front article:not(:first-child) figure img{height:66px;width:84px;object-fit:cover}
+}
