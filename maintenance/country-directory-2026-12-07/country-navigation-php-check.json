@@ -1,0 +1,11 @@
+{
+  "cases": {
+    "both obsolete links replaced": true,
+    "facts retained": true,
+    "official sources retained": true,
+    "other page content unchanged": true,
+    "already simplified content unchanged": true,
+    "non-string input unchanged": true
+  },
+  "status": "passed"
+}

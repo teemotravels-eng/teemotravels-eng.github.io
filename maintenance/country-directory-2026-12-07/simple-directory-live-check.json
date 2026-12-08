@@ -1,0 +1,38 @@
+{
+  "checkedAt": "2026-12-08T01:31:34.644888+00:00",
+  "checks": {
+    "216 directory links": true,
+    "Directory has no trip form": true,
+    "Directory has no retired planner scripts": true,
+    "Directory updated search title": true,
+    "Homepage country-only search": true,
+    "Homepage carousel retained": true,
+    "Homepage monthly search retained": true,
+    "portugal no obsolete route links": true,
+    "portugal official sources retained": true,
+    "portugal disclaimer retained": true,
+    "thailand no obsolete route links": true,
+    "thailand official sources retained": true,
+    "thailand disclaimer retained": true,
+    "bolivia no obsolete route links": true,
+    "bolivia official sources retained": true,
+    "bolivia disclaimer retained": true,
+    "Sitemap stays complete and unique": true
+  },
+  "status": "passed",
+  "browserChecks": {
+    "widths": [
+      360,
+      390,
+      1280
+    ],
+    "environment": "Chrome viewport emulation, not physical devices",
+    "passed": [
+      "Directory filter, reset by clearing and empty-result message",
+      "Homepage Bolivia country search handoff",
+      "Country guide and expanded departure-section return links",
+      "No horizontal overflow on country pages, directory or homepage",
+      "Original style, carousel, map link and monthly search retained"
+    ]
+  }
+}
