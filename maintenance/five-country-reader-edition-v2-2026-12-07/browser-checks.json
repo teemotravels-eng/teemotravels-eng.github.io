@@ -1,0 +1,22 @@
+{
+  "phone": {
+    "width": 360,
+    "allFiveNoHorizontalOverflow": true,
+    "japanProcedureLinksVerifiedAfterFullLoad": true,
+    "chileExceptionOpens": true,
+    "canadaCertificateFieldsVisible": true
+  },
+  "desktop": {
+    "width": 1280,
+    "canadaCertificateSectionNoOverflow": true,
+    "japanProceduresNoOverflow": true,
+    "japanProcedure2JumpVerified": true
+  },
+  "print": {
+    "testedPage": "japan",
+    "printMedia": true,
+    "allSixClosedDetailsContentVisible": true
+  },
+  "viewportAndMediaReset": true,
+  "method": "Chrome viewport and print-media emulation; no physical-device or independent-human-reader test claimed"
+}

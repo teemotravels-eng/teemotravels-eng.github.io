@@ -1,0 +1,44 @@
+{
+  "pages": [
+    {
+      "slug": "canada",
+      "http": 200,
+      "contentMatches": true,
+      "canonicalCorrect": true,
+      "brokenAnchors": []
+    },
+    {
+      "slug": "japan",
+      "http": 200,
+      "contentMatches": true,
+      "canonicalCorrect": true,
+      "brokenAnchors": []
+    },
+    {
+      "slug": "argentina",
+      "http": 200,
+      "contentMatches": true,
+      "canonicalCorrect": true,
+      "brokenAnchors": []
+    },
+    {
+      "slug": "chile",
+      "http": 200,
+      "contentMatches": true,
+      "canonicalCorrect": true,
+      "brokenAnchors": []
+    },
+    {
+      "slug": "ecuador",
+      "http": 200,
+      "contentMatches": true,
+      "canonicalCorrect": true,
+      "brokenAnchors": []
+    }
+  ],
+  "sitemapCorrect": true,
+  "directoryCorrect": true,
+  "wordpressAdminStatus": "5 public; 211 drafts; 0 remaining",
+  "checkedAt": "2026-12-08T04:12:22.903556+00:00",
+  "passed": true
+}
