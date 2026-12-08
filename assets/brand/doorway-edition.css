@@ -147,3 +147,7 @@ body .edition-booking .bln-checkout-field{grid-column:1/-1}
 body .bl-journal .bl-intro{margin:12px auto 20px}
 body .bl-journal #bl-stories{padding-bottom:4px}
 }
+.bl-journal .bln-place-photos .bln-photo-nepal img{object-position:50% 46%}
+.bl-journal .bln-place-photos .bln-photo-thailand img{object-position:50% 61%}
+.bl-journal .bln-place-photos .bln-photo-vietnam img{object-position:50% 54%}
+.bl-journal .bln-place-photos figcaption a{color:inherit;text-underline-offset:3px}
