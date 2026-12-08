@@ -167,3 +167,15 @@ body .bl-journal .bln-place-photos:has(+ #travel-tools){margin-bottom:0}
 body .bl-journal #travel-tools.bln-planning{margin-block:clamp(28px,4vw,56px)}
 body .bl-journal #travel-tools + .bln-place-photos{margin-top:0}
 @media(max-width:960px){.bl-journal .bln-mini-tools{grid-template-columns:1fr}.bl-journal .bln-mini-tool{padding:10px 12px}}
+
+@media(max-width:760px){
+  body .bl-journal main{display:flex;flex-direction:column}
+  body .bl-journal main>#bl-stories{order:1}
+  body .bl-journal main>.bl-intro{order:2;padding-bottom:18px}
+  body .bl-journal main>#travel-tools{order:3;margin-block:8px 24px}
+  body .bl-journal main>.bln-place-photos{order:4}
+  body .bl-journal main>.bln-stays{order:5;margin-block:22px 38px}
+  body .bl-journal main>#travel-tools+.bln-place-photos{order:6}
+  body .bl-journal #travel-tools+.bln-place-photos{margin-top:10px}
+  body .bl-journal .bln-place-photos:has(+ #travel-tools){margin-bottom:22px}
+}
