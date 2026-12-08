@@ -157,3 +157,13 @@ body .bl-journal .bl-intro .bl-greeting{font-family:Georgia,serif;font-size:clam
 body .bl-journal .bl-intro .bl-bio-detail{max-width:61ch;margin:10px auto 0;font:400 clamp(15px,1.1vw,17px)/1.55 var(--sans,system-ui);text-wrap:pretty}
 body .bl-journal .bl-intro + .bln-place-photos{margin-top:0}
 @media(max-width:760px){body .bl-journal .edition-front .bl-stories-grid article:last-child{padding-bottom:0}}
+.bl-journal .bln-mini-tools{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.bl-journal .bln-mini-tool{margin:0;padding:14px 16px;display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:end;gap:8px;border:1px solid #cbd5c9;background:#fffdf8;border-radius:14px}
+.bl-journal .bln-mini-tool label{display:grid;gap:8px;min-width:0;color:#183a38;font:600 16px/1.25 var(--sans,system-ui)}
+.bl-journal .bln-mini-tool :is(select,input){width:100%;min-width:0;box-sizing:border-box;height:44px;padding:6px 8px;border:1px solid #82998d;border-radius:8px;background:white;color:#193331;font:inherit;font-size:16px;font-weight:400}
+.bl-journal .bln-mini-tool button{min-height:44px;padding:8px 12px;border:0;border-radius:8px;color:white;background:#234b42;font:600 14px/1.2 var(--sans,system-ui);cursor:pointer}
+.bl-journal .bln-mini-tool :focus-visible{outline:3px solid #9c612c;outline-offset:2px}
+body .bl-journal .bln-place-photos:has(+ #travel-tools){margin-bottom:0}
+body .bl-journal #travel-tools.bln-planning{margin-block:clamp(28px,4vw,56px)}
+body .bl-journal #travel-tools + .bln-place-photos{margin-top:0}
+@media(max-width:960px){.bl-journal .bln-mini-tools{grid-template-columns:1fr}.bl-journal .bln-mini-tool{padding:10px 12px}}

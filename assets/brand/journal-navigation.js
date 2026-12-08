@@ -219,3 +219,17 @@ function enableJournalLinkTargets(){
 }
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',enableJournalLinkTargets,{once:true});
 else enableJournalLinkTargets();
+function startHomepageTools(){
+  const tools=document.querySelector('.bln-mini-tools');
+  if(!tools)return;
+  const dog=tools.querySelector('form[action="/dog-travel/"]');
+  dog.addEventListener('submit',()=>{
+    const country=dog.elements.country.value;
+    dog.action=country?'/dog-travel/'+encodeURIComponent(country.toLowerCase())+'/':'/dog-travel/';
+  });
+  const stay=tools.querySelector('[name=date]');
+  const today=new Date();
+  stay.min=[today.getFullYear(),String(today.getMonth()+1).padStart(2,'0'),String(today.getDate()).padStart(2,'0')].join('-');
+}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',startHomepageTools,{once:true});
+else startHomepageTools();
