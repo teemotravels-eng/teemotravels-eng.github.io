@@ -1,0 +1,11 @@
+{
+  "checkedAt": "2026-12-08T00:58:32.803924+00:00",
+  "checks": {
+    "Index includes page sitemap": true,
+    "Index includes article sitemap": true,
+    "All three articles included": true,
+    "Robots points to sitemap": true,
+    "Site not blocked for all robots": true
+  },
+  "status": "passed"
+}

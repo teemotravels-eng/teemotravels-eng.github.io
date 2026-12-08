@@ -1,0 +1,18 @@
+{
+  "checkedAt": "2026-12-08T01:02:45.452018+00:00",
+  "pagesChecked": 6,
+  "failures": [],
+  "sitemapCountryCount": 214,
+  "sitemapMissing": [],
+  "sitemapUnexpected": [],
+  "sitemapDuplicateUrls": [],
+  "totalPageUrls": 218,
+  "staticNavigationPages": 2,
+  "sharedScriptNavigationPages": 4,
+  "exportWorkflowPages": 1,
+  "notes": [
+    "WordPress typographic quote substitutions are normalized for text comparison.",
+    "The shared menu script was also verified in the live browser on an earlier country page."
+  ],
+  "status": "passed"
+}

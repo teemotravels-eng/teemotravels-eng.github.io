@@ -1,0 +1,16 @@
+{
+  "php": "8.3.37",
+  "cases": {
+    "normal requests unchanged": true,
+    "pagination has unique ID tie-breaker": true,
+    "already fixed query unchanged": true,
+    "other sort direction untouched": true,
+    "other tables untouched": true,
+    "nonpagination queries untouched": true,
+    "non sitemap requests untouched": true,
+    "quoted identifiers supported": true,
+    "empty SQL unchanged": true,
+    "activation cache callback works": true
+  },
+  "status": "passed"
+}

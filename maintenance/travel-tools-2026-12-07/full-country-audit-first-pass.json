@@ -1,0 +1,55 @@
+{
+  "checkedAt": "2026-12-08T00:55:37.621865+00:00",
+  "pagesChecked": 214,
+  "failures": [
+    {
+      "id": "austria",
+      "issues": [
+        "<urlopen error _ssl.c:993: The handshake operation timed out>"
+      ]
+    },
+    {
+      "id": "british-virgin-islands",
+      "issues": [
+        "<urlopen error _ssl.c:993: The handshake operation timed out>"
+      ]
+    },
+    {
+      "id": "channel-islands",
+      "issues": [
+        "<urlopen error _ssl.c:993: The handshake operation timed out>"
+      ]
+    },
+    {
+      "id": "egypt",
+      "issues": [
+        "<urlopen error _ssl.c:993: The handshake operation timed out>"
+      ]
+    },
+    {
+      "id": "portugal",
+      "issues": [
+        "The read operation timed out"
+      ]
+    },
+    {
+      "id": "uruguay",
+      "issues": [
+        "The read operation timed out"
+      ]
+    }
+  ],
+  "sitemapCountryCount": 214,
+  "sitemapMissing": [],
+  "sitemapUnexpected": [],
+  "sitemapDuplicateUrls": [],
+  "totalPageUrls": 218,
+  "staticNavigationPages": 146,
+  "sharedScriptNavigationPages": 62,
+  "exportWorkflowPages": 28,
+  "notes": [
+    "WordPress typographic quote substitutions are normalized for text comparison.",
+    "The shared menu script was also verified in the live browser on an earlier country page."
+  ],
+  "status": "failed"
+}

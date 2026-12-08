@@ -1,0 +1,27 @@
+{
+  "checkedOn": "2026-12-07 America/Lima",
+  "environment": "Live WordPress site in Chrome with emulated viewport sizes; not physical iOS or Android devices",
+  "widths": [360, 390, 1280],
+  "pages": ["/", "/dog-travel/", "/travel-advisory-map/", "/monthly-stay-search/"],
+  "horizontalOverflow": false,
+  "checks": [
+    "Homepage retained its three-article carousel, masthead, introduction and guide cards",
+    "Homepage contains one planning section and one copy of each tool script",
+    "Homepage and standalone monthly form omit the stay-length selectable row",
+    "Mobile navigation exposes Home, three tools and three articles",
+    "Live Peru-to-Ecuador dog result distinguishes destination entry, documented SENASA departure procedure and separate transport acceptance",
+    "Dog checklist task toggles update the completed-task count on a 360px phone layout",
+    "Map country search selects United States and explains the absence of a U.S. national advisory rating",
+    "Mobile map drag changed viewBox, two-finger pinch changed its scale, and World view restored -24 -12 1048 524",
+    "Full-world screenshot at 390px includes Alaska, Hawaii and Antarctica",
+    "Desktop map zoom and full-world reset work",
+    "Olón autocomplete returns the Ecuador location",
+    "Check-in January 31, 2027 supplies February 28 as the minimum checkout",
+    "A February 20 checkout produces an inline minimum-stay error and does not launch Airbnb",
+    "Optional infant and pet controls expand and fit on mobile",
+    "Airbnb handoff opened Olón with January 31-February 28, 2027, adults=2, children=0, infants=1 and pets=2",
+    "Portugal and Singapore country pages visually checked at 390px; Spain checked at 360px; all have proportional logos, readable headings and no horizontal overflow",
+    "Temporary viewport override reset and test Airbnb tab closed"
+  ],
+  "status": "passed"
+}
