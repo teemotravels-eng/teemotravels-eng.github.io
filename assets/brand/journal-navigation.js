@@ -1,4 +1,4 @@
-(() => {
+function prepareJournal() {
   const one = (s, root=document) => root.querySelector(s);
   const el = (tag, text, cls) => {const n=document.createElement(tag); if(text)n.textContent=text; if(cls)n.className=cls; return n};
   function link(text, href) {const a=el('a',text); a.href=href; return a}
@@ -45,10 +45,12 @@
   const map=one('[data-advisory-map]');if(map){
     const canvas=one('.advisory-canvas',map),legend=one('.advisory-legend',map),svg=one('.advisory-world',map);
     if(svg && legend)svg.after(legend);
+    const mapPanel=one('[data-map-disclosure]',map);if(mapPanel)mapPanel.open=true;
     const controls=one('.advisory-map-controls',map);
     if(controls){const group=el('details',null,'journal-pan');group.append(el('summary','Pan map'));for(const b of controls.querySelectorAll('[data-pan]'))group.append(b);controls.append(group)}
     const result=one('[data-advisory-result]',map);if(result && !one('[data-map-reset]:not([disabled])',map) && result.textContent.includes('The country’s level is a starting point.'))result.replaceChildren(el('p','Select a destination to see its advisory level and regional warnings.'));
   }
   function rental(){const form=one('[data-airbnb-search]'),dog=form?.querySelector('.bln-dog'),extra=form?.querySelector('.bln-extra-guests'),count=form?.querySelector('[data-pet-count]');if(!extra||!dog||!count)return;extra.before(dog,count);one('summary',extra).textContent='Traveling with an infant?';const hint=one('p',extra);if(hint)hint.textContent='Infants are under 2. Children are ages 2–12.'}
   if(document.readyState==='complete')rental();else window.addEventListener('load',rental,{once:true});
-})();
+}
+if(document.readyState==='complete')prepareJournal();else window.addEventListener('load',prepareJournal,{once:true});
