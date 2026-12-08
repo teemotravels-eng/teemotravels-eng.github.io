@@ -1,0 +1,16 @@
+{
+  "publicCountries": [
+    "argentina",
+    "canada",
+    "chile",
+    "ecuador",
+    "japan"
+  ],
+  "publicCount": 5,
+  "draftCount": 211,
+  "researchPaused": true,
+  "wordpressStatusConfirmed": true,
+  "directoryLinksPrepared": 5,
+  "staticRequirementsRemoved": 211,
+  "draftContentRetained": true
+}

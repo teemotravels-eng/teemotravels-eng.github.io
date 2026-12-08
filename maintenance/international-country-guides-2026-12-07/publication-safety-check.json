@@ -1,0 +1,18 @@
+{
+  "cases": {
+    "ready known country": true,
+    "rejects unsafe slug": true,
+    "checks prepared checksum": true,
+    "preserves user edits": true,
+    "does not publish drafts": true,
+    "updates existing page": true,
+    "backs up original": true,
+    "only content and ID written": true,
+    "idempotent rerun": true,
+    "missing page rejected": true,
+    "HTML entities normalized": true,
+    "known navigation migration equivalent": true,
+    "other link edits are preserved": true
+  },
+  "status": "passed"
+}

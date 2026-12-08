@@ -1,0 +1,2278 @@
+{
+  "total": 216,
+  "counts": {
+    "awaiting-international-editorial-review": 89,
+    "origin-evidence-only": 85,
+    "country-conditions-reviewed": 42
+  },
+  "pages": [
+    {
+      "id": "afghanistan",
+      "name": "Afghanistan",
+      "status": "awaiting-international-editorial-review",
+      "sources": 2,
+      "gaps": [
+        "Requirements remain under review. Obtain a dated written response before choosing certificate dates or making a non-refundable pet booking. This confirmation page remains excluded from search indexing."
+      ],
+      "previousScope": "not-yet-verified"
+    },
+    {
+      "id": "albania",
+      "name": "Albania",
+      "status": "origin-evidence-only",
+      "sources": 4,
+      "gaps": [
+        "We have verified evidence for u.s. departures, not a complete worldwide entry protocol. The deadlines, document forms and exemptions in that section must not be used for another departure country.",
+        "For another origin, obtain the accepted certificate, permit conditions and veterinary timetable from the destination authority and your departure country’s official veterinary service."
+      ],
+      "previousScope": "us-origin"
+    },
+    {
+      "id": "algeria",
+      "name": "Algeria",
+      "status": "origin-evidence-only",
+      "sources": 2,
+      "gaps": [
+        "We have verified evidence for u.s. departures, not a complete worldwide entry protocol. The deadlines, document forms and exemptions in that section must not be used for another departure country.",
+        "For another origin, obtain the accepted certificate, permit conditions and veterinary timetable from the destination authority and your departure country’s official veterinary service."
+      ],
+      "previousScope": "us-origin"
+    },
+    {
+      "id": "american-samoa",
+      "name": "American Samoa",
+      "status": "awaiting-international-editorial-review",
+      "sources": 3,
+      "gaps": [
+        "This summary covers the conditions stated in the linked sources. An unmentioned requirement is not evidence of an exemption. Confirm any missing permit, quarantine, puppy, breed or entry-point condition before booking."
+      ],
+      "previousScope": "global-overview"
+    },
+    {
+      "id": "andorra",
+      "name": "Andorra",
+      "status": "awaiting-international-editorial-review",
+      "sources": 2,
+      "gaps": [
+        "This summary covers the conditions stated in the linked sources. An unmentioned requirement is not evidence of an exemption. Confirm any missing permit, quarantine, puppy, breed or entry-point condition before booking."
+      ],
+      "previousScope": "global-overview"
+    },
+    {
+      "id": "angola",
+      "name": "Angola",
+      "status": "awaiting-international-editorial-review",
+      "sources": 2,
+      "gaps": [
+        "This summary covers the conditions stated in the linked sources. An unmentioned requirement is not evidence of an exemption. Confirm any missing permit, quarantine, puppy, breed or entry-point condition before booking."
+      ],
+      "previousScope": "global-overview"
+    },
+    {
+      "id": "anguilla",
+      "name": "Anguilla",
+      "status": "origin-evidence-only",
+      "sources": 2,
+      "gaps": [
+        "We have verified evidence for u.s. departures, not a complete worldwide entry protocol. The deadlines, document forms and exemptions in that section must not be used for another departure country.",
+        "For another origin, obtain the accepted certificate, permit conditions and veterinary timetable from the destination authority and your departure country’s official veterinary service."
+      ],
+      "previousScope": "us-origin"
+    },
+    {
+      "id": "antigua-and-barbuda",
+      "name": "Antigua and Barbuda",
+      "status": "origin-evidence-only",
+      "sources": 1,
+      "gaps": [
+        "We have verified evidence for u.s. departures, not a complete worldwide entry protocol. The deadlines, document forms and exemptions in that section must not be used for another departure country.",
+        "For another origin, obtain the accepted certificate, permit conditions and veterinary timetable from the destination authority and your departure country’s official veterinary service."
+      ],
+      "previousScope": "us-origin"
+    },
+    {
+      "id": "argentina",
+      "name": "Argentina",
+      "status": "awaiting-international-editorial-review",
+      "sources": 1,
+      "gaps": [
+        "This summary covers the conditions stated in the linked sources. An unmentioned requirement is not evidence of an exemption. Confirm any missing permit, quarantine, puppy, breed or entry-point condition before booking."
+      ],
+      "previousScope": "all-origins"
+    },
+    {
+      "id": "armenia",
+      "name": "Armenia",
+      "status": "origin-evidence-only",
+      "sources": 3,
+      "gaps": [
+        "We have verified evidence for u.s. departures, not a complete worldwide entry protocol. The deadlines, document forms and exemptions in that section must not be used for another departure country.",
+        "For another origin, obtain the accepted certificate, permit conditions and veterinary timetable from the destination authority and your departure country’s official veterinary service."
+      ],
+      "previousScope": "us-origin"
+    },
+    {
+      "id": "aruba",
+      "name": "Aruba",
+      "status": "origin-evidence-only",
+      "sources": 2,
+      "gaps": [
+        "We have verified evidence for u.s. departures, not a complete worldwide entry protocol. The deadlines, document forms and exemptions in that section must not be used for another departure country.",
+        "For another origin, obtain the accepted certificate, permit conditions and veterinary timetable from the destination authority and your departure country’s official veterinary service."
+      ],
+      "previousScope": "us-origin"
+    },
+    {
+      "id": "australia",
+      "name": "Australia",
+      "status": "country-conditions-reviewed",
+      "sources": 3,
+      "gaps": [
+        "The issued permit and current group guide determine the complete test, treatment, certification, arrival and quarantine timetable. Check restricted breeds and hybrids before applying."
+      ],
+      "previousScope": "us-origin"
+    },
+    {
+      "id": "austria",
+      "name": "Austria",
+      "status": "country-conditions-reviewed",
+      "sources": 3,
+      "gaps": [
+        "Country-specific breed restrictions and puppy exceptions still need a separate national-authority check. This review confirms the shared EU entry framework, not an exemption from local law."
+      ],
+      "previousScope": "eu-framework"
+    },
+    {
+      "id": "azerbaijan",
+      "name": "Azerbaijan",
+      "status": "awaiting-international-editorial-review",
+      "sources": 2,
+      "gaps": [
+        "This summary covers the conditions stated in the linked sources. An unmentioned requirement is not evidence of an exemption. Confirm any missing permit, quarantine, puppy, breed or entry-point condition before booking."
+      ],
+      "previousScope": "global-overview"
+    },
+    {
+      "id": "bahamas",
+      "name": "Bahamas",
+      "status": "origin-evidence-only",
+      "sources": 3,
+      "gaps": [
+        "We have verified evidence for u.s. departures, not a complete worldwide entry protocol. The deadlines, document forms and exemptions in that section must not be used for another departure country.",
+        "For another origin, obtain the accepted certificate, permit conditions and veterinary timetable from the destination authority and your departure country’s official veterinary service."
+      ],
+      "previousScope": "us-origin"
+    },
+    {
+      "id": "bahrain",
+      "name": "Bahrain",
+      "status": "origin-evidence-only",
+      "sources": 2,
+      "gaps": [
+        "We have verified evidence for u.s. departures, not a complete worldwide entry protocol. The deadlines, document forms and exemptions in that section must not be used for another departure country.",
+        "For another origin, obtain the accepted certificate, permit conditions and veterinary timetable from the destination authority and your departure country’s official veterinary service."
+      ],
+      "previousScope": "us-origin"
+    },
+    {
+      "id": "bangladesh",
+      "name": "Bangladesh",
+      "status": "awaiting-international-editorial-review",
+      "sources": 3,
+      "gaps": [
+        "This summary covers the conditions stated in the linked sources. An unmentioned requirement is not evidence of an exemption. Confirm any missing permit, quarantine, puppy, breed or entry-point condition before booking."
+      ],
+      "previousScope": "global-overview"
+    },
+    {
+      "id": "barbados",
+      "name": "Barbados",
+      "status": "origin-evidence-only",
+      "sources": 2,
+      "gaps": [
+        "We have verified evidence for u.s. departures, not a complete worldwide entry protocol. The deadlines, document forms and exemptions in that section must not be used for another departure country.",
+        "For another origin, obtain the accepted certificate, permit conditions and veterinary timetable from the destination authority and your departure country’s official veterinary service."
+      ],
+      "previousScope": "us-origin"
+    },
+    {
+      "id": "belarus",
+      "name": "Belarus",
+      "status": "origin-evidence-only",
+      "sources": 3,
+      "gaps": [
+        "We have verified evidence for u.s. departures, not a complete worldwide entry protocol. The deadlines, document forms and exemptions in that section must not be used for another departure country.",
+        "For another origin, obtain the accepted certificate, permit conditions and veterinary timetable from the destination authority and your departure country’s official veterinary service."
+      ],
+      "previousScope": "us-origin"
+    },
+    {
+      "id": "belgium",
+      "name": "Belgium",
+      "status": "country-conditions-reviewed",
+      "sources": 3,
+      "gaps": [
+        "Country-specific breed restrictions and puppy exceptions still need a separate national-authority check. This review confirms the shared EU entry framework, not an exemption from local law."
+      ],
+      "previousScope": "eu-framework"
+    },
+    {
+      "id": "belize",
+      "name": "Belize",
+      "status": "origin-evidence-only",
+      "sources": 2,
+      "gaps": [
+        "We have verified evidence for u.s. departures, not a complete worldwide entry protocol. The deadlines, document forms and exemptions in that section must not be used for another departure country.",
+        "For another origin, obtain the accepted certificate, permit conditions and veterinary timetable from the destination authority and your departure country’s official veterinary service."
+      ],
+      "previousScope": "us-origin"
+    },
+    {
+      "id": "benin",
+      "name": "Benin",
+      "status": "awaiting-international-editorial-review",
+      "sources": 1,
+      "gaps": [
+        "This summary covers the conditions stated in the linked sources. An unmentioned requirement is not evidence of an exemption. Confirm any missing permit, quarantine, puppy, breed or entry-point condition before booking."
+      ],
+      "previousScope": "global-overview"
+    },
+    {
+      "id": "bermuda",
+      "name": "Bermuda",
+      "status": "origin-evidence-only",
+      "sources": 2,
+      "gaps": [
+        "We have verified evidence for u.s. departures, not a complete worldwide entry protocol. The deadlines, document forms and exemptions in that section must not be used for another departure country.",
+        "For another origin, obtain the accepted certificate, permit conditions and veterinary timetable from the destination authority and your departure country’s official veterinary service."
+      ],
+      "previousScope": "us-origin"
+    },
+    {
+      "id": "bhutan",
+      "name": "Bhutan",
+      "status": "awaiting-international-editorial-review",
+      "sources": 2,
+      "gaps": [
+        "This summary covers the conditions stated in the linked sources. An unmentioned requirement is not evidence of an exemption. Confirm any missing permit, quarantine, puppy, breed or entry-point condition before booking."
+      ],
+      "previousScope": "global-overview"
+    },
+    {
+      "id": "bolivia",
+      "name": "Bolivia",
+      "status": "country-conditions-reviewed",
+      "sources": 3,
+      "gaps": [
+        "A current universal rule for rabies antibody testing, parasite-treatment timing, microchips and routine quarantine has not been established from these sources.",
+        "Confirm whether an accompanied-pet permit exemption applies; the government procedure reviewed does not state one.",
+        "Puppy, breed and transit conditions must be checked for the actual departure country."
+      ],
+      "previousScope": "us-origin"
+    },
+    {
+      "id": "bonaire",
+      "name": "Bonaire",
+      "status": "awaiting-international-editorial-review",
+      "sources": 3,
+      "gaps": [
+        "This summary covers the conditions stated in the linked sources. An unmentioned requirement is not evidence of an exemption. Confirm any missing permit, quarantine, puppy, breed or entry-point condition before booking."
+      ],
+      "previousScope": "global-overview"
+    },
+    {
+      "id": "bosnia-and-herzegovina",
+      "name": "Bosnia and Herzegovina",
+      "status": "awaiting-international-editorial-review",
+      "sources": 3,
+      "gaps": [
+        "This summary covers the conditions stated in the linked sources. An unmentioned requirement is not evidence of an exemption. Confirm any missing permit, quarantine, puppy, breed or entry-point condition before booking."
+      ],
+      "previousScope": "global-overview"
+    },
+    {
+      "id": "botswana",
+      "name": "Botswana",
+      "status": "origin-evidence-only",
+      "sources": 2,
+      "gaps": [
+        "We have verified evidence for u.s. departures, not a complete worldwide entry protocol. The deadlines, document forms and exemptions in that section must not be used for another departure country.",
+        "For another origin, obtain the accepted certificate, permit conditions and veterinary timetable from the destination authority and your departure country’s official veterinary service."
+      ],
+      "previousScope": "us-origin"
+    },
+    {
+      "id": "brazil",
+      "name": "Brazil",
+      "status": "country-conditions-reviewed",
+      "sources": 2,
+      "gaps": [
+        "Confirm any additional national conditions, identification requirements and accepted passport procedure for the actual journey."
+      ],
+      "previousScope": "us-origin"
+    },
+    {
+      "id": "british-virgin-islands",
+      "name": "British Virgin Islands",
+      "status": "origin-evidence-only",
+      "sources": 1,
+      "gaps": [
+        "We have verified evidence for u.s. departures, not a complete worldwide entry protocol. The deadlines, document forms and exemptions in that section must not be used for another departure country.",
+        "For another origin, obtain the accepted certificate, permit conditions and veterinary timetable from the destination authority and your departure country’s official veterinary service."
+      ],
+      "previousScope": "us-origin"
+    },
+    {
+      "id": "brunei",
+      "name": "Brunei",
+      "status": "awaiting-international-editorial-review",
+      "sources": 4,
+      "gaps": [
+        "This summary covers the conditions stated in the linked sources. An unmentioned requirement is not evidence of an exemption. Confirm any missing permit, quarantine, puppy, breed or entry-point condition before booking."
+      ],
+      "previousScope": "global-overview"
+    },
+    {
+      "id": "bulgaria",
+      "name": "Bulgaria",
+      "status": "country-conditions-reviewed",
+      "sources": 3,
+      "gaps": [
+        "Country-specific breed restrictions and puppy exceptions still need a separate national-authority check. This review confirms the shared EU entry framework, not an exemption from local law."
+      ],
+      "previousScope": "eu-framework"
+    },
+    {
+      "id": "burkina-faso",
+      "name": "Burkina Faso",
+      "status": "origin-evidence-only",
+      "sources": 2,
+      "gaps": [
+        "We have verified evidence for u.s. departures, not a complete worldwide entry protocol. The deadlines, document forms and exemptions in that section must not be used for another departure country.",
+        "For another origin, obtain the accepted certificate, permit conditions and veterinary timetable from the destination authority and your departure country’s official veterinary service."
+      ],
+      "previousScope": "us-origin"
+    },
+    {
+      "id": "burundi",
+      "name": "Burundi",
+      "status": "awaiting-international-editorial-review",
+      "sources": 2,
+      "gaps": [
+        "This summary covers the conditions stated in the linked sources. An unmentioned requirement is not evidence of an exemption. Confirm any missing permit, quarantine, puppy, breed or entry-point condition before booking."
+      ],
+      "previousScope": "global-overview"
+    },
+    {
+      "id": "cambodia",
+      "name": "Cambodia",
+      "status": "awaiting-international-editorial-review",
+      "sources": 2,
+      "gaps": [
+        "This summary covers the conditions stated in the linked sources. An unmentioned requirement is not evidence of an exemption. Confirm any missing permit, quarantine, puppy, breed or entry-point condition before booking."
+      ],
+      "previousScope": "global-overview"
+    },
+    {
+      "id": "cameroon",
+      "name": "Cameroon",
+      "status": "origin-evidence-only",
+      "sources": 2,
+      "gaps": [
+        "We have verified evidence for u.s. departures, not a complete worldwide entry protocol. The deadlines, document forms and exemptions in that section must not be used for another departure country.",
+        "For another origin, obtain the accepted certificate, permit conditions and veterinary timetable from the destination authority and your departure country’s official veterinary service."
+      ],
+      "previousScope": "us-origin"
+    },
+    {
+      "id": "canada",
+      "name": "Canada",
+      "status": "country-conditions-reviewed",
+      "sources": 1,
+      "gaps": [
+        "Check the current CFIA import category and any provincial breed restrictions. Airline document rules remain separate."
+      ],
+      "previousScope": "us-origin"
+    },
+    {
+      "id": "canary-islands",
+      "name": "Canary Islands",
+      "status": "awaiting-international-editorial-review",
+      "sources": 4,
+      "gaps": [
+        "This summary covers the conditions stated in the linked sources. An unmentioned requirement is not evidence of an exemption. Confirm any missing permit, quarantine, puppy, breed or entry-point condition before booking."
+      ],
+      "previousScope": "eu-framework"
+    },
+    {
+      "id": "cayman-islands",
+      "name": "Cayman Islands",
+      "status": "origin-evidence-only",
+      "sources": 3,
+      "gaps": [
+        "We have verified evidence for u.s. departures, not a complete worldwide entry protocol. The deadlines, document forms and exemptions in that section must not be used for another departure country.",
+        "For another origin, obtain the accepted certificate, permit conditions and veterinary timetable from the destination authority and your departure country’s official veterinary service."
+      ],
+      "previousScope": "us-origin"
+    },
+    {
+      "id": "central-african-republic",
+      "name": "Central African Republic",
+      "status": "awaiting-international-editorial-review",
+      "sources": 2,
+      "gaps": [
+        "Requirements remain under review. Conflicting private guides are not a basis for promising a permit exemption or a certificate deadline. This confirmation page remains excluded from search indexing."
+      ],
+      "previousScope": "not-yet-verified"
+    },
+    {
+      "id": "channel-islands",
+      "name": "Channel Islands",
+      "status": "awaiting-international-editorial-review",
+      "sources": 4,
+      "gaps": [
+        "This summary covers the conditions stated in the linked sources. An unmentioned requirement is not evidence of an exemption. Confirm any missing permit, quarantine, puppy, breed or entry-point condition before booking."
+      ],
+      "previousScope": "global-overview"
+    },
+    {
+      "id": "chile",
+      "name": "Chile",
+      "status": "awaiting-international-editorial-review",
+      "sources": 1,
+      "gaps": [
+        "This summary covers the conditions stated in the linked sources. An unmentioned requirement is not evidence of an exemption. Confirm any missing permit, quarantine, puppy, breed or entry-point condition before booking."
+      ],
+      "previousScope": "all-origins"
+    },
+    {
+      "id": "china",
+      "name": "China",
+      "status": "origin-evidence-only",
+      "sources": 2,
+      "gaps": [
+        "We have verified evidence for u.s. departures, not a complete worldwide entry protocol. The deadlines, document forms and exemptions in that section must not be used for another departure country.",
+        "For another origin, obtain the accepted certificate, permit conditions and veterinary timetable from the destination authority and your departure country’s official veterinary service."
+      ],
+      "previousScope": "us-origin"
+    },
+    {
+      "id": "colombia",
+      "name": "Colombia",
+      "status": "country-conditions-reviewed",
+      "sources": 2,
+      "gaps": [
+        "Confirm the complete current vaccination schedule and puppy conditions with ICA before the final appointment. The new resolution supersedes conflicting older checklists."
+      ],
+      "previousScope": "us-origin"
+    },
+    {
+      "id": "cook-islands",
+      "name": "Cook Islands",
+      "status": "awaiting-international-editorial-review",
+      "sources": 3,
+      "gaps": [
+        "This summary covers the conditions stated in the linked sources. An unmentioned requirement is not evidence of an exemption. Confirm any missing permit, quarantine, puppy, breed or entry-point condition before booking."
+      ],
+      "previousScope": "global-overview"
+    },
+    {
+      "id": "costa-rica",
+      "name": "Costa Rica",
+      "status": "country-conditions-reviewed",
+      "sources": 1,
+      "gaps": [
+        "Confirm the current detailed protocol for parasite treatment, identification, certificate validity and any puppy or origin-specific conditions before the appointment."
+      ],
+      "previousScope": "us-origin"
+    },
+    {
+      "id": "croatia",
+      "name": "Croatia",
+      "status": "country-conditions-reviewed",
+      "sources": 3,
+      "gaps": [
+        "Country-specific breed restrictions and puppy exceptions still need a separate national-authority check. This review confirms the shared EU entry framework, not an exemption from local law."
+      ],
+      "previousScope": "eu-framework"
+    },
+    {
+      "id": "cuba",
+      "name": "Cuba",
+      "status": "awaiting-international-editorial-review",
+      "sources": 1,
+      "gaps": [
+        "This summary covers the conditions stated in the linked sources. An unmentioned requirement is not evidence of an exemption. Confirm any missing permit, quarantine, puppy, breed or entry-point condition before booking."
+      ],
+      "previousScope": "global-overview"
+    },
+    {
+      "id": "curacao",
+      "name": "Curacao",
+      "status": "origin-evidence-only",
+      "sources": 2,
+      "gaps": [
+        "We have verified evidence for u.s. departures, not a complete worldwide entry protocol. The deadlines, document forms and exemptions in that section must not be used for another departure country.",
+        "For another origin, obtain the accepted certificate, permit conditions and veterinary timetable from the destination authority and your departure country’s official veterinary service."
+      ],
+      "previousScope": "us-origin"
+    },
+    {
+      "id": "cyprus",
+      "name": "Cyprus",
+      "status": "country-conditions-reviewed",
+      "sources": 3,
+      "gaps": [
+        "Country-specific breed restrictions and puppy exceptions still need a separate national-authority check. This review confirms the shared EU entry framework, not an exemption from local law."
+      ],
+      "previousScope": "eu-framework"
+    },
+    {
+      "id": "czechia",
+      "name": "Czechia",
+      "status": "country-conditions-reviewed",
+      "sources": 3,
+      "gaps": [
+        "Country-specific breed restrictions and puppy exceptions still need a separate national-authority check. This review confirms the shared EU entry framework, not an exemption from local law."
+      ],
+      "previousScope": "eu-framework"
+    },
+    {
+      "id": "democratic-republic-of-the-congo",
+      "name": "Democratic Republic of the Congo",
+      "status": "awaiting-international-editorial-review",
+      "sources": 2,
+      "gaps": [
+        "This summary covers the conditions stated in the linked sources. An unmentioned requirement is not evidence of an exemption. Confirm any missing permit, quarantine, puppy, breed or entry-point condition before booking."
+      ],
+      "previousScope": "global-overview"
+    },
+    {
+      "id": "denmark",
+      "name": "Denmark",
+      "status": "country-conditions-reviewed",
+      "sources": 3,
+      "gaps": [
+        "Country-specific breed restrictions and puppy exceptions still need a separate national-authority check. This review confirms the shared EU entry framework, not an exemption from local law."
+      ],
+      "previousScope": "eu-framework"
+    },
+    {
+      "id": "dominica",
+      "name": "Dominica",
+      "status": "awaiting-international-editorial-review",
+      "sources": 2,
+      "gaps": [
+        "This summary covers the conditions stated in the linked sources. An unmentioned requirement is not evidence of an exemption. Confirm any missing permit, quarantine, puppy, breed or entry-point condition before booking."
+      ],
+      "previousScope": "global-overview"
+    },
+    {
+      "id": "dominican-republic",
+      "name": "Dominican Republic",
+      "status": "origin-evidence-only",
+      "sources": 2,
+      "gaps": [
+        "We have verified evidence for u.s. departures, not a complete worldwide entry protocol. The deadlines, document forms and exemptions in that section must not be used for another departure country.",
+        "For another origin, obtain the accepted certificate, permit conditions and veterinary timetable from the destination authority and your departure country’s official veterinary service."
+      ],
+      "previousScope": "us-origin"
+    },
+    {
+      "id": "ecuador",
+      "name": "Ecuador",
+      "status": "awaiting-international-editorial-review",
+      "sources": 2,
+      "gaps": [
+        "This summary covers the conditions stated in the linked sources. An unmentioned requirement is not evidence of an exemption. Confirm any missing permit, quarantine, puppy, breed or entry-point condition before booking."
+      ],
+      "previousScope": "all-origins"
+    },
+    {
+      "id": "egypt",
+      "name": "Egypt",
+      "status": "origin-evidence-only",
+      "sources": 2,
+      "gaps": [
+        "We have verified evidence for u.s. departures, not a complete worldwide entry protocol. The deadlines, document forms and exemptions in that section must not be used for another departure country.",
+        "For another origin, obtain the accepted certificate, permit conditions and veterinary timetable from the destination authority and your departure country’s official veterinary service."
+      ],
+      "previousScope": "us-origin"
+    },
+    {
+      "id": "el-salvador",
+      "name": "El Salvador",
+      "status": "country-conditions-reviewed",
+      "sources": 1,
+      "gaps": [
+        "Confirm the detailed dog vaccine, parasite, age, identification and final certificate requirements with MAG; the authorization service page does not supply every health condition."
+      ],
+      "previousScope": "us-origin"
+    },
+    {
+      "id": "equatorial-guinea",
+      "name": "Equatorial Guinea",
+      "status": "awaiting-international-editorial-review",
+      "sources": 1,
+      "gaps": [
+        "This summary covers the conditions stated in the linked sources. An unmentioned requirement is not evidence of an exemption. Confirm any missing permit, quarantine, puppy, breed or entry-point condition before booking."
+      ],
+      "previousScope": "global-overview"
+    },
+    {
+      "id": "estonia",
+      "name": "Estonia",
+      "status": "country-conditions-reviewed",
+      "sources": 3,
+      "gaps": [
+        "Country-specific breed restrictions and puppy exceptions still need a separate national-authority check. This review confirms the shared EU entry framework, not an exemption from local law."
+      ],
+      "previousScope": "eu-framework"
+    },
+    {
+      "id": "eswatini",
+      "name": "Eswatini",
+      "status": "awaiting-international-editorial-review",
+      "sources": 2,
+      "gaps": [
+        "This summary covers the conditions stated in the linked sources. An unmentioned requirement is not evidence of an exemption. Confirm any missing permit, quarantine, puppy, breed or entry-point condition before booking."
+      ],
+      "previousScope": "global-overview"
+    },
+    {
+      "id": "ethiopia",
+      "name": "Ethiopia",
+      "status": "origin-evidence-only",
+      "sources": 2,
+      "gaps": [
+        "We have verified evidence for u.s. departures, not a complete worldwide entry protocol. The deadlines, document forms and exemptions in that section must not be used for another departure country.",
+        "For another origin, obtain the accepted certificate, permit conditions and veterinary timetable from the destination authority and your departure country’s official veterinary service."
+      ],
+      "previousScope": "us-origin"
+    },
+    {
+      "id": "faroe-islands",
+      "name": "Faroe Islands",
+      "status": "awaiting-international-editorial-review",
+      "sources": 2,
+      "gaps": [
+        "This summary covers the conditions stated in the linked sources. An unmentioned requirement is not evidence of an exemption. Confirm any missing permit, quarantine, puppy, breed or entry-point condition before booking."
+      ],
+      "previousScope": "global-overview"
+    },
+    {
+      "id": "fiji",
+      "name": "Fiji",
+      "status": "origin-evidence-only",
+      "sources": 3,
+      "gaps": [
+        "We have verified evidence for u.s. departures, not a complete worldwide entry protocol. The deadlines, document forms and exemptions in that section must not be used for another departure country.",
+        "For another origin, obtain the accepted certificate, permit conditions and veterinary timetable from the destination authority and your departure country’s official veterinary service."
+      ],
+      "previousScope": "us-origin"
+    },
+    {
+      "id": "finland",
+      "name": "Finland",
+      "status": "country-conditions-reviewed",
+      "sources": 3,
+      "gaps": [
+        "Country-specific breed restrictions and puppy exceptions still need a separate national-authority check. This review confirms the shared EU entry framework, not an exemption from local law."
+      ],
+      "previousScope": "eu-framework"
+    },
+    {
+      "id": "france",
+      "name": "France",
+      "status": "country-conditions-reviewed",
+      "sources": 3,
+      "gaps": [
+        "Country-specific breed restrictions and puppy exceptions still need a separate national-authority check. This review confirms the shared EU entry framework, not an exemption from local law."
+      ],
+      "previousScope": "eu-framework"
+    },
+    {
+      "id": "french-polynesia",
+      "name": "French Polynesia",
+      "status": "awaiting-international-editorial-review",
+      "sources": 3,
+      "gaps": [
+        "This summary covers the conditions stated in the linked sources. An unmentioned requirement is not evidence of an exemption. Confirm any missing permit, quarantine, puppy, breed or entry-point condition before booking."
+      ],
+      "previousScope": "global-overview"
+    },
+    {
+      "id": "gabon",
+      "name": "Gabon",
+      "status": "awaiting-international-editorial-review",
+      "sources": 1,
+      "gaps": [
+        "This summary covers the conditions stated in the linked sources. An unmentioned requirement is not evidence of an exemption. Confirm any missing permit, quarantine, puppy, breed or entry-point condition before booking."
+      ],
+      "previousScope": "global-overview"
+    },
+    {
+      "id": "gambia",
+      "name": "Gambia",
+      "status": "origin-evidence-only",
+      "sources": 2,
+      "gaps": [
+        "We have verified evidence for great britain departures, not a complete worldwide entry protocol. The deadlines, document forms and exemptions in that section must not be used for another departure country.",
+        "For another origin, obtain the accepted certificate, permit conditions and veterinary timetable from the destination authority and your departure country’s official veterinary service."
+      ],
+      "previousScope": "gb-origin"
+    },
+    {
+      "id": "georgia",
+      "name": "Georgia",
+      "status": "origin-evidence-only",
+      "sources": 5,
+      "gaps": [
+        "We have verified evidence for u.s. departures, not a complete worldwide entry protocol. The deadlines, document forms and exemptions in that section must not be used for another departure country.",
+        "For another origin, obtain the accepted certificate, permit conditions and veterinary timetable from the destination authority and your departure country’s official veterinary service."
+      ],
+      "previousScope": "us-origin"
+    },
+    {
+      "id": "germany",
+      "name": "Germany",
+      "status": "country-conditions-reviewed",
+      "sources": 3,
+      "gaps": [
+        "Country-specific breed restrictions and puppy exceptions still need a separate national-authority check. This review confirms the shared EU entry framework, not an exemption from local law."
+      ],
+      "previousScope": "eu-framework"
+    },
+    {
+      "id": "ghana",
+      "name": "Ghana",
+      "status": "origin-evidence-only",
+      "sources": 2,
+      "gaps": [
+        "We have verified evidence for u.s. departures, not a complete worldwide entry protocol. The deadlines, document forms and exemptions in that section must not be used for another departure country.",
+        "For another origin, obtain the accepted certificate, permit conditions and veterinary timetable from the destination authority and your departure country’s official veterinary service."
+      ],
+      "previousScope": "us-origin"
+    },
+    {
+      "id": "gibraltar",
+      "name": "Gibraltar",
+      "status": "awaiting-international-editorial-review",
+      "sources": 3,
+      "gaps": [
+        "This summary covers the conditions stated in the linked sources. An unmentioned requirement is not evidence of an exemption. Confirm any missing permit, quarantine, puppy, breed or entry-point condition before booking."
+      ],
+      "previousScope": "global-overview"
+    },
+    {
+      "id": "greece",
+      "name": "Greece",
+      "status": "country-conditions-reviewed",
+      "sources": 3,
+      "gaps": [
+        "Country-specific breed restrictions and puppy exceptions still need a separate national-authority check. This review confirms the shared EU entry framework, not an exemption from local law."
+      ],
+      "previousScope": "eu-framework"
+    },
+    {
+      "id": "greenland",
+      "name": "Greenland",
+      "status": "awaiting-international-editorial-review",
+      "sources": 5,
+      "gaps": [
+        "This summary covers the conditions stated in the linked sources. An unmentioned requirement is not evidence of an exemption. Confirm any missing permit, quarantine, puppy, breed or entry-point condition before booking."
+      ],
+      "previousScope": "global-overview"
+    },
+    {
+      "id": "grenada",
+      "name": "Grenada",
+      "status": "origin-evidence-only",
+      "sources": 1,
+      "gaps": [
+        "We have verified evidence for u.s. departures, not a complete worldwide entry protocol. The deadlines, document forms and exemptions in that section must not be used for another departure country.",
+        "For another origin, obtain the accepted certificate, permit conditions and veterinary timetable from the destination authority and your departure country’s official veterinary service."
+      ],
+      "previousScope": "us-origin"
+    },
+    {
+      "id": "guadeloupe",
+      "name": "Guadeloupe",
+      "status": "awaiting-international-editorial-review",
+      "sources": 4,
+      "gaps": [
+        "This summary covers the conditions stated in the linked sources. An unmentioned requirement is not evidence of an exemption. Confirm any missing permit, quarantine, puppy, breed or entry-point condition before booking."
+      ],
+      "previousScope": "eu-framework"
+    },
+    {
+      "id": "guam",
+      "name": "Guam",
+      "status": "awaiting-international-editorial-review",
+      "sources": 4,
+      "gaps": [
+        "This summary covers the conditions stated in the linked sources. An unmentioned requirement is not evidence of an exemption. Confirm any missing permit, quarantine, puppy, breed or entry-point condition before booking."
+      ],
+      "previousScope": "global-overview"
+    },
+    {
+      "id": "guatemala",
+      "name": "Guatemala",
+      "status": "origin-evidence-only",
+      "sources": 2,
+      "gaps": [
+        "We have verified evidence for u.s. departures, not a complete worldwide entry protocol. The deadlines, document forms and exemptions in that section must not be used for another departure country.",
+        "For another origin, obtain the accepted certificate, permit conditions and veterinary timetable from the destination authority and your departure country’s official veterinary service."
+      ],
+      "previousScope": "us-origin"
+    },
+    {
+      "id": "guyana",
+      "name": "Guyana",
+      "status": "awaiting-international-editorial-review",
+      "sources": 2,
+      "gaps": [
+        "This summary covers the conditions stated in the linked sources. An unmentioned requirement is not evidence of an exemption. Confirm any missing permit, quarantine, puppy, breed or entry-point condition before booking."
+      ],
+      "previousScope": "global-overview"
+    },
+    {
+      "id": "haiti",
+      "name": "Haiti",
+      "status": "awaiting-international-editorial-review",
+      "sources": 2,
+      "gaps": [
+        "This summary covers the conditions stated in the linked sources. An unmentioned requirement is not evidence of an exemption. Confirm any missing permit, quarantine, puppy, breed or entry-point condition before booking."
+      ],
+      "previousScope": "global-overview"
+    },
+    {
+      "id": "hawaii",
+      "name": "Hawaii",
+      "status": "awaiting-international-editorial-review",
+      "sources": 3,
+      "gaps": [
+        "This summary covers the conditions stated in the linked sources. An unmentioned requirement is not evidence of an exemption. Confirm any missing permit, quarantine, puppy, breed or entry-point condition before booking."
+      ],
+      "previousScope": "global-overview"
+    },
+    {
+      "id": "honduras",
+      "name": "Honduras",
+      "status": "origin-evidence-only",
+      "sources": 4,
+      "gaps": [
+        "We have verified evidence for u.s. departures, not a complete worldwide entry protocol. The deadlines, document forms and exemptions in that section must not be used for another departure country.",
+        "For another origin, obtain the accepted certificate, permit conditions and veterinary timetable from the destination authority and your departure country’s official veterinary service."
+      ],
+      "previousScope": "us-origin"
+    },
+    {
+      "id": "hong-kong",
+      "name": "Hong Kong",
+      "status": "country-conditions-reviewed",
+      "sources": 5,
+      "gaps": [
+        "The issued group-specific permit controls the complete vaccine, residence, test and transport conditions. Confirm the available quarantine booking before finalizing travel."
+      ],
+      "previousScope": "us-origin"
+    },
+    {
+      "id": "hungary",
+      "name": "Hungary",
+      "status": "country-conditions-reviewed",
+      "sources": 3,
+      "gaps": [
+        "Country-specific breed restrictions and puppy exceptions still need a separate national-authority check. This review confirms the shared EU entry framework, not an exemption from local law."
+      ],
+      "previousScope": "eu-framework"
+    },
+    {
+      "id": "iceland",
+      "name": "Iceland",
+      "status": "awaiting-international-editorial-review",
+      "sources": 3,
+      "gaps": [
+        "This summary covers the conditions stated in the linked sources. An unmentioned requirement is not evidence of an exemption. Confirm any missing permit, quarantine, puppy, breed or entry-point condition before booking."
+      ],
+      "previousScope": "global-overview"
+    },
+    {
+      "id": "india",
+      "name": "India",
+      "status": "country-conditions-reviewed",
+      "sources": 1,
+      "gaps": [
+        "Obtain the current issued NOC or licence conditions for the final veterinary timetable, permitted port, identification and transport arrangements."
+      ],
+      "previousScope": "us-origin"
+    },
+    {
+      "id": "indonesia",
+      "name": "Indonesia",
+      "status": "origin-evidence-only",
+      "sources": 2,
+      "gaps": [
+        "We have verified evidence for u.s. departures, not a complete worldwide entry protocol. The deadlines, document forms and exemptions in that section must not be used for another departure country.",
+        "For another origin, obtain the accepted certificate, permit conditions and veterinary timetable from the destination authority and your departure country’s official veterinary service."
+      ],
+      "previousScope": "us-origin"
+    },
+    {
+      "id": "iran",
+      "name": "Iran",
+      "status": "awaiting-international-editorial-review",
+      "sources": 4,
+      "gaps": [
+        "This summary covers the conditions stated in the linked sources. An unmentioned requirement is not evidence of an exemption. Confirm any missing permit, quarantine, puppy, breed or entry-point condition before booking."
+      ],
+      "previousScope": "global-overview"
+    },
+    {
+      "id": "iraq",
+      "name": "Iraq",
+      "status": "origin-evidence-only",
+      "sources": 2,
+      "gaps": [
+        "We have verified evidence for u.s. departures, not a complete worldwide entry protocol. The deadlines, document forms and exemptions in that section must not be used for another departure country.",
+        "For another origin, obtain the accepted certificate, permit conditions and veterinary timetable from the destination authority and your departure country’s official veterinary service."
+      ],
+      "previousScope": "us-origin"
+    },
+    {
+      "id": "ireland",
+      "name": "Ireland",
+      "status": "country-conditions-reviewed",
+      "sources": 3,
+      "gaps": [
+        "Country-specific breed restrictions and puppy exceptions still need a separate national-authority check. This review confirms the shared EU entry framework, not an exemption from local law."
+      ],
+      "previousScope": "eu-framework"
+    },
+    {
+      "id": "isle-of-man",
+      "name": "Isle of Man",
+      "status": "awaiting-international-editorial-review",
+      "sources": 2,
+      "gaps": [
+        "This summary covers the conditions stated in the linked sources. An unmentioned requirement is not evidence of an exemption. Confirm any missing permit, quarantine, puppy, breed or entry-point condition before booking."
+      ],
+      "previousScope": "global-overview"
+    },
+    {
+      "id": "israel",
+      "name": "Israel",
+      "status": "origin-evidence-only",
+      "sources": 4,
+      "gaps": [
+        "We have verified evidence for u.s. departures, not a complete worldwide entry protocol. The deadlines, document forms and exemptions in that section must not be used for another departure country.",
+        "For another origin, obtain the accepted certificate, permit conditions and veterinary timetable from the destination authority and your departure country’s official veterinary service."
+      ],
+      "previousScope": "us-origin"
+    },
+    {
+      "id": "italy",
+      "name": "Italy",
+      "status": "country-conditions-reviewed",
+      "sources": 3,
+      "gaps": [
+        "Country-specific breed restrictions and puppy exceptions still need a separate national-authority check. This review confirms the shared EU entry framework, not an exemption from local law."
+      ],
+      "previousScope": "eu-framework"
+    },
+    {
+      "id": "ivory-coast",
+      "name": "Ivory Coast",
+      "status": "origin-evidence-only",
+      "sources": 3,
+      "gaps": [
+        "We have verified evidence for u.s. departures, not a complete worldwide entry protocol. The deadlines, document forms and exemptions in that section must not be used for another departure country.",
+        "For another origin, obtain the accepted certificate, permit conditions and veterinary timetable from the destination authority and your departure country’s official veterinary service."
+      ],
+      "previousScope": "us-origin"
+    },
+    {
+      "id": "jamaica",
+      "name": "Jamaica",
+      "status": "origin-evidence-only",
+      "sources": 3,
+      "gaps": [
+        "We have verified evidence for u.s. departures, not a complete worldwide entry protocol. The deadlines, document forms and exemptions in that section must not be used for another departure country.",
+        "For another origin, obtain the accepted certificate, permit conditions and veterinary timetable from the destination authority and your departure country’s official veterinary service."
+      ],
+      "previousScope": "us-origin"
+    },
+    {
+      "id": "japan",
+      "name": "Japan",
+      "status": "country-conditions-reviewed",
+      "sources": 2,
+      "gaps": [
+        "Check AQS’s current chip alerts, the approved arrival port and any special transit or return-from-Japan conditions."
+      ],
+      "previousScope": "us-origin"
+    },
+    {
+      "id": "jordan",
+      "name": "Jordan",
+      "status": "awaiting-international-editorial-review",
+      "sources": 2,
+      "gaps": [
+        "This summary covers the conditions stated in the linked sources. An unmentioned requirement is not evidence of an exemption. Confirm any missing permit, quarantine, puppy, breed or entry-point condition before booking."
+      ],
+      "previousScope": "global-overview"
+    },
+    {
+      "id": "kazakhstan",
+      "name": "Kazakhstan",
+      "status": "origin-evidence-only",
+      "sources": 3,
+      "gaps": [
+        "We have verified evidence for u.s. departures, not a complete worldwide entry protocol. The deadlines, document forms and exemptions in that section must not be used for another departure country.",
+        "For another origin, obtain the accepted certificate, permit conditions and veterinary timetable from the destination authority and your departure country’s official veterinary service."
+      ],
+      "previousScope": "us-origin"
+    },
+    {
+      "id": "kenya",
+      "name": "Kenya",
+      "status": "origin-evidence-only",
+      "sources": 2,
+      "gaps": [
+        "We have verified evidence for u.s. departures, not a complete worldwide entry protocol. The deadlines, document forms and exemptions in that section must not be used for another departure country.",
+        "For another origin, obtain the accepted certificate, permit conditions and veterinary timetable from the destination authority and your departure country’s official veterinary service."
+      ],
+      "previousScope": "us-origin"
+    },
+    {
+      "id": "kosovo",
+      "name": "Kosovo",
+      "status": "awaiting-international-editorial-review",
+      "sources": 2,
+      "gaps": [
+        "This summary covers the conditions stated in the linked sources. An unmentioned requirement is not evidence of an exemption. Confirm any missing permit, quarantine, puppy, breed or entry-point condition before booking."
+      ],
+      "previousScope": "global-overview"
+    },
+    {
+      "id": "kuwait",
+      "name": "Kuwait",
+      "status": "origin-evidence-only",
+      "sources": 2,
+      "gaps": [
+        "We have verified evidence for u.s. departures, not a complete worldwide entry protocol. The deadlines, document forms and exemptions in that section must not be used for another departure country.",
+        "For another origin, obtain the accepted certificate, permit conditions and veterinary timetable from the destination authority and your departure country’s official veterinary service."
+      ],
+      "previousScope": "us-origin"
+    },
+    {
+      "id": "kyrgyzstan",
+      "name": "Kyrgyzstan",
+      "status": "origin-evidence-only",
+      "sources": 3,
+      "gaps": [
+        "We have verified evidence for u.s. departures, not a complete worldwide entry protocol. The deadlines, document forms and exemptions in that section must not be used for another departure country.",
+        "For another origin, obtain the accepted certificate, permit conditions and veterinary timetable from the destination authority and your departure country’s official veterinary service."
+      ],
+      "previousScope": "us-origin"
+    },
+    {
+      "id": "laos",
+      "name": "Laos",
+      "status": "awaiting-international-editorial-review",
+      "sources": 3,
+      "gaps": [
+        "This summary covers the conditions stated in the linked sources. An unmentioned requirement is not evidence of an exemption. Confirm any missing permit, quarantine, puppy, breed or entry-point condition before booking."
+      ],
+      "previousScope": "global-overview"
+    },
+    {
+      "id": "latvia",
+      "name": "Latvia",
+      "status": "country-conditions-reviewed",
+      "sources": 3,
+      "gaps": [
+        "Country-specific breed restrictions and puppy exceptions still need a separate national-authority check. This review confirms the shared EU entry framework, not an exemption from local law."
+      ],
+      "previousScope": "eu-framework"
+    },
+    {
+      "id": "lebanon",
+      "name": "Lebanon",
+      "status": "origin-evidence-only",
+      "sources": 2,
+      "gaps": [
+        "We have verified evidence for u.s. departures, not a complete worldwide entry protocol. The deadlines, document forms and exemptions in that section must not be used for another departure country.",
+        "For another origin, obtain the accepted certificate, permit conditions and veterinary timetable from the destination authority and your departure country’s official veterinary service."
+      ],
+      "previousScope": "us-origin"
+    },
+    {
+      "id": "lesotho",
+      "name": "Lesotho",
+      "status": "awaiting-international-editorial-review",
+      "sources": 2,
+      "gaps": [
+        "This summary covers the conditions stated in the linked sources. An unmentioned requirement is not evidence of an exemption. Confirm any missing permit, quarantine, puppy, breed or entry-point condition before booking."
+      ],
+      "previousScope": "global-overview"
+    },
+    {
+      "id": "liberia",
+      "name": "Liberia",
+      "status": "awaiting-international-editorial-review",
+      "sources": 1,
+      "gaps": [
+        "This summary covers the conditions stated in the linked sources. An unmentioned requirement is not evidence of an exemption. Confirm any missing permit, quarantine, puppy, breed or entry-point condition before booking."
+      ],
+      "previousScope": "global-overview"
+    },
+    {
+      "id": "libya",
+      "name": "Libya",
+      "status": "origin-evidence-only",
+      "sources": 3,
+      "gaps": [
+        "We have verified evidence for great britain departures, not a complete worldwide entry protocol. The deadlines, document forms and exemptions in that section must not be used for another departure country.",
+        "For another origin, obtain the accepted certificate, permit conditions and veterinary timetable from the destination authority and your departure country’s official veterinary service."
+      ],
+      "previousScope": "gb-origin"
+    },
+    {
+      "id": "liechtenstein",
+      "name": "Liechtenstein",
+      "status": "awaiting-international-editorial-review",
+      "sources": 3,
+      "gaps": [
+        "This summary covers the conditions stated in the linked sources. An unmentioned requirement is not evidence of an exemption. Confirm any missing permit, quarantine, puppy, breed or entry-point condition before booking."
+      ],
+      "previousScope": "global-overview"
+    },
+    {
+      "id": "lithuania",
+      "name": "Lithuania",
+      "status": "country-conditions-reviewed",
+      "sources": 3,
+      "gaps": [
+        "Country-specific breed restrictions and puppy exceptions still need a separate national-authority check. This review confirms the shared EU entry framework, not an exemption from local law."
+      ],
+      "previousScope": "eu-framework"
+    },
+    {
+      "id": "luxembourg",
+      "name": "Luxembourg",
+      "status": "country-conditions-reviewed",
+      "sources": 3,
+      "gaps": [
+        "Country-specific breed restrictions and puppy exceptions still need a separate national-authority check. This review confirms the shared EU entry framework, not an exemption from local law."
+      ],
+      "previousScope": "eu-framework"
+    },
+    {
+      "id": "macao",
+      "name": "Macao",
+      "status": "origin-evidence-only",
+      "sources": 2,
+      "gaps": [
+        "We have verified evidence for u.s. departures, not a complete worldwide entry protocol. The deadlines, document forms and exemptions in that section must not be used for another departure country.",
+        "For another origin, obtain the accepted certificate, permit conditions and veterinary timetable from the destination authority and your departure country’s official veterinary service."
+      ],
+      "previousScope": "us-origin"
+    },
+    {
+      "id": "madagascar",
+      "name": "Madagascar",
+      "status": "awaiting-international-editorial-review",
+      "sources": 2,
+      "gaps": [
+        "This summary covers the conditions stated in the linked sources. An unmentioned requirement is not evidence of an exemption. Confirm any missing permit, quarantine, puppy, breed or entry-point condition before booking."
+      ],
+      "previousScope": "global-overview"
+    },
+    {
+      "id": "malawi",
+      "name": "Malawi",
+      "status": "origin-evidence-only",
+      "sources": 3,
+      "gaps": [
+        "We have verified evidence for great britain departures, not a complete worldwide entry protocol. The deadlines, document forms and exemptions in that section must not be used for another departure country.",
+        "For another origin, obtain the accepted certificate, permit conditions and veterinary timetable from the destination authority and your departure country’s official veterinary service."
+      ],
+      "previousScope": "gb-origin"
+    },
+    {
+      "id": "malaysia",
+      "name": "Malaysia",
+      "status": "origin-evidence-only",
+      "sources": 4,
+      "gaps": [
+        "We have verified evidence for u.s. departures, not a complete worldwide entry protocol. The deadlines, document forms and exemptions in that section must not be used for another departure country.",
+        "For another origin, obtain the accepted certificate, permit conditions and veterinary timetable from the destination authority and your departure country’s official veterinary service."
+      ],
+      "previousScope": "us-origin"
+    },
+    {
+      "id": "maldives",
+      "name": "Maldives",
+      "status": "awaiting-international-editorial-review",
+      "sources": 2,
+      "gaps": [
+        "This summary covers the conditions stated in the linked sources. An unmentioned requirement is not evidence of an exemption. Confirm any missing permit, quarantine, puppy, breed or entry-point condition before booking."
+      ],
+      "previousScope": "global-overview"
+    },
+    {
+      "id": "malta",
+      "name": "Malta",
+      "status": "country-conditions-reviewed",
+      "sources": 3,
+      "gaps": [
+        "Country-specific breed restrictions and puppy exceptions still need a separate national-authority check. This review confirms the shared EU entry framework, not an exemption from local law."
+      ],
+      "previousScope": "eu-framework"
+    },
+    {
+      "id": "marshall-islands",
+      "name": "Marshall Islands",
+      "status": "awaiting-international-editorial-review",
+      "sources": 1,
+      "gaps": [
+        "This summary covers the conditions stated in the linked sources. An unmentioned requirement is not evidence of an exemption. Confirm any missing permit, quarantine, puppy, breed or entry-point condition before booking."
+      ],
+      "previousScope": "global-overview"
+    },
+    {
+      "id": "martinique",
+      "name": "Martinique",
+      "status": "awaiting-international-editorial-review",
+      "sources": 4,
+      "gaps": [
+        "This summary covers the conditions stated in the linked sources. An unmentioned requirement is not evidence of an exemption. Confirm any missing permit, quarantine, puppy, breed or entry-point condition before booking."
+      ],
+      "previousScope": "eu-framework"
+    },
+    {
+      "id": "mauritania",
+      "name": "Mauritania",
+      "status": "awaiting-international-editorial-review",
+      "sources": 2,
+      "gaps": [
+        "This summary covers the conditions stated in the linked sources. An unmentioned requirement is not evidence of an exemption. Confirm any missing permit, quarantine, puppy, breed or entry-point condition before booking."
+      ],
+      "previousScope": "global-overview"
+    },
+    {
+      "id": "mauritius",
+      "name": "Mauritius",
+      "status": "origin-evidence-only",
+      "sources": 3,
+      "gaps": [
+        "We have verified evidence for u.s. departures, not a complete worldwide entry protocol. The deadlines, document forms and exemptions in that section must not be used for another departure country.",
+        "For another origin, obtain the accepted certificate, permit conditions and veterinary timetable from the destination authority and your departure country’s official veterinary service."
+      ],
+      "previousScope": "us-origin"
+    },
+    {
+      "id": "mexico",
+      "name": "Mexico",
+      "status": "origin-evidence-only",
+      "sources": 2,
+      "gaps": [
+        "We have verified evidence for u.s. departures, not a complete worldwide entry protocol. The deadlines, document forms and exemptions in that section must not be used for another departure country.",
+        "For another origin, obtain the accepted certificate, permit conditions and veterinary timetable from the destination authority and your departure country’s official veterinary service."
+      ],
+      "previousScope": "us-origin"
+    },
+    {
+      "id": "moldova",
+      "name": "Moldova",
+      "status": "origin-evidence-only",
+      "sources": 2,
+      "gaps": [
+        "We have verified evidence for u.s. departures, not a complete worldwide entry protocol. The deadlines, document forms and exemptions in that section must not be used for another departure country.",
+        "For another origin, obtain the accepted certificate, permit conditions and veterinary timetable from the destination authority and your departure country’s official veterinary service."
+      ],
+      "previousScope": "us-origin"
+    },
+    {
+      "id": "monaco",
+      "name": "Monaco",
+      "status": "awaiting-international-editorial-review",
+      "sources": 3,
+      "gaps": [
+        "This summary covers the conditions stated in the linked sources. An unmentioned requirement is not evidence of an exemption. Confirm any missing permit, quarantine, puppy, breed or entry-point condition before booking."
+      ],
+      "previousScope": "global-overview"
+    },
+    {
+      "id": "mongolia",
+      "name": "Mongolia",
+      "status": "origin-evidence-only",
+      "sources": 2,
+      "gaps": [
+        "We have verified evidence for u.s. departures, not a complete worldwide entry protocol. The deadlines, document forms and exemptions in that section must not be used for another departure country.",
+        "For another origin, obtain the accepted certificate, permit conditions and veterinary timetable from the destination authority and your departure country’s official veterinary service."
+      ],
+      "previousScope": "us-origin"
+    },
+    {
+      "id": "montenegro",
+      "name": "Montenegro",
+      "status": "origin-evidence-only",
+      "sources": 2,
+      "gaps": [
+        "We have verified evidence for u.s. departures, not a complete worldwide entry protocol. The deadlines, document forms and exemptions in that section must not be used for another departure country.",
+        "For another origin, obtain the accepted certificate, permit conditions and veterinary timetable from the destination authority and your departure country’s official veterinary service."
+      ],
+      "previousScope": "us-origin"
+    },
+    {
+      "id": "montserrat",
+      "name": "Montserrat",
+      "status": "awaiting-international-editorial-review",
+      "sources": 1,
+      "gaps": [
+        "This summary covers the conditions stated in the linked sources. An unmentioned requirement is not evidence of an exemption. Confirm any missing permit, quarantine, puppy, breed or entry-point condition before booking."
+      ],
+      "previousScope": "global-overview"
+    },
+    {
+      "id": "morocco",
+      "name": "Morocco",
+      "status": "origin-evidence-only",
+      "sources": 2,
+      "gaps": [
+        "We have verified evidence for u.s. departures, not a complete worldwide entry protocol. The deadlines, document forms and exemptions in that section must not be used for another departure country.",
+        "For another origin, obtain the accepted certificate, permit conditions and veterinary timetable from the destination authority and your departure country’s official veterinary service."
+      ],
+      "previousScope": "us-origin"
+    },
+    {
+      "id": "mozambique",
+      "name": "Mozambique",
+      "status": "origin-evidence-only",
+      "sources": 2,
+      "gaps": [
+        "We have verified evidence for u.s. departures, not a complete worldwide entry protocol. The deadlines, document forms and exemptions in that section must not be used for another departure country.",
+        "For another origin, obtain the accepted certificate, permit conditions and veterinary timetable from the destination authority and your departure country’s official veterinary service."
+      ],
+      "previousScope": "us-origin"
+    },
+    {
+      "id": "myanmar",
+      "name": "Myanmar",
+      "status": "awaiting-international-editorial-review",
+      "sources": 3,
+      "gaps": [
+        "This summary covers the conditions stated in the linked sources. An unmentioned requirement is not evidence of an exemption. Confirm any missing permit, quarantine, puppy, breed or entry-point condition before booking."
+      ],
+      "previousScope": "global-overview"
+    },
+    {
+      "id": "namibia",
+      "name": "Namibia",
+      "status": "origin-evidence-only",
+      "sources": 2,
+      "gaps": [
+        "We have verified evidence for u.s. departures, not a complete worldwide entry protocol. The deadlines, document forms and exemptions in that section must not be used for another departure country.",
+        "For another origin, obtain the accepted certificate, permit conditions and veterinary timetable from the destination authority and your departure country’s official veterinary service."
+      ],
+      "previousScope": "us-origin"
+    },
+    {
+      "id": "nepal",
+      "name": "Nepal",
+      "status": "awaiting-international-editorial-review",
+      "sources": 2,
+      "gaps": [
+        "This summary covers the conditions stated in the linked sources. An unmentioned requirement is not evidence of an exemption. Confirm any missing permit, quarantine, puppy, breed or entry-point condition before booking."
+      ],
+      "previousScope": "global-overview"
+    },
+    {
+      "id": "netherlands",
+      "name": "Netherlands",
+      "status": "country-conditions-reviewed",
+      "sources": 3,
+      "gaps": [
+        "Country-specific breed restrictions and puppy exceptions still need a separate national-authority check. This review confirms the shared EU entry framework, not an exemption from local law."
+      ],
+      "previousScope": "eu-framework"
+    },
+    {
+      "id": "new-caledonia",
+      "name": "New Caledonia",
+      "status": "awaiting-international-editorial-review",
+      "sources": 3,
+      "gaps": [
+        "This summary covers the conditions stated in the linked sources. An unmentioned requirement is not evidence of an exemption. Confirm any missing permit, quarantine, puppy, breed or entry-point condition before booking."
+      ],
+      "previousScope": "global-overview"
+    },
+    {
+      "id": "new-zealand",
+      "name": "New Zealand",
+      "status": "origin-evidence-only",
+      "sources": 2,
+      "gaps": [
+        "We have verified evidence for u.s. departures, not a complete worldwide entry protocol. The deadlines, document forms and exemptions in that section must not be used for another departure country.",
+        "For another origin, obtain the accepted certificate, permit conditions and veterinary timetable from the destination authority and your departure country’s official veterinary service."
+      ],
+      "previousScope": "us-origin"
+    },
+    {
+      "id": "nicaragua",
+      "name": "Nicaragua",
+      "status": "country-conditions-reviewed",
+      "sources": 1,
+      "gaps": [
+        "The protocol reviewed does not establish a microchip exemption, rabies-titer exemption or complete advance-permit and quarantine procedure. Confirm these before booking."
+      ],
+      "previousScope": "us-origin"
+    },
+    {
+      "id": "niger",
+      "name": "Niger",
+      "status": "awaiting-international-editorial-review",
+      "sources": 1,
+      "gaps": [
+        "This summary covers the conditions stated in the linked sources. An unmentioned requirement is not evidence of an exemption. Confirm any missing permit, quarantine, puppy, breed or entry-point condition before booking."
+      ],
+      "previousScope": "global-overview"
+    },
+    {
+      "id": "nigeria",
+      "name": "Nigeria",
+      "status": "origin-evidence-only",
+      "sources": 2,
+      "gaps": [
+        "We have verified evidence for u.s. departures, not a complete worldwide entry protocol. The deadlines, document forms and exemptions in that section must not be used for another departure country.",
+        "For another origin, obtain the accepted certificate, permit conditions and veterinary timetable from the destination authority and your departure country’s official veterinary service."
+      ],
+      "previousScope": "us-origin"
+    },
+    {
+      "id": "north-macedonia",
+      "name": "North Macedonia",
+      "status": "origin-evidence-only",
+      "sources": 5,
+      "gaps": [
+        "We have verified evidence for u.s. departures, not a complete worldwide entry protocol. The deadlines, document forms and exemptions in that section must not be used for another departure country.",
+        "For another origin, obtain the accepted certificate, permit conditions and veterinary timetable from the destination authority and your departure country’s official veterinary service."
+      ],
+      "previousScope": "us-origin"
+    },
+    {
+      "id": "northern-cyprus",
+      "name": "Northern Cyprus",
+      "status": "origin-evidence-only",
+      "sources": 3,
+      "gaps": [
+        "We have verified evidence for great britain departures, not a complete worldwide entry protocol. The deadlines, document forms and exemptions in that section must not be used for another departure country.",
+        "For another origin, obtain the accepted certificate, permit conditions and veterinary timetable from the destination authority and your departure country’s official veterinary service."
+      ],
+      "previousScope": "gb-origin"
+    },
+    {
+      "id": "northern-ireland",
+      "name": "Northern Ireland",
+      "status": "origin-evidence-only",
+      "sources": 3,
+      "gaps": [
+        "We have verified evidence for u.s. departures, not a complete worldwide entry protocol. The deadlines, document forms and exemptions in that section must not be used for another departure country.",
+        "For another origin, obtain the accepted certificate, permit conditions and veterinary timetable from the destination authority and your departure country’s official veterinary service."
+      ],
+      "previousScope": "us-origin"
+    },
+    {
+      "id": "norway",
+      "name": "Norway",
+      "status": "origin-evidence-only",
+      "sources": 3,
+      "gaps": [
+        "We have verified evidence for u.s. departures, not a complete worldwide entry protocol. The deadlines, document forms and exemptions in that section must not be used for another departure country.",
+        "For another origin, obtain the accepted certificate, permit conditions and veterinary timetable from the destination authority and your departure country’s official veterinary service."
+      ],
+      "previousScope": "us-origin"
+    },
+    {
+      "id": "oman",
+      "name": "Oman",
+      "status": "awaiting-international-editorial-review",
+      "sources": 2,
+      "gaps": [
+        "This summary covers the conditions stated in the linked sources. An unmentioned requirement is not evidence of an exemption. Confirm any missing permit, quarantine, puppy, breed or entry-point condition before booking."
+      ],
+      "previousScope": "global-overview"
+    },
+    {
+      "id": "pakistan",
+      "name": "Pakistan",
+      "status": "origin-evidence-only",
+      "sources": 2,
+      "gaps": [
+        "We have verified evidence for u.s. departures, not a complete worldwide entry protocol. The deadlines, document forms and exemptions in that section must not be used for another departure country.",
+        "For another origin, obtain the accepted certificate, permit conditions and veterinary timetable from the destination authority and your departure country’s official veterinary service."
+      ],
+      "previousScope": "us-origin"
+    },
+    {
+      "id": "palau",
+      "name": "Palau",
+      "status": "awaiting-international-editorial-review",
+      "sources": 2,
+      "gaps": [
+        "This summary covers the conditions stated in the linked sources. An unmentioned requirement is not evidence of an exemption. Confirm any missing permit, quarantine, puppy, breed or entry-point condition before booking."
+      ],
+      "previousScope": "global-overview"
+    },
+    {
+      "id": "panama",
+      "name": "Panama",
+      "status": "country-conditions-reviewed",
+      "sources": 2,
+      "gaps": [
+        "The notice does not establish a worldwide microchip or rabies-titer rule. Confirm any additional conditions and the applicable quarantine arrangement before travel."
+      ],
+      "previousScope": "us-origin"
+    },
+    {
+      "id": "paraguay",
+      "name": "Paraguay",
+      "status": "awaiting-international-editorial-review",
+      "sources": 2,
+      "gaps": [
+        "This summary covers the conditions stated in the linked sources. An unmentioned requirement is not evidence of an exemption. Confirm any missing permit, quarantine, puppy, breed or entry-point condition before booking."
+      ],
+      "previousScope": "global-overview"
+    },
+    {
+      "id": "peru",
+      "name": "Peru",
+      "status": "country-conditions-reviewed",
+      "sources": 3,
+      "gaps": [
+        "Confirm the full vaccine list, parasite-treatment interval and final certificate validity for the actual departure country. The general Peruvian traveler notice does not supply every deadline."
+      ],
+      "previousScope": "us-origin"
+    },
+    {
+      "id": "philippines",
+      "name": "Philippines",
+      "status": "origin-evidence-only",
+      "sources": 5,
+      "gaps": [
+        "We have verified evidence for u.s. departures, not a complete worldwide entry protocol. The deadlines, document forms and exemptions in that section must not be used for another departure country.",
+        "For another origin, obtain the accepted certificate, permit conditions and veterinary timetable from the destination authority and your departure country’s official veterinary service."
+      ],
+      "previousScope": "us-origin"
+    },
+    {
+      "id": "poland",
+      "name": "Poland",
+      "status": "country-conditions-reviewed",
+      "sources": 3,
+      "gaps": [
+        "Country-specific breed restrictions and puppy exceptions still need a separate national-authority check. This review confirms the shared EU entry framework, not an exemption from local law."
+      ],
+      "previousScope": "eu-framework"
+    },
+    {
+      "id": "portugal",
+      "name": "Portugal",
+      "status": "country-conditions-reviewed",
+      "sources": 3,
+      "gaps": [
+        "Country-specific breed restrictions and puppy exceptions still need a separate national-authority check. This review confirms the shared EU entry framework, not an exemption from local law."
+      ],
+      "previousScope": "eu-framework"
+    },
+    {
+      "id": "puerto-rico",
+      "name": "Puerto Rico",
+      "status": "origin-evidence-only",
+      "sources": 4,
+      "gaps": [
+        "We have verified evidence for u.s. departures, not a complete worldwide entry protocol. The deadlines, document forms and exemptions in that section must not be used for another departure country.",
+        "For another origin, obtain the accepted certificate, permit conditions and veterinary timetable from the destination authority and your departure country’s official veterinary service."
+      ],
+      "previousScope": "us-origin"
+    },
+    {
+      "id": "qatar",
+      "name": "Qatar",
+      "status": "awaiting-international-editorial-review",
+      "sources": 5,
+      "gaps": [
+        "This summary covers the conditions stated in the linked sources. An unmentioned requirement is not evidence of an exemption. Confirm any missing permit, quarantine, puppy, breed or entry-point condition before booking."
+      ],
+      "previousScope": "global-overview"
+    },
+    {
+      "id": "republic-of-the-congo",
+      "name": "Republic of the Congo",
+      "status": "origin-evidence-only",
+      "sources": 2,
+      "gaps": [
+        "We have verified evidence for u.s. departures, not a complete worldwide entry protocol. The deadlines, document forms and exemptions in that section must not be used for another departure country.",
+        "For another origin, obtain the accepted certificate, permit conditions and veterinary timetable from the destination authority and your departure country’s official veterinary service."
+      ],
+      "previousScope": "us-origin"
+    },
+    {
+      "id": "romania",
+      "name": "Romania",
+      "status": "country-conditions-reviewed",
+      "sources": 3,
+      "gaps": [
+        "Country-specific breed restrictions and puppy exceptions still need a separate national-authority check. This review confirms the shared EU entry framework, not an exemption from local law."
+      ],
+      "previousScope": "eu-framework"
+    },
+    {
+      "id": "russia",
+      "name": "Russia",
+      "status": "origin-evidence-only",
+      "sources": 3,
+      "gaps": [
+        "We have verified evidence for u.s. departures, not a complete worldwide entry protocol. The deadlines, document forms and exemptions in that section must not be used for another departure country.",
+        "For another origin, obtain the accepted certificate, permit conditions and veterinary timetable from the destination authority and your departure country’s official veterinary service."
+      ],
+      "previousScope": "us-origin"
+    },
+    {
+      "id": "rwanda",
+      "name": "Rwanda",
+      "status": "awaiting-international-editorial-review",
+      "sources": 2,
+      "gaps": [
+        "This summary covers the conditions stated in the linked sources. An unmentioned requirement is not evidence of an exemption. Confirm any missing permit, quarantine, puppy, breed or entry-point condition before booking."
+      ],
+      "previousScope": "global-overview"
+    },
+    {
+      "id": "saba",
+      "name": "Saba",
+      "status": "awaiting-international-editorial-review",
+      "sources": 4,
+      "gaps": [
+        "This summary covers the conditions stated in the linked sources. An unmentioned requirement is not evidence of an exemption. Confirm any missing permit, quarantine, puppy, breed or entry-point condition before booking."
+      ],
+      "previousScope": "global-overview"
+    },
+    {
+      "id": "sabah",
+      "name": "Sabah",
+      "status": "awaiting-international-editorial-review",
+      "sources": 3,
+      "gaps": [
+        "This summary covers the conditions stated in the linked sources. An unmentioned requirement is not evidence of an exemption. Confirm any missing permit, quarantine, puppy, breed or entry-point condition before booking."
+      ],
+      "previousScope": "global-overview"
+    },
+    {
+      "id": "saint-barthelemy",
+      "name": "Saint Barthélemy",
+      "status": "awaiting-international-editorial-review",
+      "sources": 2,
+      "gaps": [
+        "This summary covers the conditions stated in the linked sources. An unmentioned requirement is not evidence of an exemption. Confirm any missing permit, quarantine, puppy, breed or entry-point condition before booking."
+      ],
+      "previousScope": "global-overview"
+    },
+    {
+      "id": "saint-kitts-and-nevis",
+      "name": "Saint Kitts and Nevis",
+      "status": "origin-evidence-only",
+      "sources": 2,
+      "gaps": [
+        "We have verified evidence for u.s. departures, not a complete worldwide entry protocol. The deadlines, document forms and exemptions in that section must not be used for another departure country.",
+        "For another origin, obtain the accepted certificate, permit conditions and veterinary timetable from the destination authority and your departure country’s official veterinary service."
+      ],
+      "previousScope": "us-origin"
+    },
+    {
+      "id": "saint-lucia",
+      "name": "Saint Lucia",
+      "status": "origin-evidence-only",
+      "sources": 3,
+      "gaps": [
+        "We have verified evidence for u.s. departures, not a complete worldwide entry protocol. The deadlines, document forms and exemptions in that section must not be used for another departure country.",
+        "For another origin, obtain the accepted certificate, permit conditions and veterinary timetable from the destination authority and your departure country’s official veterinary service."
+      ],
+      "previousScope": "us-origin"
+    },
+    {
+      "id": "saint-martin",
+      "name": "Saint Martin",
+      "status": "awaiting-international-editorial-review",
+      "sources": 2,
+      "gaps": [
+        "This summary covers the conditions stated in the linked sources. An unmentioned requirement is not evidence of an exemption. Confirm any missing permit, quarantine, puppy, breed or entry-point condition before booking."
+      ],
+      "previousScope": "global-overview"
+    },
+    {
+      "id": "saint-vincent-and-the-grenadines",
+      "name": "Saint Vincent and the Grenadines",
+      "status": "origin-evidence-only",
+      "sources": 2,
+      "gaps": [
+        "We have verified evidence for u.s. departures, not a complete worldwide entry protocol. The deadlines, document forms and exemptions in that section must not be used for another departure country.",
+        "For another origin, obtain the accepted certificate, permit conditions and veterinary timetable from the destination authority and your departure country’s official veterinary service."
+      ],
+      "previousScope": "us-origin"
+    },
+    {
+      "id": "saipan-northern-mariana-islands",
+      "name": "Saipan / Northern Mariana Islands",
+      "status": "awaiting-international-editorial-review",
+      "sources": 4,
+      "gaps": [
+        "This summary covers the conditions stated in the linked sources. An unmentioned requirement is not evidence of an exemption. Confirm any missing permit, quarantine, puppy, breed or entry-point condition before booking."
+      ],
+      "previousScope": "global-overview"
+    },
+    {
+      "id": "samoa",
+      "name": "Samoa",
+      "status": "awaiting-international-editorial-review",
+      "sources": 3,
+      "gaps": [
+        "This summary covers the conditions stated in the linked sources. An unmentioned requirement is not evidence of an exemption. Confirm any missing permit, quarantine, puppy, breed or entry-point condition before booking."
+      ],
+      "previousScope": "global-overview"
+    },
+    {
+      "id": "saudi-arabia",
+      "name": "Saudi Arabia",
+      "status": "awaiting-international-editorial-review",
+      "sources": 2,
+      "gaps": [
+        "This summary covers the conditions stated in the linked sources. An unmentioned requirement is not evidence of an exemption. Confirm any missing permit, quarantine, puppy, breed or entry-point condition before booking."
+      ],
+      "previousScope": "global-overview"
+    },
+    {
+      "id": "scotland",
+      "name": "Scotland",
+      "status": "awaiting-international-editorial-review",
+      "sources": 4,
+      "gaps": [
+        "This summary covers the conditions stated in the linked sources. An unmentioned requirement is not evidence of an exemption. Confirm any missing permit, quarantine, puppy, breed or entry-point condition before booking."
+      ],
+      "previousScope": "global-overview"
+    },
+    {
+      "id": "senegal",
+      "name": "Senegal",
+      "status": "origin-evidence-only",
+      "sources": 1,
+      "gaps": [
+        "We have verified evidence for u.s. departures, not a complete worldwide entry protocol. The deadlines, document forms and exemptions in that section must not be used for another departure country.",
+        "For another origin, obtain the accepted certificate, permit conditions and veterinary timetable from the destination authority and your departure country’s official veterinary service."
+      ],
+      "previousScope": "us-origin"
+    },
+    {
+      "id": "serbia",
+      "name": "Serbia",
+      "status": "origin-evidence-only",
+      "sources": 1,
+      "gaps": [
+        "We have verified evidence for u.s. departures, not a complete worldwide entry protocol. The deadlines, document forms and exemptions in that section must not be used for another departure country.",
+        "For another origin, obtain the accepted certificate, permit conditions and veterinary timetable from the destination authority and your departure country’s official veterinary service."
+      ],
+      "previousScope": "us-origin"
+    },
+    {
+      "id": "seychelles",
+      "name": "Seychelles",
+      "status": "awaiting-international-editorial-review",
+      "sources": 4,
+      "gaps": [
+        "This summary covers the conditions stated in the linked sources. An unmentioned requirement is not evidence of an exemption. Confirm any missing permit, quarantine, puppy, breed or entry-point condition before booking."
+      ],
+      "previousScope": "global-overview"
+    },
+    {
+      "id": "sierra-leone",
+      "name": "Sierra Leone",
+      "status": "origin-evidence-only",
+      "sources": 2,
+      "gaps": [
+        "We have verified evidence for great britain departures, not a complete worldwide entry protocol. The deadlines, document forms and exemptions in that section must not be used for another departure country.",
+        "For another origin, obtain the accepted certificate, permit conditions and veterinary timetable from the destination authority and your departure country’s official veterinary service."
+      ],
+      "previousScope": "gb-origin"
+    },
+    {
+      "id": "singapore",
+      "name": "Singapore",
+      "status": "awaiting-international-editorial-review",
+      "sources": 2,
+      "gaps": [
+        "This summary covers the conditions stated in the linked sources. An unmentioned requirement is not evidence of an exemption. Confirm any missing permit, quarantine, puppy, breed or entry-point condition before booking."
+      ],
+      "previousScope": "global-overview"
+    },
+    {
+      "id": "sint-eustatius",
+      "name": "Sint Eustatius",
+      "status": "awaiting-international-editorial-review",
+      "sources": 3,
+      "gaps": [
+        "This summary covers the conditions stated in the linked sources. An unmentioned requirement is not evidence of an exemption. Confirm any missing permit, quarantine, puppy, breed or entry-point condition before booking."
+      ],
+      "previousScope": "global-overview"
+    },
+    {
+      "id": "sint-maarten",
+      "name": "Sint Maarten",
+      "status": "origin-evidence-only",
+      "sources": 3,
+      "gaps": [
+        "We have verified evidence for u.s. departures, not a complete worldwide entry protocol. The deadlines, document forms and exemptions in that section must not be used for another departure country.",
+        "For another origin, obtain the accepted certificate, permit conditions and veterinary timetable from the destination authority and your departure country’s official veterinary service."
+      ],
+      "previousScope": "us-origin"
+    },
+    {
+      "id": "slovakia",
+      "name": "Slovakia",
+      "status": "country-conditions-reviewed",
+      "sources": 3,
+      "gaps": [
+        "Country-specific breed restrictions and puppy exceptions still need a separate national-authority check. This review confirms the shared EU entry framework, not an exemption from local law."
+      ],
+      "previousScope": "eu-framework"
+    },
+    {
+      "id": "slovenia",
+      "name": "Slovenia",
+      "status": "country-conditions-reviewed",
+      "sources": 3,
+      "gaps": [
+        "Country-specific breed restrictions and puppy exceptions still need a separate national-authority check. This review confirms the shared EU entry framework, not an exemption from local law."
+      ],
+      "previousScope": "eu-framework"
+    },
+    {
+      "id": "solomon-islands",
+      "name": "Solomon Islands",
+      "status": "awaiting-international-editorial-review",
+      "sources": 2,
+      "gaps": [
+        "This summary covers the conditions stated in the linked sources. An unmentioned requirement is not evidence of an exemption. Confirm any missing permit, quarantine, puppy, breed or entry-point condition before booking."
+      ],
+      "previousScope": "global-overview"
+    },
+    {
+      "id": "south-africa",
+      "name": "South Africa",
+      "status": "origin-evidence-only",
+      "sources": 3,
+      "gaps": [
+        "We have verified evidence for u.s. departures, not a complete worldwide entry protocol. The deadlines, document forms and exemptions in that section must not be used for another departure country.",
+        "For another origin, obtain the accepted certificate, permit conditions and veterinary timetable from the destination authority and your departure country’s official veterinary service."
+      ],
+      "previousScope": "us-origin"
+    },
+    {
+      "id": "south-korea",
+      "name": "South Korea",
+      "status": "origin-evidence-only",
+      "sources": 2,
+      "gaps": [
+        "We have verified evidence for u.s. departures, not a complete worldwide entry protocol. The deadlines, document forms and exemptions in that section must not be used for another departure country.",
+        "For another origin, obtain the accepted certificate, permit conditions and veterinary timetable from the destination authority and your departure country’s official veterinary service."
+      ],
+      "previousScope": "us-origin"
+    },
+    {
+      "id": "south-sudan",
+      "name": "South Sudan",
+      "status": "awaiting-international-editorial-review",
+      "sources": 2,
+      "gaps": [
+        "This summary covers the conditions stated in the linked sources. An unmentioned requirement is not evidence of an exemption. Confirm any missing permit, quarantine, puppy, breed or entry-point condition before booking."
+      ],
+      "previousScope": "global-overview"
+    },
+    {
+      "id": "spain",
+      "name": "Spain",
+      "status": "country-conditions-reviewed",
+      "sources": 3,
+      "gaps": [
+        "Country-specific breed restrictions and puppy exceptions still need a separate national-authority check. This review confirms the shared EU entry framework, not an exemption from local law."
+      ],
+      "previousScope": "eu-framework"
+    },
+    {
+      "id": "sri-lanka",
+      "name": "Sri Lanka",
+      "status": "awaiting-international-editorial-review",
+      "sources": 3,
+      "gaps": [
+        "This summary covers the conditions stated in the linked sources. An unmentioned requirement is not evidence of an exemption. Confirm any missing permit, quarantine, puppy, breed or entry-point condition before booking."
+      ],
+      "previousScope": "global-overview"
+    },
+    {
+      "id": "sudan",
+      "name": "Sudan",
+      "status": "awaiting-international-editorial-review",
+      "sources": 1,
+      "gaps": [
+        "This summary covers the conditions stated in the linked sources. An unmentioned requirement is not evidence of an exemption. Confirm any missing permit, quarantine, puppy, breed or entry-point condition before booking."
+      ],
+      "previousScope": "global-overview"
+    },
+    {
+      "id": "suriname",
+      "name": "Suriname",
+      "status": "awaiting-international-editorial-review",
+      "sources": 2,
+      "gaps": [
+        "This summary covers the conditions stated in the linked sources. An unmentioned requirement is not evidence of an exemption. Confirm any missing permit, quarantine, puppy, breed or entry-point condition before booking."
+      ],
+      "previousScope": "global-overview"
+    },
+    {
+      "id": "sweden",
+      "name": "Sweden",
+      "status": "country-conditions-reviewed",
+      "sources": 3,
+      "gaps": [
+        "Country-specific breed restrictions and puppy exceptions still need a separate national-authority check. This review confirms the shared EU entry framework, not an exemption from local law."
+      ],
+      "previousScope": "eu-framework"
+    },
+    {
+      "id": "switzerland",
+      "name": "Switzerland",
+      "status": "awaiting-international-editorial-review",
+      "sources": 2,
+      "gaps": [
+        "This summary covers the conditions stated in the linked sources. An unmentioned requirement is not evidence of an exemption. Confirm any missing permit, quarantine, puppy, breed or entry-point condition before booking."
+      ],
+      "previousScope": "global-overview"
+    },
+    {
+      "id": "syria",
+      "name": "Syria",
+      "status": "origin-evidence-only",
+      "sources": 2,
+      "gaps": [
+        "We have verified evidence for great britain departures, not a complete worldwide entry protocol. The deadlines, document forms and exemptions in that section must not be used for another departure country.",
+        "For another origin, obtain the accepted certificate, permit conditions and veterinary timetable from the destination authority and your departure country’s official veterinary service."
+      ],
+      "previousScope": "gb-origin"
+    },
+    {
+      "id": "taiwan",
+      "name": "Taiwan",
+      "status": "awaiting-international-editorial-review",
+      "sources": 4,
+      "gaps": [
+        "This summary covers the conditions stated in the linked sources. An unmentioned requirement is not evidence of an exemption. Confirm any missing permit, quarantine, puppy, breed or entry-point condition before booking."
+      ],
+      "previousScope": "global-overview"
+    },
+    {
+      "id": "tajikistan",
+      "name": "Tajikistan",
+      "status": "awaiting-international-editorial-review",
+      "sources": 1,
+      "gaps": [
+        "This summary covers the conditions stated in the linked sources. An unmentioned requirement is not evidence of an exemption. Confirm any missing permit, quarantine, puppy, breed or entry-point condition before booking."
+      ],
+      "previousScope": "global-overview"
+    },
+    {
+      "id": "tanzania",
+      "name": "Tanzania",
+      "status": "origin-evidence-only",
+      "sources": 2,
+      "gaps": [
+        "We have verified evidence for u.s. departures, not a complete worldwide entry protocol. The deadlines, document forms and exemptions in that section must not be used for another departure country.",
+        "For another origin, obtain the accepted certificate, permit conditions and veterinary timetable from the destination authority and your departure country’s official veterinary service."
+      ],
+      "previousScope": "us-origin"
+    },
+    {
+      "id": "thailand",
+      "name": "Thailand",
+      "status": "country-conditions-reviewed",
+      "sources": 3,
+      "gaps": [
+        "The arrival permit conditions must settle the complete vaccination list, microchip requirement, certificate deadline and any quarantine condition for your dog."
+      ],
+      "previousScope": "us-origin"
+    },
+    {
+      "id": "timor-leste",
+      "name": "Timor Leste",
+      "status": "awaiting-international-editorial-review",
+      "sources": 1,
+      "gaps": [
+        "This summary covers the conditions stated in the linked sources. An unmentioned requirement is not evidence of an exemption. Confirm any missing permit, quarantine, puppy, breed or entry-point condition before booking."
+      ],
+      "previousScope": "global-overview"
+    },
+    {
+      "id": "togo",
+      "name": "Togo",
+      "status": "origin-evidence-only",
+      "sources": 2,
+      "gaps": [
+        "We have verified evidence for u.s. departures, not a complete worldwide entry protocol. The deadlines, document forms and exemptions in that section must not be used for another departure country.",
+        "For another origin, obtain the accepted certificate, permit conditions and veterinary timetable from the destination authority and your departure country’s official veterinary service."
+      ],
+      "previousScope": "us-origin"
+    },
+    {
+      "id": "tonga",
+      "name": "Tonga",
+      "status": "awaiting-international-editorial-review",
+      "sources": 2,
+      "gaps": [
+        "This summary covers the conditions stated in the linked sources. An unmentioned requirement is not evidence of an exemption. Confirm any missing permit, quarantine, puppy, breed or entry-point condition before booking."
+      ],
+      "previousScope": "global-overview"
+    },
+    {
+      "id": "trinidad-and-tobago",
+      "name": "Trinidad and Tobago",
+      "status": "origin-evidence-only",
+      "sources": 3,
+      "gaps": [
+        "We have verified evidence for u.s. departures, not a complete worldwide entry protocol. The deadlines, document forms and exemptions in that section must not be used for another departure country.",
+        "For another origin, obtain the accepted certificate, permit conditions and veterinary timetable from the destination authority and your departure country’s official veterinary service."
+      ],
+      "previousScope": "us-origin"
+    },
+    {
+      "id": "tunisia",
+      "name": "Tunisia",
+      "status": "awaiting-international-editorial-review",
+      "sources": 2,
+      "gaps": [
+        "This summary covers the conditions stated in the linked sources. An unmentioned requirement is not evidence of an exemption. Confirm any missing permit, quarantine, puppy, breed or entry-point condition before booking."
+      ],
+      "previousScope": "global-overview"
+    },
+    {
+      "id": "turkmenistan",
+      "name": "Turkmenistan",
+      "status": "awaiting-international-editorial-review",
+      "sources": 2,
+      "gaps": [
+        "This summary covers the conditions stated in the linked sources. An unmentioned requirement is not evidence of an exemption. Confirm any missing permit, quarantine, puppy, breed or entry-point condition before booking."
+      ],
+      "previousScope": "global-overview"
+    },
+    {
+      "id": "turks-and-caicos",
+      "name": "Turks and Caicos",
+      "status": "origin-evidence-only",
+      "sources": 3,
+      "gaps": [
+        "We have verified evidence for u.s. departures, not a complete worldwide entry protocol. The deadlines, document forms and exemptions in that section must not be used for another departure country.",
+        "For another origin, obtain the accepted certificate, permit conditions and veterinary timetable from the destination authority and your departure country’s official veterinary service."
+      ],
+      "previousScope": "us-origin"
+    },
+    {
+      "id": "turkiye",
+      "name": "Türkiye",
+      "status": "origin-evidence-only",
+      "sources": 3,
+      "gaps": [
+        "We have verified evidence for u.s. departures, not a complete worldwide entry protocol. The deadlines, document forms and exemptions in that section must not be used for another departure country.",
+        "For another origin, obtain the accepted certificate, permit conditions and veterinary timetable from the destination authority and your departure country’s official veterinary service."
+      ],
+      "previousScope": "us-origin"
+    },
+    {
+      "id": "u-s-virgin-islands",
+      "name": "U.S. Virgin Islands",
+      "status": "origin-evidence-only",
+      "sources": 4,
+      "gaps": [
+        "We have verified evidence for u.s. departures, not a complete worldwide entry protocol. The deadlines, document forms and exemptions in that section must not be used for another departure country.",
+        "For another origin, obtain the accepted certificate, permit conditions and veterinary timetable from the destination authority and your departure country’s official veterinary service."
+      ],
+      "previousScope": "us-origin"
+    },
+    {
+      "id": "uganda",
+      "name": "Uganda",
+      "status": "awaiting-international-editorial-review",
+      "sources": 2,
+      "gaps": [
+        "This summary covers the conditions stated in the linked sources. An unmentioned requirement is not evidence of an exemption. Confirm any missing permit, quarantine, puppy, breed or entry-point condition before booking."
+      ],
+      "previousScope": "global-overview"
+    },
+    {
+      "id": "ukraine",
+      "name": "Ukraine",
+      "status": "origin-evidence-only",
+      "sources": 1,
+      "gaps": [
+        "We have verified evidence for u.s. departures, not a complete worldwide entry protocol. The deadlines, document forms and exemptions in that section must not be used for another departure country.",
+        "For another origin, obtain the accepted certificate, permit conditions and veterinary timetable from the destination authority and your departure country’s official veterinary service."
+      ],
+      "previousScope": "us-origin"
+    },
+    {
+      "id": "united-arab-emirates",
+      "name": "United Arab Emirates",
+      "status": "origin-evidence-only",
+      "sources": 3,
+      "gaps": [
+        "We have verified evidence for u.s. departures, not a complete worldwide entry protocol. The deadlines, document forms and exemptions in that section must not be used for another departure country.",
+        "For another origin, obtain the accepted certificate, permit conditions and veterinary timetable from the destination authority and your departure country’s official veterinary service."
+      ],
+      "previousScope": "us-origin"
+    },
+    {
+      "id": "united-kingdom",
+      "name": "United Kingdom",
+      "status": "awaiting-international-editorial-review",
+      "sources": 4,
+      "gaps": [
+        "This summary covers the conditions stated in the linked sources. An unmentioned requirement is not evidence of an exemption. Confirm any missing permit, quarantine, puppy, breed or entry-point condition before booking."
+      ],
+      "previousScope": "global-overview"
+    },
+    {
+      "id": "united-states",
+      "name": "United States",
+      "status": "awaiting-international-editorial-review",
+      "sources": 3,
+      "gaps": [
+        "This summary covers the conditions stated in the linked sources. An unmentioned requirement is not evidence of an exemption. Confirm any missing permit, quarantine, puppy, breed or entry-point condition before booking."
+      ],
+      "previousScope": "global-overview"
+    },
+    {
+      "id": "uruguay",
+      "name": "Uruguay",
+      "status": "country-conditions-reviewed",
+      "sources": 1,
+      "gaps": [
+        "Ask MGAP to confirm the applicable leishmaniasis country status and certificate validity for your journey. The published 10-day health-exam interval is not an overall CVI expiry."
+      ],
+      "previousScope": "us-origin"
+    },
+    {
+      "id": "uzbekistan",
+      "name": "Uzbekistan",
+      "status": "origin-evidence-only",
+      "sources": 2,
+      "gaps": [
+        "We have verified evidence for u.s. departures, not a complete worldwide entry protocol. The deadlines, document forms and exemptions in that section must not be used for another departure country.",
+        "For another origin, obtain the accepted certificate, permit conditions and veterinary timetable from the destination authority and your departure country’s official veterinary service."
+      ],
+      "previousScope": "us-origin"
+    },
+    {
+      "id": "vanuatu",
+      "name": "Vanuatu",
+      "status": "awaiting-international-editorial-review",
+      "sources": 3,
+      "gaps": [
+        "This summary covers the conditions stated in the linked sources. An unmentioned requirement is not evidence of an exemption. Confirm any missing permit, quarantine, puppy, breed or entry-point condition before booking."
+      ],
+      "previousScope": "global-overview"
+    },
+    {
+      "id": "venezuela",
+      "name": "Venezuela",
+      "status": "origin-evidence-only",
+      "sources": 2,
+      "gaps": [
+        "We have verified evidence for u.s. departures, not a complete worldwide entry protocol. The deadlines, document forms and exemptions in that section must not be used for another departure country.",
+        "For another origin, obtain the accepted certificate, permit conditions and veterinary timetable from the destination authority and your departure country’s official veterinary service."
+      ],
+      "previousScope": "us-origin"
+    },
+    {
+      "id": "vietnam",
+      "name": "Vietnam",
+      "status": "origin-evidence-only",
+      "sources": 2,
+      "gaps": [
+        "We have verified evidence for u.s. departures, not a complete worldwide entry protocol. The deadlines, document forms and exemptions in that section must not be used for another departure country.",
+        "For another origin, obtain the accepted certificate, permit conditions and veterinary timetable from the destination authority and your departure country’s official veterinary service."
+      ],
+      "previousScope": "us-origin"
+    },
+    {
+      "id": "wales",
+      "name": "Wales",
+      "status": "awaiting-international-editorial-review",
+      "sources": 4,
+      "gaps": [
+        "This summary covers the conditions stated in the linked sources. An unmentioned requirement is not evidence of an exemption. Confirm any missing permit, quarantine, puppy, breed or entry-point condition before booking."
+      ],
+      "previousScope": "global-overview"
+    },
+    {
+      "id": "yemen",
+      "name": "Yemen",
+      "status": "origin-evidence-only",
+      "sources": 3,
+      "gaps": [
+        "We have verified evidence for great britain departures, not a complete worldwide entry protocol. The deadlines, document forms and exemptions in that section must not be used for another departure country.",
+        "For another origin, obtain the accepted certificate, permit conditions and veterinary timetable from the destination authority and your departure country’s official veterinary service."
+      ],
+      "previousScope": "gb-origin"
+    },
+    {
+      "id": "zambia",
+      "name": "Zambia",
+      "status": "awaiting-international-editorial-review",
+      "sources": 3,
+      "gaps": [
+        "This summary covers the conditions stated in the linked sources. An unmentioned requirement is not evidence of an exemption. Confirm any missing permit, quarantine, puppy, breed or entry-point condition before booking."
+      ],
+      "previousScope": "global-overview"
+    },
+    {
+      "id": "zimbabwe",
+      "name": "Zimbabwe",
+      "status": "origin-evidence-only",
+      "sources": 2,
+      "gaps": [
+        "We have verified evidence for u.s. departures, not a complete worldwide entry protocol. The deadlines, document forms and exemptions in that section must not be used for another departure country.",
+        "For another origin, obtain the accepted certificate, permit conditions and veterinary timetable from the destination authority and your departure country’s official veterinary service."
+      ],
+      "previousScope": "us-origin"
+    }
+  ],
+  "published": false,
+  "wordpressApplied": 216,
+  "wordpressConflicts": 0,
+  "reviewLevels": {
+    "country-guidance-with-conditions": 15,
+    "eu-framework-reviewed-national-exceptions-pending": 27
+  },
+  "newCountryProfiles": 15,
+  "euFrameworkProfiles": 27,
+  "internationalVerificationComplete": false,
+  "publicCountries": [
+    "argentina",
+    "canada",
+    "chile",
+    "ecuador",
+    "japan"
+  ],
+  "publicCount": 5,
+  "draftCount": 211,
+  "researchPaused": true,
+  "publicationPolicy": "Only five approved country guides remain public; the other 211 are saved as drafts."
+}
