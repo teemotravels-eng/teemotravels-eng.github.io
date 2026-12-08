@@ -21,7 +21,7 @@ function prepareJournal() {
     }
   }
   const by=one('.pub-article .byline');
-  if(by){
+  if(by && !by.closest('.edition-opening')){
     const addJump=(id,text)=>{if(one('#'+id)){const a=link(text,'#'+id);a.className='journal-jump';by.after(a)}};
     addJump('compare-countries','Compare the five countries ↓');
     addJump('my-checklist-before-booking-an-airbnb-for-a-month','Go to the booking checklist ↓');
@@ -32,7 +32,7 @@ function prepareJournal() {
     }
   }
   const intro=one('.tt-country-intro'),quick=one('.tt-quick');
-  if(intro && quick){
+  if(intro && quick && !intro.closest('.edition-country')){
     const slug=location.pathname.split('/').filter(Boolean).pop();
     const titles={argentina:'Which travel document will you use?',canada:'Are you traveling with your dog?',chile:'Plan the paperwork in date order',ecuador:'Mainland Ecuador or the Galápagos?',japan:'Which procedure fits your dog’s residence history?'};
     if(titles[slug]){
@@ -69,7 +69,7 @@ function arrangeEditorialPages() {
   }
 
   const article = find('.pub-article .byline')?.closest('article') || find('.pub-article main');
-  if (article) {
+  if (article && !find('.edition-opening',article)) {
     const cover = find('.cover, .week-cover',article), copy = find('.byline',cover).parentElement;
     copy.className='cover-copy';
     const intro = find('.intro-copy',article), head = make('header','edition-opening');
@@ -110,7 +110,7 @@ function arrangeEditorialPages() {
   }
 
   const country=find('.tt-country-main');
-  if(country){
+  if(country && !country.hasAttribute('data-edition-ready')){
     const slug=location.pathname.split('/').filter(Boolean).pop();
     country.classList.add('edition-country','edition-'+slug);
     const quick=find('.tt-quick',country);
